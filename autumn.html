@@ -1,0 +1,136 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>花香诗韵 · 秋季园区 / 四季花园</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23faf6ea'/%3E%3Ccircle cx='32' cy='23' r='8' fill='%23e9d86b'/%3E%3Ccircle cx='21' cy='34' r='8' fill='%23e9d86b'/%3E%3Ccircle cx='43' cy='34' r='8' fill='%23e9d86b'/%3E%3Ccircle cx='32' cy='43' r='8' fill='%23e9d86b'/%3E%3Ccircle cx='32' cy='33' r='6' fill='%23c97a4a'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="/src/style.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "/vendor/three.module.js",
+    "three/addons/": "/vendor/addons/"
+  }
+}
+</script>
+</head>
+<body class="season-autumn">
+<div class="app">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="回到春季园区">
+      <span class="brand-mark">花</span>
+      <span class="brand-text">花香诗韵<small>四季花园</small></span>
+    </a>
+    <nav class="seasons" aria-label="四季">
+      <a class="season" href="/"><b>春</b><em>花开</em></a>
+      <a class="season" href="/summer.html"><b>夏</b><em>照料</em></a>
+      <a class="season is-active" href="/autumn.html" aria-current="page"><b>秋</b><em>接力</em></a>
+      <a class="season" href="/winter.html"><b>冬</b><em>等待</em></a>
+    </nav>
+    <a class="notes-link" href="#notes">园区信息 <span>↗</span></a>
+  </header>
+
+  <main class="stage" id="stage">
+    <canvas id="scene" aria-label="秋季园区三维地图"></canvas>
+    <div class="pin-labels" id="pinLabels" aria-label="站点标签"></div>
+
+    <div class="intro">
+      <p class="eyebrow">WUHAN · DONGXIHU / AUTUMN 2027</p>
+      <h1>秋天，<br />看一颗花盘把头低下来。</h1>
+      <p class="lede">从荣誉广场出发，先看向日葵把种子排成螺旋，再到农场看残花怎么回到土里。两个停留点，都是秋天的事。</p>
+      <button class="text-link" data-station="autumn-sunflower">看 05 向日葵 <span>→</span></button>
+    </div>
+
+    <div class="stage-meta">
+      <span>拖动看园</span><span>滚轮缩放</span><span>点击 05 / 06</span>
+    </div>
+
+    <nav class="station-index" aria-label="秋季站点">
+      <button data-station="start"><b>00</b><span>荣誉广场</span></button>
+      <button data-station="autumn-sunflower"><b>05</b><span>向日葵大田</span></button>
+      <button data-station="autumn-farm"><b>06</b><span>花溪农场</span></button>
+      <button class="index-reset" data-reset>全园</button>
+    </nav>
+
+    <aside class="panel" id="panel" aria-hidden="true" aria-label="站点内容">
+      <button class="panel-close" id="panelClose" aria-label="关闭站点">×</button>
+      <div class="panel-inner">
+        <p class="eyebrow" id="pEyebrow">AUTUMN / 05</p>
+        <div class="panel-no" id="pNo">05</div>
+        <h2 class="panel-name" id="pName">向日葵大田</h2>
+        <p class="panel-point" id="pPoint">SUNFLOWER FIELD / 大田</p>
+        <blockquote id="pHook">向日葵把头低下来的时候，秋天就到了。</blockquote>
+        <p class="panel-copy" id="pCopy"></p>
+        <p class="panel-actions" id="pActions"></p>
+        <dl class="panel-facts" id="pFacts"></dl>
+        <p class="panel-hint">橙点：这一项可以补充，点击落到页尾表单。</p>
+        <p class="panel-safety" id="pSafety"></p>
+        <div class="panel-links" id="pLinks"></div>
+        <div class="panel-stations" id="pStations" aria-label="切换站点"></div>
+        <button class="panel-notes-link" type="button" data-notes>补充园区信息 <span>→</span></button>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <section class="notes" id="notes">
+    <div class="notes-head">
+      <p class="eyebrow">FIELD NOTES / AUTUMN</p>
+      <h2>把秋天补完整。</h2>
+      <p class="notes-lede">正文里的小橙点，会把你带到这里。填写后保存到本机，下一次打开还在。秋天最重要的不是花量，是花盘成熟度、农场工具和堆肥区边界。</p>
+      <p class="notes-hint">橙色圆点 = 这一项需要园区补充；点击圆点可直接落到对应行。</p>
+    </div>
+
+    <form class="notes-form" id="notesForm" novalidate>
+      <aside class="notes-aside">
+        <p class="aside-kicker">AUTUMN / 07 ITEMS</p>
+        <p class="aside-title">七个空格，<br />一条更完整的秋收路线。</p>
+        <p class="aside-note">可以分几次填完。先填向日葵成熟度与农场工具边界，这两项决定游客能看到什么、能动手做什么。</p>
+      </aside>
+      <div class="field" id="row-f-hours">
+        <label for="f-hours">开放时段与承载量<span>秋季运营</span></label>
+        <input id="f-hours" name="hours" placeholder="例：09:00—17:00 / 同时段 300 人" />
+      </div>
+      <div class="field" id="row-f-sunflower">
+        <label for="f-sunflower">向日葵花期 / 面积<span>05 向日葵大田</span></label>
+        <input id="f-sunflower" name="sunflower" placeholder="例：9 月中旬—10 月底 / 6 亩 / 约 8000 株" />
+      </div>
+      <div class="field" id="row-f-farm">
+        <label for="f-farm">农场活动 / 工具数量<span>06 花溪农场</span></label>
+        <input id="f-farm" name="farm" placeholder="例：堆肥翻堆 2 组 / 小锄 20 把 / 种子观察台 1 处" />
+      </div>
+      <div class="field" id="row-f-guide">
+        <label for="f-guide">讲解场次与集合点<span>从荣誉广场出发</span></label>
+        <input id="f-guide" name="guide" placeholder="例：每日 10:00、15:00 / 荣誉广场东侧" />
+      </div>
+      <div class="field" id="row-f-harvest">
+        <label for="f-harvest">秋收 / 堆肥 / 用火边界<span>农场安全</span></label>
+        <textarea id="f-harvest" name="harvest" placeholder="例：堆肥区围栏范围；工具领用与归还；秸秆禁止露天焚烧"></textarea>
+      </div>
+      <div class="field" id="row-f-photo">
+        <label for="f-photo">实景照片与授权<span>向日葵、农场、广场</span></label>
+        <input id="f-photo" name="photo" placeholder="例：园区供图 / 摄影师授权 / 拍摄日期" />
+      </div>
+      <div class="field" id="row-f-plan">
+        <label for="f-plan">总平面与点位关系<span>入口—向日葵—农场</span></label>
+        <input id="f-plan" name="plan" placeholder="例：入口到向日葵 7 分钟，向日葵到农场 4 分钟" />
+      </div>
+      <div class="form-foot">
+        <button type="button" class="save-btn" id="saveNotes">保存到本机 <span>→</span></button>
+        <span class="save-state" id="saveState">尚未保存</span>
+      </div>
+    </form>
+
+    <footer class="legal">
+      <b>方案说明</b>
+      <p>秋季开放时段、农事工具与堆肥区管理按园区安全规范执行；研学资质、保险与场地使用以双方签署文件为准。点位为游览示意，现场以园区导览牌为准。</p>
+    </footer>
+  </section>
+</div>
+
+<script type="module" src="/src/autumn-scene.js"></script>
+<script type="module" src="/src/autumn-ui.js"></script>
+</body>
+</html>

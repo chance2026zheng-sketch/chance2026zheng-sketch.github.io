@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>花园四季 · 打卡折页（打印版）</title>
+<style>
+:root{
+  --paper:#FBF6EC; --ink:#2E2622; --muted:#78675C; --line:rgba(46,38,34,.18); --line2:rgba(46,38,34,.09);
+  --orange:#D96E2B; --deep:#A9501A;
+  --spring:#E89AB0; --spring-d:#A9506A;
+  --summer:#8FC9DF; --summer-d:#3F7E96;
+  --autumn:#D9C24F; --autumn-d:#86731E;
+  --winter:#AABBE0; --winter-d:#6B5A9A;
+  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#ddd5c9;color:var(--ink);font-family:var(--sans);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:297mm;height:210mm;background:var(--paper);display:flex;position:relative;overflow:hidden;margin:0 auto 8mm;break-after:page;page-break-after:always}
+.sheet:last-child{break-after:auto;page-break-after:auto}
+.panel{width:74.25mm;height:210mm;padding:9mm 5mm 7mm;border-right:1px dashed rgba(46,38,34,.22);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.panel:last-child{border-right:0}
+.panel::after{content:"";position:absolute;left:0;bottom:3mm;font-size:4pt;letter-spacing:.14em;color:var(--muted)}
+.panel:nth-child(1)::after{content:"FOLD 1"}
+.panel:nth-child(2)::after{content:"FOLD 2"}
+.panel:nth-child(3)::after{content:"FOLD 3"}
+.panel:nth-child(4)::after{content:"FOLD 4"}
+h1,h2,h3,p{margin:0}
+.k{font-size:5.2pt;letter-spacing:.18em;color:var(--orange);font-weight:700;text-transform:uppercase}
+.small{font-size:5.3pt;line-height:1.65;color:var(--muted)}
+.head{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:2.5mm;margin-bottom:3mm;font-size:4.7pt;letter-spacing:.1em;color:var(--muted)}
+.head span:last-child{color:var(--orange)}
+.serif{font-family:var(--serif)}
+
+/* cover */
+.cover{background:var(--paper)}
+.cover .top{display:flex;justify-content:space-between;align-items:start}
+.cover .brand{font-family:var(--serif);font-size:8.5pt;letter-spacing:.06em}
+.cover .brand small{display:block;font-family:var(--sans);font-size:4.2pt;letter-spacing:.12em;color:var(--muted);margin-top:1mm}
+.cover .meta{text-align:right;font-size:4.2pt;line-height:1.7;letter-spacing:.1em;color:var(--muted)}
+.cover h1{margin-top:13mm;font-family:var(--serif);font-weight:600;line-height:1;font-size:32pt;letter-spacing:.02em}
+.cover h1 em{display:block;font-size:10pt;font-style:normal;font-weight:400;letter-spacing:.18em;color:var(--deep);margin-top:3mm}
+.cover .sub{margin-top:5mm;font-size:6.2pt;line-height:1.8;color:var(--muted)}
+.cover .stamp{position:absolute;right:5mm;top:74mm;width:20mm;height:20mm;border:1px dashed var(--orange);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--deep);transform:rotate(8deg)}
+.cover .stamp b{display:block;font-family:var(--serif);font-size:11pt;font-weight:400;line-height:1}
+.cover .stamp small{font-size:3.4pt;letter-spacing:.1em}
+.cover .strips{position:absolute;left:0;right:0;bottom:18mm;height:58mm;display:grid;grid-template-columns:repeat(4,1fr)}
+.cover .strip{position:relative;overflow:hidden}
+.cover .strip img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .strip span{position:absolute;left:0;right:0;bottom:0;padding:2.2mm 1mm;background:rgba(251,246,236,.92);text-align:center;font-family:var(--serif);font-size:8pt}
+.cover .foot{position:absolute;left:5mm;right:5mm;bottom:5mm;border-top:1px solid var(--line);padding-top:2mm;display:flex;justify-content:space-between;font-size:4.2pt;letter-spacing:.08em;color:var(--muted)}
+
+/* how to */
+.how h2{font-family:var(--serif);font-size:18pt;line-height:1.35;font-weight:600;margin:2mm 0 3mm}
+.how p.lead{font-size:6.2pt;line-height:1.75;color:#5C4D45}
+.steps{display:grid;gap:2mm;margin:3mm 0}
+.step{border-top:1.5px solid var(--orange);padding-top:2mm;display:grid;grid-template-columns:6mm 1fr;gap:2mm}
+.step b{font-family:var(--serif);font-size:10pt;font-weight:400;color:var(--orange)}
+.step span{font-size:5.5pt;line-height:1.55}
+.points{border-top:1px solid var(--line);margin-top:2mm}
+.prow{display:grid;grid-template-columns:6mm 1fr 7mm;gap:1mm;align-items:baseline;padding:1.4mm 0;border-bottom:1px solid var(--line2)}
+.prow b{font-family:var(--serif);font-size:5.5pt;font-weight:400;color:var(--orange)}
+.prow span{font-size:5.4pt}
+.prow em{font-style:normal;font-size:4.2pt;color:var(--muted);text-align:right}
+
+/* season */
+.season h2{display:flex;align-items:flex-end;gap:2mm;font-family:var(--serif);font-size:15pt;font-weight:600;line-height:1.2;margin:1mm 0 2.5mm}
+.season h2 b{font-size:32pt;font-weight:400;line-height:.8;color:var(--sd)}
+.season h2 small{display:block;font-family:var(--sans);font-size:4.5pt;letter-spacing:.08em;color:var(--sd);font-weight:400;margin-bottom:1mm}
+.season img{width:100%;height:40mm;object-fit:cover;display:block;margin-bottom:2.5mm}
+.season .lead{font-size:5.6pt;line-height:1.6;color:#5C4D45;margin-bottom:2mm}
+.station{display:grid;grid-template-columns:6mm 1fr 22mm;gap:2mm;align-items:center;border-top:1px solid var(--line);padding:2.8mm 0}
+.station .no{font-family:var(--serif);font-size:10pt;color:var(--sd);line-height:1}
+.station h3{font-family:var(--serif);font-size:8pt;font-weight:600;line-height:1.3}
+.station p{font-size:5.3pt;line-height:1.55;color:#5C4D45;margin-top:.8mm}
+.station .tag{font-size:4.4pt;letter-spacing:.05em;color:var(--sd);display:block;margin-bottom:.5mm}
+.stampbox{width:19mm;height:19mm;border:1.1px dashed var(--sd);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5mm;color:var(--sd);text-align:center}
+.stampbox b{font-family:var(--serif);font-size:8pt;font-weight:400;line-height:1}
+.stampbox small{font-size:3.8pt;letter-spacing:.06em}
+.meta{font-size:4.8pt;color:var(--muted);margin-top:2mm}
+.safety{font-size:4.6pt;line-height:1.55;color:var(--muted);border-top:1px solid var(--line);padding-top:2mm;margin-top:auto}
+
+/* summary */
+.summary h2{font-family:var(--serif);font-size:18pt;line-height:1.3;font-weight:600;margin:2mm 0 2.5mm}
+.summary .lead{font-size:5.8pt;line-height:1.65;color:#5C4D45}
+.mini{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6mm;margin:3mm 0}
+.mini div{border:1px solid var(--line);padding:2mm 1.5mm;display:flex;align-items:baseline;gap:1.5mm}
+.mini b{font-family:var(--serif);font-size:7pt;font-weight:400;color:var(--orange)}
+.mini span{font-size:4.8pt}
+.final{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2.5mm 0;display:grid;grid-template-columns:19mm 1fr;gap:2mm;align-items:center;margin-top:1mm}
+.final .seal{width:17mm;height:17mm;border:1px dashed var(--orange);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:10pt;color:var(--orange)}
+.final p{font-size:4.9pt;line-height:1.6;color:#5C4D45}
+.final b{display:block;font-family:var(--serif);font-size:6pt;color:var(--ink);margin-bottom:.5mm}
+.write{margin-top:3mm}
+.write span{font-size:4.4pt;letter-spacing:.06em;color:var(--muted)}
+.write i{display:block;border-bottom:1px dashed rgba(46,38,34,.22);height:6mm}
+
+/* back */
+.back{background:var(--paper)}
+.back .center{margin:auto 0;text-align:center}
+.back .center > p{font-family:var(--serif);font-size:21pt;line-height:1.45}
+.back .center small{display:block;font-size:5.3pt;line-height:1.8;color:var(--muted);margin-top:3mm}
+.back .seasons{display:flex;justify-content:center;margin:6mm 0 4mm}
+.back .seasons span{width:12mm;padding:2.5mm 0;font-family:var(--serif);font-size:11pt;border-top:2px solid var(--sc)}
+.back .seasons span:nth-child(1){--sc:var(--spring)}.back .seasons span:nth-child(2){--sc:var(--summer)}.back .seasons span:nth-child(3){--sc:var(--autumn)}.back .seasons span:nth-child(4){--sc:var(--winter)}
+.back .foot{position:absolute;left:5mm;right:5mm;bottom:6mm;border-top:1px solid var(--line);padding-top:2mm;display:flex;justify-content:space-between;font-size:4.2pt;letter-spacing:.08em;color:var(--muted)}
+
+@page{size:A4 landscape;margin:0}
+@media print{
+  html,body{background:#fff}
+  .sheet{margin:0;box-shadow:none}
+}
+@media screen{
+  .sheet{box-shadow:0 10px 30px rgba(46,38,34,.16)}
+}
+</style>
+</head>
+<body>
+
+<!-- FRONT -->
+<section class="sheet">
+  <div class="panel cover">
+    <div class="top">
+      <div class="brand">花香诗韵<small>WUHAN · DONGXIHU</small></div>
+      <div class="meta">GARDEN<br>PASSPORT<br>2027</div>
+    </div>
+    <h1>花园四季<em>打卡手册</em></h1>
+    <p class="sub">从 00 荣誉广场出发。<br>走到花开、树荫、花盘和温室里，<br>把八个点位盖成一条自己的路线。</p>
+    <div class="stamp"><b>00</b><small>START</small></div>
+    <div class="strips">
+      <div class="strip"><img src="assets/spring.jpg" alt=""><span>春</span></div>
+      <div class="strip"><img src="assets/summer.jpg" alt=""><span>夏</span></div>
+      <div class="strip"><img src="assets/autumn.jpg" alt=""><span>秋</span></div>
+      <div class="strip"><img src="assets/winter.jpg" alt=""><span>冬</span></div>
+    </div>
+    <div class="foot"><span>8 个点位 · 4 个季节 · 1 枚总章</span><span>带走你的花园记录</span></div>
+  </div>
+
+  <div class="panel how">
+    <div class="head"><span>00 / 使用说明</span><span>HOW TO PLAY</span></div>
+    <h2>拿着它，<br>在花园里走一圈。</h2>
+    <p class="lead">8 个点位，8 枚印章。没有固定路线，按自己的节奏走；每个点位盖一枚，回到 00 盖总章。</p>
+    <div class="steps">
+      <div class="step"><b>01</b><span>拿到折页，翻到任意一季。</span></div>
+      <div class="step"><b>02</b><span>走到点位，做一件小事。</span></div>
+      <div class="step"><b>03</b><span>盖一枚章，写一句发现。</span></div>
+    </div>
+    <div class="points">
+      <div class="prow"><b>00</b><span>荣誉广场</span><em>起点</em></div>
+      <div class="prow"><b>01</b><span>郁金香花田</span><em>春</em></div>
+      <div class="prow"><b>02</b><span>樱花溪</span><em>春</em></div>
+      <div class="prow"><b>03</b><span>温室大棚</span><em>夏</em></div>
+      <div class="prow"><b>04</b><span>儿童林下空间</span><em>夏</em></div>
+      <div class="prow"><b>05</b><span>向日葵大田</span><em>秋</em></div>
+      <div class="prow"><b>06</b><span>花溪农场</span><em>秋</em></div>
+      <div class="prow"><b>07</b><span>温室花事</span><em>冬</em></div>
+      <div class="prow"><b>08</b><span>冬季工坊</span><em>冬</em></div>
+    </div>
+    <p class="small" style="margin-top:2mm">印章在点位现场；找不到就问穿工作服的人。折页可以折起来带走，也可以铺平看整座花园。</p>
+  </div>
+
+  <div class="panel season" style="--sd:var(--spring-d)">
+    <div class="head"><span>01 / 春</span><span>SPRING</span></div>
+    <h2><b>春</b><span><small>SPRING / 花开的幕后</small>先别急着给花取名字。</span></h2>
+    <img src="assets/spring.jpg" alt="">
+    <p class="lead">看花苞，也看叶子、土和照料的人。花开之前，故事早就开始了。</p>
+    <div class="station"><div class="no">01</div><div><span class="tag">郁金香花田</span><h3>找一朵还没开的花苞</h3><p>画下它旁边的叶子；它离地面多高？</p></div><div class="stampbox"><b>01</b><small>盖章处</small></div></div>
+    <div class="station"><div class="no">02</div><div><span class="tag">樱花溪</span><h3>听 30 秒水声</h3><p>写下你听见的三种声音；哪一种最远？</p></div><div class="stampbox"><b>02</b><small>盖章处</small></div></div>
+    <p class="safety">春 · 2 枚章。花朵留在枝头，沿安全步道观察。</p>
+  </div>
+
+  <div class="panel season" style="--sd:var(--summer-d)">
+    <div class="head"><span>02 / 夏</span><span>SUMMER</span></div>
+    <h2><b>夏</b><span><small>SUMMER / 没有主角，仍需照顾</small>花园交给树荫和温室。</span></h2>
+    <img src="assets/summer.jpg" alt="">
+    <p class="lead">郁金香离开视线，叶子、风和浇水的人还在工作。找一找阴和晒的差别。</p>
+    <div class="station"><div class="no">03</div><div><span class="tag">温室大棚</span><h3>比一片阴叶和一片晒叶</h3><p>摸一摸温度，看叶面有没有水；哪一片更凉？</p></div><div class="stampbox"><b>03</b><small>盖章处</small></div></div>
+    <div class="station"><div class="no">04</div><div><span class="tag">儿童林下空间</span><h3>在树荫下坐 1 分钟</h3><p>风从哪边来？记下你听见的一个声音。</p></div><div class="stampbox"><b>04</b><small>盖章处</small></div></div>
+    <p class="safety">夏 · 2 枚章。温室地面湿滑，沿参观线行走。</p>
+  </div>
+</section>
+
+<!-- BACK -->
+<section class="sheet">
+  <div class="panel season" style="--sd:var(--autumn-d)">
+    <div class="head"><span>03 / 秋</span><span>AUTUMN</span></div>
+    <h2><b>秋</b><span><small>AUTUMN / 土地交出接力棒</small>花盘低头，种子开始旅行。</span></h2>
+    <img src="assets/autumn.jpg" alt="">
+    <p class="lead">收获不是结束，是把下一季藏进土里。看种子，也看一块正在休息的田。</p>
+    <div class="station"><div class="no">05</div><div><span class="tag">向日葵大田</span><h3>数一数花盘的圈</h3><p>不用数完；看种子从中心到边缘怎么排。</p></div><div class="stampbox"><b>05</b><small>盖章处</small></div></div>
+    <div class="station"><div class="no">06</div><div><span class="tag">花溪农场</span><h3>找一块正在休息的土</h3><p>上面有什么？叶子、石子、还是刚冒头的芽？</p></div><div class="stampbox"><b>06</b><small>盖章处</small></div></div>
+    <p class="safety">秋 · 2 枚章。工具由园艺人员统一取用，不进入作业面。</p>
+  </div>
+
+  <div class="panel season" style="--sd:var(--winter-d)">
+    <div class="head"><span>04 / 冬</span><span>WINTER</span></div>
+    <h2><b>冬</b><span><small>WINTER / 把等待写进生命里</small>颜色收进温室，手上还有活。</span></h2>
+    <img src="assets/winter.jpg" alt="">
+    <p class="lead">看一盆正在催花的三角梅，也看一根枝条怎么被剪下、换盆、写标签。</p>
+    <div class="station"><div class="no">07</div><div><span class="tag">温室花事</span><h3>找到红与粉两色三角梅</h3><p>看苞片和真正的花在哪里；摸一摸盆土干不干。</p></div><div class="stampbox"><b>07</b><small>盖章处</small></div></div>
+    <div class="station"><div class="no">08</div><div><span class="tag">冬季工坊</span><h3>看一根枝条被剪下</h3><p>画下剪口的位置；想一想，它接下来会去哪里？</p></div><div class="stampbox"><b>08</b><small>盖章处</small></div></div>
+    <p class="safety">冬 · 2 枚章。三角梅有刺，工具由带队老师统一取用。</p>
+  </div>
+
+  <div class="panel summary">
+    <div class="head"><span>05 / 集章</span><span>MY ROUTE</span></div>
+    <h2>八枚章，<br>一条自己的路线。</h2>
+    <p class="lead">不按顺序也没关系。每一枚章，都是你走到、看见、停留过的证据。</p>
+    <div class="mini">
+      <div><b>01</b><span>郁金香花田</span></div>
+      <div><b>02</b><span>樱花溪</span></div>
+      <div><b>03</b><span>温室大棚</span></div>
+      <div><b>04</b><span>林下空间</span></div>
+      <div><b>05</b><span>向日葵大田</span></div>
+      <div><b>06</b><span>花溪农场</span></div>
+      <div><b>07</b><span>温室花事</span></div>
+      <div><b>08</b><span>冬季工坊</span></div>
+    </div>
+    <div class="final"><div class="seal">00</div><p><b>回到荣誉广场，盖最后一枚总章。</b>集满八枚，再来盖 00；也可以把这一页留给下一次。</p></div>
+    <div class="write"><span>今天的花园，用一句话带走</span><i></i></div>
+    <div class="write"><span>下一季，我想回来验证</span><i></i></div>
+    <p class="small" style="margin-top:auto">集满后可到 00 荣誉广场盖总章；印章点位以现场为准。</p>
+  </div>
+
+  <div class="panel back">
+    <div class="head"><span>SEE YOU</span><span>2027</span></div>
+    <div class="center">
+      <p>花园会变，<br>你也会。</p>
+      <div class="seasons"><span>春</span><span>夏</span><span>秋</span><span>冬</span></div>
+      <small>下一季再来，带一枚新章。<br>把今天的问题留在折页里。</small>
+      <small>花香诗韵 · 四季花园<br>武汉东西湖郁金香主题公园</small>
+    </div>
+    <div class="foot"><span>GARDEN PASSPORT</span><span>8 STAMPS · 4 SEASONS</span></div>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>花香诗韵 · 春季园区 / 四季花园</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23faf6ea'/%3E%3Ccircle cx='32' cy='23' r='8' fill='%23f2a6b8'/%3E%3Ccircle cx='21' cy='34' r='8' fill='%23f2a6b8'/%3E%3Ccircle cx='43' cy='34' r='8' fill='%23f2a6b8'/%3E%3Ccircle cx='32' cy='43' r='8' fill='%23f2a6b8'/%3E%3Ccircle cx='32' cy='33' r='6' fill='%23e9d86b'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="/src/style.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "/vendor/three.module.js",
+    "three/addons/": "/vendor/addons/"
+  }
+}
+</script>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="回到春季园区">
+      <span class="brand-mark">花</span>
+      <span class="brand-text">花香诗韵<small>四季花园</small></span>
+    </a>
+    <nav class="seasons" aria-label="四季">
+      <a class="season is-active" href="/" aria-current="page"><b>春</b><em>花开</em></a>
+      <a class="season" href="/summer.html"><b>夏</b><em>照料</em></a>
+      <a class="season" href="/autumn.html"><b>秋</b><em>接力</em></a>
+      <a class="season" href="/winter.html"><b>冬</b><em>等待</em></a>
+    </nav>
+    <a class="notes-link" href="#notes">园区信息 <span>↗</span></a>
+  </header>
+
+  <main class="stage" id="stage">
+    <canvas id="scene" aria-label="春季园区三维地图"></canvas>
+    <div class="pin-labels" id="pinLabels" aria-label="站点标签"></div>
+    <div class="intro-veil" aria-hidden="true"></div>
+
+    <div class="intro">
+      <p class="eyebrow">WUHAN · DONGXIHU / SPRING 2027</p>
+      <h1>春天，<br />从一朵还没开的花苞开始。</h1>
+      <p class="lede">从荣誉广场出发，沿一条慢一点的线走。先看花田，再听水声；两个停留点，够你慢慢走完一个下午。</p>
+      <button class="text-link" data-station="spring-tulip">看 01 郁金香 <span>→</span></button>
+    </div>
+
+    <div class="stage-meta">
+      <span>拖动看园</span><span>滚轮缩放</span><span>点击 01 / 02</span>
+    </div>
+
+    <div class="top-note" id="topNote">
+      <span>俯视花坛 / 色带 = 不同郁金香品种</span>
+      <button type="button" data-top-back>回到花田 →</button>
+    </div>
+
+    <nav class="station-index" aria-label="春季站点">
+      <button data-station="start"><b>00</b><span>荣誉广场</span></button>
+      <button data-station="spring-tulip"><b>01</b><span>郁金香花田</span></button>
+      <button data-station="spring-cherry"><b>02</b><span>樱花溪</span></button>
+      <button class="index-reset" data-reset>全园</button>
+    </nav>
+
+    <aside class="panel" id="panel" aria-hidden="true" aria-label="站点内容">
+      <button class="panel-close" id="panelClose" aria-label="关闭站点">×</button>
+      <div class="panel-inner">
+        <p class="eyebrow" id="pEyebrow">SPRING / 01</p>
+        <div class="panel-no" id="pNo">01</div>
+        <h2 class="panel-name" id="pName">郁金香花田</h2>
+        <p class="panel-point" id="pPoint">TULIP FIELD / 花田区</p>
+        <blockquote id="pHook">先别急着拍整片花海。</blockquote>
+        <p class="panel-copy" id="pCopy"></p>
+        <p class="panel-actions" id="pActions"></p>
+        <dl class="panel-facts" id="pFacts"></dl>
+        <p class="panel-hint">橙点：这一项可以补充，点击落到页尾表单。</p>
+        <p class="panel-safety" id="pSafety"></p>
+        <div class="panel-links" id="pLinks"></div>
+        <div class="panel-stations" id="pStations" aria-label="切换站点"></div>
+        <button class="panel-notes-link" type="button" data-notes>补充园区信息 <span>→</span></button>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <section class="notes" id="notes">
+    <div class="notes-head">
+      <p class="eyebrow">FIELD NOTES / SPRING</p>
+      <h2>把春天补完整。</h2>
+      <p class="notes-lede">正文里的小橙点，会把你带到这里。填写后保存到本机，下一次打开还在。园区拿到的信息越具体，这条春季路线就越像一条真的路。</p>
+      <p class="notes-hint">橙色圆点 = 这一项需要园区补充；点击圆点可直接落到对应行。</p>
+    </div>
+
+    <form class="notes-form" id="notesForm" novalidate>
+      <aside class="notes-aside">
+        <p class="aside-kicker">SPRING / 07 ITEMS</p>
+        <p class="aside-title">七个空格，<br />一条更具体的春季路线。</p>
+        <p class="aside-note">可以分几次填完。先填花期与水岸安全，这两项决定游客当天的到访与行走范围。</p>
+      </aside>
+      <div class="field" id="row-f-bloom">
+        <label for="f-bloom">春季花期（实测）<span>花田初花、盛花、谢花</span></label>
+        <input id="f-bloom" name="bloom" placeholder="例：3 月 12 日初花 / 4 月 2 日盛花" />
+      </div>
+      <div class="field" id="row-f-variety">
+        <label for="f-variety">品种数与种植面积<span>郁金香品种、面积、色带</span></label>
+        <input id="f-variety" name="variety" placeholder="例：12 个品种 / 8 亩 / 4 条色带" />
+      </div>
+      <div class="field" id="row-f-hours">
+        <label for="f-hours">开放时段与承载量<span>春季花期运营</span></label>
+        <input id="f-hours" name="hours" placeholder="例：09:00—17:00 / 同时段 300 人" />
+      </div>
+      <div class="field" id="row-f-guide">
+        <label for="f-guide">讲解场次与集合点<span>从荣誉广场出发</span></label>
+        <input id="f-guide" name="guide" placeholder="例：每日 10:00、14:00 / 荣誉广场东侧" />
+      </div>
+      <div class="field" id="row-f-cherry">
+        <label for="f-cherry">樱花溪水岸安全<span>临水边界、护栏、雨后开放</span></label>
+        <textarea id="f-cherry" name="cherry" placeholder="例：临水段有木栏；儿童由成人陪同；雨后水位上涨时关闭亲水石阶"></textarea>
+      </div>
+      <div class="field" id="row-f-photo">
+        <label for="f-photo">实景照片与授权<span>花田、樱花溪、广场</span></label>
+        <input id="f-photo" name="photo" placeholder="例：园区供图 / 摄影师授权 / 拍摄日期" />
+      </div>
+      <div class="field" id="row-f-plan">
+        <label for="f-plan">总平面与点位关系<span>入口—花田—樱花溪</span></label>
+        <input id="f-plan" name="plan" placeholder="例：入口到花田 6 分钟，花田到樱花溪 4 分钟" />
+      </div>
+      <div class="form-foot">
+        <button type="button" class="save-btn" id="saveNotes">保存到本机 <span>→</span></button>
+        <span class="save-state" id="saveState">尚未保存</span>
+      </div>
+    </form>
+
+    <footer class="legal">
+      <b>方案说明</b>
+      <p>花期数据为编辑推算；课程实施按园区安全规范执行；研学资质、保险与场地使用以双方签署文件为准。点位为游览示意，现场以园区导览牌为准。</p>
+    </footer>
+  </section>
+</div>
+
+<script type="module" src="/src/scene.js"></script>
+<script type="module" src="/src/ui.js"></script>
+</body>
+</html>

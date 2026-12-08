@@ -1,0 +1,136 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>花香诗韵 · 夏季园区 / 四季花园</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23faf6ea'/%3E%3Ccircle cx='32' cy='23' r='8' fill='%23a6d9ec'/%3E%3Ccircle cx='21' cy='34' r='8' fill='%23a6d9ec'/%3E%3Ccircle cx='43' cy='34' r='8' fill='%23a6d9ec'/%3E%3Ccircle cx='32' cy='43' r='8' fill='%23a6d9ec'/%3E%3Ccircle cx='32' cy='33' r='6' fill='%23e9d86b'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="/src/style.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "/vendor/three.module.js",
+    "three/addons/": "/vendor/addons/"
+  }
+}
+</script>
+</head>
+<body class="season-summer">
+<div class="app">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="回到春季园区">
+      <span class="brand-mark">花</span>
+      <span class="brand-text">花香诗韵<small>四季花园</small></span>
+    </a>
+    <nav class="seasons" aria-label="四季">
+      <a class="season" href="/"><b>春</b><em>花开</em></a>
+      <a class="season is-active" href="/summer.html" aria-current="page"><b>夏</b><em>照料</em></a>
+      <a class="season" href="/autumn.html"><b>秋</b><em>接力</em></a>
+      <a class="season" href="/winter.html"><b>冬</b><em>等待</em></a>
+    </nav>
+    <a class="notes-link" href="#notes">园区信息 <span>↗</span></a>
+  </header>
+
+  <main class="stage" id="stage">
+    <canvas id="scene" aria-label="夏季园区三维地图"></canvas>
+    <div class="pin-labels" id="pinLabels" aria-label="站点标签"></div>
+
+    <div class="intro">
+      <p class="eyebrow">WUHAN · DONGXIHU / SUMMER 2027</p>
+      <h1>夏天，<br />把花园交给树荫和温室。</h1>
+      <p class="lede">从荣誉广场出发，先看温室怎么把花养大，再到林下把脚步放慢。两个停留点，避开最热的时段。</p>
+      <button class="text-link" data-station="summer-greenhouse">看 03 温室 <span>→</span></button>
+    </div>
+
+    <div class="stage-meta">
+      <span>拖动看园</span><span>滚轮缩放</span><span>点击 03 / 04</span>
+    </div>
+
+    <nav class="station-index" aria-label="夏季站点">
+      <button data-station="start"><b>00</b><span>荣誉广场</span></button>
+      <button data-station="summer-greenhouse"><b>03</b><span>温室大棚</span></button>
+      <button data-station="summer-forest"><b>04</b><span>儿童林下空间</span></button>
+      <button class="index-reset" data-reset>全园</button>
+    </nav>
+
+    <aside class="panel" id="panel" aria-hidden="true" aria-label="站点内容">
+      <button class="panel-close" id="panelClose" aria-label="关闭站点">×</button>
+      <div class="panel-inner">
+        <p class="eyebrow" id="pEyebrow">SUMMER / 03</p>
+        <div class="panel-no" id="pNo">03</div>
+        <h2 class="panel-name" id="pName">温室大棚</h2>
+        <p class="panel-point" id="pPoint">GREENHOUSE / 温室区</p>
+        <blockquote id="pHook">把花养好，是夏天的事。</blockquote>
+        <p class="panel-copy" id="pCopy"></p>
+        <p class="panel-actions" id="pActions"></p>
+        <dl class="panel-facts" id="pFacts"></dl>
+        <p class="panel-hint">橙点：这一项可以补充，点击落到页尾表单。</p>
+        <p class="panel-safety" id="pSafety"></p>
+        <div class="panel-links" id="pLinks"></div>
+        <div class="panel-stations" id="pStations" aria-label="切换站点"></div>
+        <button class="panel-notes-link" type="button" data-notes>补充园区信息 <span>→</span></button>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <section class="notes" id="notes">
+    <div class="notes-head">
+      <p class="eyebrow">FIELD NOTES / SUMMER</p>
+      <h2>把夏天补完整。</h2>
+      <p class="notes-lede">正文里的小橙点，会把你带到这里。填写后保存到本机，下一次打开还在。夏季最重要的不是花量，是热、荫、水和人的承载。</p>
+      <p class="notes-hint">橙色圆点 = 这一项需要园区补充；点击圆点可直接落到对应行。</p>
+    </div>
+
+    <form class="notes-form" id="notesForm" novalidate>
+      <aside class="notes-aside">
+        <p class="aside-kicker">SUMMER / 07 ITEMS</p>
+        <p class="aside-title">七个空格，<br />一条更安全的夏季路线。</p>
+        <p class="aside-note">可以分几次填完。先填开放时段、温室容量与林下遮阴，这三项决定游客当天怎么走。</p>
+      </aside>
+      <div class="field" id="row-f-hours">
+        <label for="f-hours">开放时段与承载量<span>夏季运营</span></label>
+        <input id="f-hours" name="hours" placeholder="例：08:30—17:30 / 同时段 300 人" />
+      </div>
+      <div class="field" id="row-f-greenhouse">
+        <label for="f-greenhouse">温室容量 / 室内温度<span>03 温室大棚</span></label>
+        <input id="f-greenhouse" name="greenhouse" placeholder="例：同时段 40 人 / 室内 28—32℃ / 通风时段" />
+      </div>
+      <div class="field" id="row-f-shade">
+        <label for="f-shade">林下面积 / 遮阴率<span>04 儿童林下空间</span></label>
+        <input id="f-shade" name="shade" placeholder="例：约 600㎡ / 遮阴率 70% / 可坐 50 人" />
+      </div>
+      <div class="field" id="row-f-guide">
+        <label for="f-guide">讲解场次与集合点<span>从荣誉广场出发</span></label>
+        <input id="f-guide" name="guide" placeholder="例：每日 09:30、15:30 / 荣誉广场东侧" />
+      </div>
+      <div class="field" id="row-f-heat">
+        <label for="f-heat">防暑 / 饮水 / 喷雾<span>高温与雷雨预案</span></label>
+        <textarea id="f-heat" name="heat" placeholder="例：饮水点 2 处；喷雾开启时段；雷雨时改走温室与林下"></textarea>
+      </div>
+      <div class="field" id="row-f-photo">
+        <label for="f-photo">实景照片与授权<span>温室、林下、广场</span></label>
+        <input id="f-photo" name="photo" placeholder="例：园区供图 / 摄影师授权 / 拍摄日期" />
+      </div>
+      <div class="field" id="row-f-plan">
+        <label for="f-plan">总平面与点位关系<span>入口—温室—林下</span></label>
+        <input id="f-plan" name="plan" placeholder="例：入口到温室 5 分钟，温室到林下 3 分钟" />
+      </div>
+      <div class="form-foot">
+        <button type="button" class="save-btn" id="saveNotes">保存到本机 <span>→</span></button>
+        <span class="save-state" id="saveState">尚未保存</span>
+      </div>
+    </form>
+
+    <footer class="legal">
+      <b>方案说明</b>
+      <p>夏季开放时段、高温与雷雨安排按园区安全规范执行；研学资质、保险与场地使用以双方签署文件为准。点位为游览示意，现场以园区导览牌为准。</p>
+    </footer>
+  </section>
+</div>
+
+<script type="module" src="/src/summer-scene.js"></script>
+<script type="module" src="/src/summer-ui.js"></script>
+</body>
+</html>

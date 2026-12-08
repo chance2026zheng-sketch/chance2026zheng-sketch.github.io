@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>花园四季 · 打卡手册</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FAF5EA'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23D96E2B'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23FAF5EA'/%3E%3C/svg%3E" />
+<style>
+:root{
+  --paper:#FBF6EC; --paper2:#FFFDF8; --ink:#2E2622; --muted:#78675C;
+  --line:rgba(46,38,34,.14); --line2:rgba(46,38,34,.08);
+  --orange:#D96E2B; --deep:#A9501A;
+  --spring:#E89AB0; --spring-d:#A9506A;
+  --summer:#8FC9DF; --summer-d:#3F7E96;
+  --autumn:#D9C24F; --autumn-d:#86731E;
+  --winter:#AABBE0; --winter-d:#6B5A9A;
+  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#d8d1c6;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+.shell{min-height:100svh;display:flex;flex-direction:column}
+.topline{flex:none;height:68px;display:flex;align-items:center;gap:24px;padding:0 3.4vw;border-bottom:1px solid rgba(46,38,34,.18);background:rgba(251,246,236,.62);backdrop-filter:blur(8px);z-index:20}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-size:18px;letter-spacing:.07em}
+.brandmark{width:30px;height:30px;border:1px solid var(--orange);display:grid;place-items:center;font-size:15px;color:var(--orange)}
+.brand small{display:block;font-family:var(--sans);font-size:6px;letter-spacing:.2em;color:var(--muted);margin-top:3px}
+.progress-wrap{display:flex;align-items:center;gap:12px;margin-left:auto;font-size:7px;letter-spacing:.12em;color:var(--muted)}
+.progress-dots{display:flex;gap:4px}
+.progress-dots i{width:6px;height:6px;border:1px solid var(--ink);border-radius:50%;display:block}
+.progress-dots i.on{background:var(--orange);border-color:var(--orange)}
+.print-link{font-size:7px;letter-spacing:.12em;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:3px}
+.viewer{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;position:relative;perspective:1800px;padding:18px 0 8px}
+.book{
+  position:relative;width:480px;height:720px;zoom:var(--book-zoom,1);
+  transform-style:preserve-3d;transform:rotateY(-9deg) rotateX(1.5deg);
+  transition:transform .6s ease;box-shadow:24px 36px 60px rgba(55,42,33,.28), -8px 8px 22px rgba(55,42,33,.12);
+}
+.book:hover{transform:rotateY(-4deg) rotateX(.6deg)}
+.book::after{content:"";position:absolute;left:-2px;top:0;bottom:0;width:3px;background:rgba(255,255,255,.32);pointer-events:none}
+.z-page{
+  position:absolute;inset:0;background:var(--paper);overflow:hidden;
+  opacity:0;pointer-events:none;z-index:1;backface-visibility:hidden;
+  transform-origin:left center;
+  transition:opacity .18s ease;
+}
+.z-page.is-current{opacity:1;pointer-events:auto;z-index:3}
+.z-page.is-hidden{opacity:0;pointer-events:none}
+.z-page .page-inner{position:absolute;inset:0;padding:30px 30px 24px;display:flex;flex-direction:column}
+.z-page .page-no{position:absolute;right:16px;bottom:12px;font-family:var(--serif);font-size:8px;color:var(--muted)}
+.fold-line{position:absolute;top:0;bottom:0;left:2px;border-left:1px solid rgba(46,38,34,.06);pointer-events:none}
+.turn-page{z-index:12 !important;opacity:1 !important;pointer-events:none !important;box-shadow:18px 18px 40px rgba(55,42,33,.2)}
+.turn-page::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,38,34,.16),rgba(255,255,255,.02) 55%,transparent);pointer-events:none}
+.turn-page.turn-left{transition:transform .78s cubic-bezier(.22,.7,.2,1);transform:rotateY(0)}
+.turn-page.turn-left.is-turning{transform:rotateY(-180deg)}
+.turn-page.turn-right{transition:transform .78s cubic-bezier(.22,.7,.2,1);transform:rotateY(-180deg)}
+.turn-page.turn-right.is-turning{transform:rotateY(0)}
+
+/* generic */
+.kicker{font-size:8px;letter-spacing:.24em;color:var(--orange);font-weight:700;text-transform:uppercase}
+.serif{font-family:var(--serif)}
+.small{font-size:9.5px;line-height:1.8;color:var(--muted)}
+.rule{border-top:1px solid var(--line);margin:14px 0}
+.page-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:18px}
+.page-head span:first-child{font-size:8px;letter-spacing:.16em;color:var(--muted)}
+.page-head span:last-child{font-size:8px;letter-spacing:.1em;color:var(--orange)}
+
+/* cover */
+.cover-page .page-inner{padding:0;display:flex;flex-direction:column}
+.cover-top{display:flex;justify-content:space-between;align-items:flex-start;padding:24px 26px 0}
+.cover-brand{font-family:var(--serif);font-size:14px;letter-spacing:.08em}
+.cover-brand small{display:block;font-family:var(--sans);font-size:6.5px;letter-spacing:.16em;color:var(--muted);margin-top:3px}
+.cover-meta{text-align:right;font-size:6.5px;line-height:1.8;letter-spacing:.14em;color:var(--muted)}
+.cover-copy{padding:30px 30px 0}
+.cover-eyebrow{font-size:7px;letter-spacing:.22em;color:var(--deep)}
+.cover-title{margin-top:10px;font-family:var(--serif);font-weight:600;line-height:.95;color:var(--ink)}
+.cover-title span{display:block;font-size:78px;letter-spacing:.03em;line-height:1.03}
+.cover-title em{display:block;font-family:var(--serif);font-size:24px;font-style:normal;font-weight:400;letter-spacing:.2em;color:var(--deep);margin-top:8px}
+.cover-sub{margin-top:15px;font-size:10px;line-height:1.9;color:var(--muted)}
+.cover-strips{position:relative;left:auto;right:auto;bottom:auto;margin-top:auto;height:226px;flex:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.cover-strip{position:relative;overflow:hidden}
+.cover-strip img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.04)}
+.cover-strip span{position:absolute;left:0;right:0;bottom:0;padding:9px 6px 8px;background:rgba(251,246,236,.92);font-family:var(--serif);font-size:16px;color:var(--ink);text-align:center}
+.cover-foot{position:relative;left:auto;right:auto;bottom:auto;margin:0 30px;flex:none;display:flex;justify-content:space-between;font-size:7px;letter-spacing:.1em;color:var(--muted);border-top:1px solid var(--line);padding:8px 0 18px}
+.cover-stamp{position:absolute;right:30px;top:268px;width:76px;height:76px;border:1px dashed var(--orange);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--deep);transform:rotate(8deg)}
+.cover-stamp b{display:block;font-family:var(--serif);font-size:21px;font-weight:400;line-height:1}
+.cover-stamp small{font-size:6px;letter-spacing:.12em}
+
+/* how to */
+.how-title{font-family:var(--serif);font-size:37px;line-height:1.3;font-weight:600;margin:2px 0 12px}
+.how-lead{font-size:12px;line-height:1.9;color:#5C4D45}
+.how-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}
+.how-step{border-top:2px solid var(--orange);padding-top:8px}
+.how-step b{display:block;font-family:var(--serif);font-size:19px;font-weight:400;color:var(--orange)}
+.how-step span{display:block;font-size:10px;line-height:1.7;margin-top:4px;color:#5C4D45}
+.point-list{border-top:1px solid var(--line);margin-top:3px}
+.point-row{display:grid;grid-template-columns:20px 1fr 34px;gap:7px;align-items:baseline;padding:5.5px 0;border-bottom:1px solid var(--line2)}
+.point-row b{font-family:var(--serif);font-size:11px;color:var(--orange);font-weight:400}
+.point-row span{font-size:9.5px}
+.point-row em{font-style:normal;font-size:7px;letter-spacing:.06em;color:var(--muted);text-align:right}
+
+/* season */
+.season-title{display:flex;align-items:flex-end;gap:12px;margin:2px 0 10px}
+.season-title b{font-family:var(--serif);font-size:64px;font-weight:400;line-height:.85;color:var(--sd)}
+.season-title div{padding-bottom:2px}
+.season-title span{display:block;font-size:7.5px;letter-spacing:.14em;color:var(--sd)}
+.season-title h2{font-family:var(--serif);font-size:25px;font-weight:600;line-height:1.28;margin-top:3px}
+.season-photo{width:100%;height:210px;object-fit:cover;display:block;margin:0 0 10px;filter:saturate(1.03)}
+.season-lead{font-size:10.5px;line-height:1.75;color:#5C4D45;margin-bottom:8px}
+.stations{display:grid;gap:0}
+.station{display:grid;grid-template-columns:30px 1fr 78px;gap:9px;align-items:center;border-top:1px solid var(--line);padding:10px 0}
+.station:last-child{border-bottom:1px solid var(--line)}
+.station-no{font-family:var(--serif);font-size:18px;color:var(--sd);line-height:1}
+.station h3{font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.32;margin:0}
+.station p{font-size:10.5px;line-height:1.6;color:#5C4D45;margin-top:3px}
+.station .tag{display:inline-block;font-size:7px;letter-spacing:.1em;color:var(--sd);margin-bottom:2px}
+.stamp{
+  width:78px;height:78px;border:1.4px dashed var(--sd);border-radius:50%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  color:var(--sd);background:transparent;transition:.2s;flex:none;
+}
+.stamp b{font-family:var(--serif);font-size:19px;font-weight:400;line-height:1}
+.stamp small{font-size:6px;letter-spacing:.1em}
+.stamp:hover{border-style:solid;transform:rotate(-4deg) scale(1.04)}
+.stamp.is-stamped{border-style:solid;background:var(--sd);color:var(--paper);transform:rotate(-7deg)}
+.stamp.is-stamped small{color:rgba(255,255,255,.8)}
+.stamp.is-stamped b::after{content:" ✓";font-size:11px}
+.page-stamp-count{font-size:7.5px;letter-spacing:.1em;color:var(--muted);margin-top:8px}
+
+/* summary */
+.summary-title{font-family:var(--serif);font-size:35px;line-height:1.3;font-weight:600;margin:2px 0 9px}
+.summary-lead{font-size:11px;line-height:1.8;color:#5C4D45}
+.mini-stamps{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:16px 0 13px}
+.mini-stamp{border:1px solid var(--line);aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--muted);font-size:6.5px;transition:.2s;text-align:center;padding:2px}
+.mini-stamp b{font-family:var(--serif);font-size:16px;font-weight:400;line-height:1}
+.mini-stamp.is-on{background:var(--orange);border-color:var(--orange);color:var(--paper);transform:rotate(-3deg)}
+.mini-stamp.is-on b{color:var(--paper)}
+.final-stamp{display:flex;align-items:center;gap:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin-top:3px}
+.final-stamp .seal{width:74px;height:74px;border:1px dashed var(--orange);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:22px;color:var(--orange);flex:none}
+.final-stamp p{font-size:10px;line-height:1.7;color:#5C4D45}
+.final-stamp b{display:block;font-family:var(--serif);font-size:12px;font-weight:600;color:var(--ink);margin-bottom:2px}
+.write-block{margin-top:13px}
+.write-block span{display:block;font-size:8px;letter-spacing:.1em;color:var(--muted);margin-bottom:5px}
+.write-line{border-bottom:1px dashed rgba(46,38,34,.22);height:22px}
+.reset-btn{margin-top:12px;font-size:8px;letter-spacing:.08em;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+
+/* back */
+.back-page .page-inner{justify-content:center;text-align:center;background:var(--paper)}
+.back-page .kicker{color:var(--orange)}
+.back-title{margin-top:16px;font-family:var(--serif);font-size:46px;line-height:1.4;font-weight:600}
+.back-sub{margin-top:14px;font-size:10px;line-height:1.9;color:var(--muted)}
+.back-seasons{display:flex;justify-content:center;gap:0;margin:28px 0 20px}
+.back-seasons span{width:58px;padding:10px 0;font-family:var(--serif);font-size:22px;border-top:3px solid var(--sc)}
+.back-seasons span:nth-child(1){--sc:var(--spring)}.back-seasons span:nth-child(2){--sc:var(--summer)}.back-seasons span:nth-child(3){--sc:var(--autumn)}.back-seasons span:nth-child(4){--sc:var(--winter)}
+.back-foot{position:absolute;left:30px;right:30px;bottom:22px;border-top:1px solid var(--line);padding-top:8px;display:flex;justify-content:space-between;font-size:7px;letter-spacing:.1em;color:var(--muted)}
+
+/* controls */
+.controls{flex:none;height:58px;display:flex;align-items:center;justify-content:center;gap:16px;z-index:20}
+.nav-btn{width:32px;height:32px;border:1px solid rgba(46,38,34,.32);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:15px;color:var(--ink);transition:.2s}
+.nav-btn:hover{background:var(--ink);color:var(--paper)}
+.nav-btn:disabled{opacity:.25;cursor:default;background:transparent;color:var(--ink)}
+.page-dots{display:flex;gap:5px}
+.page-dot{width:5px;height:5px;border:1px solid var(--ink);border-radius:50%;padding:0;background:transparent;transition:.2s}
+.page-dot.on{background:var(--ink);border-color:var(--ink)}
+.page-count{font-size:6px;letter-spacing:.1em;color:var(--muted);min-width:50px;text-align:center}
+.hint{position:absolute;left:3.4vw;bottom:16px;font-size:5.5px;letter-spacing:.1em;color:rgba(46,38,34,.55)}
+.print-hint{position:absolute;right:3.4vw;bottom:16px;font-size:5.5px;letter-spacing:.1em;color:rgba(46,38,34,.55)}
+.print-hint a{border-bottom:1px solid rgba(46,38,34,.55);padding-bottom:2px}
+@media(max-width:700px){
+  .topline{height:60px;padding:0 16px;gap:10px}
+  .brand{font-size:15px;gap:8px}.brandmark{width:26px;height:26px;font-size:13px}
+  .brand small{font-size:5px}
+  .progress-wrap{font-size:6px;gap:7px}
+  .progress-dots{gap:3px}.progress-dots i{width:5px;height:5px}
+  .print-link{display:none}
+  .viewer{padding:8px 0 2px}
+  .book{transform:none;box-shadow:12px 18px 34px rgba(55,42,33,.25)}
+  .book:hover{transform:none}
+  .controls{height:48px;gap:12px}
+  .hint{display:none}.print-hint{display:none}
+  .page-count{font-size:5.5px;min-width:44px}
+}
+@media(max-height:620px){
+  .topline{height:52px}.controls{height:44px}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topline">
+    <div class="brand"><span class="brandmark">花</span><span>花园四季<small>GARDEN PASSPORT</small></span></div>
+    <div class="progress-wrap">
+      <span>我的印章</span>
+      <span class="progress-dots" id="progressDots"></span>
+      <b id="stampCount">0 / 8</b>
+    </div>
+    <a class="print-link" href="花园四季打卡折页.pdf" target="_blank">打印折页 ↗</a>
+  </header>
+
+  <main class="viewer" id="viewer">
+    <div class="book" id="book">
+      <section class="z-page cover-page is-current" data-page="0">
+        <div class="page-inner">
+          <div class="cover-top">
+            <div class="cover-brand">花香诗韵<small>WUHAN · DONGXIHU</small></div>
+            <div class="cover-meta">GARDEN<br>PASSPORT<br>2027</div>
+          </div>
+          <div class="cover-copy">
+            <p class="cover-eyebrow">FOUR SEASONS · EIGHT STAMPS</p>
+            <h1 class="cover-title"><span>花园四季</span><em>打卡手册</em></h1>
+            <p class="cover-sub">从 00 荣誉广场出发。<br>走到花开、树荫、花盘和温室里，<br>把八个点位盖成一条自己的路线。</p>
+          </div>
+          <div class="cover-strips">
+            <div class="cover-strip"><img src="assets/spring.jpg" alt="春季" /><span>春</span></div>
+            <div class="cover-strip"><img src="assets/summer.jpg" alt="夏季" /><span>夏</span></div>
+            <div class="cover-strip"><img src="assets/autumn.jpg" alt="秋季" /><span>秋</span></div>
+            <div class="cover-strip"><img src="assets/winter.jpg" alt="冬季" /><span>冬</span></div>
+          </div>
+          <div class="cover-stamp"><b>00</b><small>START</small></div>
+          <div class="cover-foot"><span>8 个点位 · 4 个季节 · 1 枚总章</span><span>带走你的花园记录</span></div>
+        </div>
+      </section>
+
+      <section class="z-page" data-page="1">
+        <div class="page-inner">
+          <div class="page-head"><span>00 / 使用说明</span><span>HOW TO PLAY</span></div>
+          <h2 class="how-title">拿着它，<br>在花园里走一圈。</h2>
+          <p class="how-lead">8 个点位，8 枚印章。没有固定路线，按自己的节奏走；每个点位盖一枚，回到 00 盖总章。</p>
+          <div class="how-steps">
+            <div class="how-step"><b>01</b><span>拿到折页，<br>翻到任意一季。</span></div>
+            <div class="how-step"><b>02</b><span>走到点位，<br>做一件小事。</span></div>
+            <div class="how-step"><b>03</b><span>盖一枚章，<br>写一句发现。</span></div>
+          </div>
+          <div class="point-list">
+            <div class="point-row"><b>00</b><span>荣誉广场</span><em>起点 / 总章</em></div>
+            <div class="point-row"><b>01</b><span>郁金香花田</span><em>春</em></div>
+            <div class="point-row"><b>02</b><span>樱花溪</span><em>春</em></div>
+            <div class="point-row"><b>03</b><span>温室大棚</span><em>夏</em></div>
+            <div class="point-row"><b>04</b><span>儿童林下空间</span><em>夏</em></div>
+            <div class="point-row"><b>05</b><span>向日葵大田</span><em>秋</em></div>
+            <div class="point-row"><b>06</b><span>花溪农场</span><em>秋</em></div>
+            <div class="point-row"><b>07</b><span>温室花事</span><em>冬</em></div>
+            <div class="point-row"><b>08</b><span>冬季工坊</span><em>冬</em></div>
+          </div>
+          <p class="small" style="margin-top:10px">印章在点位现场；找不到就问穿工作服的人。折页可以折起来带走，也可以铺平看整座花园。</p>
+          <span class="page-no">02</span>
+        </div>
+      </section>
+
+      <section class="z-page" data-page="2" style="--sd:var(--spring-d)">
+        <div class="page-inner">
+          <div class="page-head"><span>01 / 春</span><span>SPRING · 花开</span></div>
+          <div class="season-title"><b>春</b><div><span>SPRING / 花开的幕后</span><h2>先别急着给花取名字。</h2></div></div>
+          <img class="season-photo" src="assets/spring.jpg" alt="春季花田" />
+          <p class="season-lead">看花苞，也看叶子、土和照料的人。花开之前，故事早就开始了。</p>
+          <div class="stations">
+            <div class="station"><div class="station-no">01</div><div><span class="tag">郁金香花田</span><h3>找一朵还没开的花苞</h3><p>画下它旁边的叶子；它离地面多高？</p></div><button class="stamp" data-stamp="01" aria-label="在郁金香花田盖章"><b>01</b><small>盖章处</small></button></div>
+            <div class="station"><div class="station-no">02</div><div><span class="tag">樱花溪</span><h3>听 30 秒水声</h3><p>写下你听见的三种声音；哪一种最远？</p></div><button class="stamp" data-stamp="02" aria-label="在樱花溪盖章"><b>02</b><small>盖章处</small></button></div>
+          </div>
+          <p class="page-stamp-count">春 · 2 枚章</p>
+          <span class="page-no">03</span>
+        </div>
+      </section>
+
+      <section class="z-page" data-page="3" style="--sd:var(--summer-d)">
+        <div class="page-inner">
+          <div class="page-head"><span>02 / 夏</span><span>SUMMER · 照料</span></div>
+          <div class="season-title"><b>夏</b><div><span>SUMMER / 没有主角，仍需照顾</span><h2>花园交给树荫和温室。</h2></div></div>
+          <img class="season-photo" src="assets/summer.jpg" alt="夏季温室与树荫" />
+          <p class="season-lead">郁金香离开视线，叶子、风和浇水的人还在工作。找一找阴和晒的差别。</p>
+          <div class="stations">
+            <div class="station"><div class="station-no">03</div><div><span class="tag">温室大棚</span><h3>比一片阴叶和一片晒叶</h3><p>摸一摸温度，看叶面有没有水；哪一片更凉？</p></div><button class="stamp" data-stamp="03" aria-label="在温室大棚盖章"><b>03</b><small>盖章处</small></button></div>
+            <div class="station"><div class="station-no">04</div><div><span class="tag">儿童林下空间</span><h3>在树荫下坐 1 分钟</h3><p>风从哪边来？记下你听见的一个声音。</p></div><button class="stamp" data-stamp="04" aria-label="在儿童林下空间盖章"><b>04</b><small>盖章处</small></button></div>
+          </div>
+          <p class="page-stamp-count">夏 · 2 枚章</p>
+          <span class="page-no">04</span>
+        </div>
+      </section>
+
+      <section class="z-page" data-page="4" style="--sd:var(--autumn-d)">
+        <div class="page-inner">
+          <div class="page-head"><span>03 / 秋</span><span>AUTUMN · 接力</span></div>
+          <div class="season-title"><b>秋</b><div><span>AUTUMN / 土地交出接力棒</span><h2>花盘低头，种子开始旅行。</h2></div></div>
+          <img class="season-photo" src="assets/autumn.jpg" alt="秋季向日葵与农场" />
+          <p class="season-lead">收获不是结束，是把下一季藏进土里。看种子，也看一块正在休息的田。</p>
+          <div class="stations">
+            <div class="station"><div class="station-no">05</div><div><span class="tag">向日葵大田</span><h3>数一数花盘的圈</h3><p>不用数完；看种子从中心到边缘怎么排。</p></div><button class="stamp" data-stamp="05" aria-label="在向日葵大田盖章"><b>05</b><small>盖章处</small></button></div>
+            <div class="station"><div class="station-no">06</div><div><span class="tag">花溪农场</span><h3>找一块正在休息的土</h3><p>上面有什么？叶子、石子、还是刚冒头的芽？</p></div><button class="stamp" data-stamp="06" aria-label="在花溪农场盖章"><b>06</b><small>盖章处</small></button></div>
+          </div>
+          <p class="page-stamp-count">秋 · 2 枚章</p>
+          <span class="page-no">05</span>
+        </div>
+      </section>
+
+      <section class="z-page" data-page="5" style="--sd:var(--winter-d)">
+        <div class="page-inner">
+          <div class="page-head"><span>04 / 冬</span><span>WINTER · 等待</span></div>
+          <div class="season-title"><b>冬</b><div><span>WINTER / 把等待写进生命里</span><h2>颜色收进温室，手上还有活。</h2></div></div>
+          <img class="season-photo" src="assets/winter.jpg" alt="冬季温室三角梅" />
+          <p class="season-lead">看一盆正在催花的三角梅，也看一根枝条怎么被剪下、换盆、写标签。</p>
+          <div class="stations">
+            <div class="station"><div class="station-no">07</div><div><span class="tag">温室花事</span><h3>找到红与粉两色三角梅</h3><p>看苞片和真正的花在哪里；摸一摸盆土干不干。</p></div><button class="stamp" data-stamp="07" aria-label="在温室花事盖章"><b>07</b><small>盖章处</small></button></div>
+            <div class="station"><div class="station-no">08</div><div><span class="tag">冬季工坊</span><h3>看一根枝条被剪下</h3><p>画下剪口的位置；想一想，它接下来会去哪里？</p></div><button class="stamp" data-stamp="08" aria-label="在冬季工坊盖章"><b>08</b><small>盖章处</small></button></div>
+          </div>
+          <p class="page-stamp-count">冬 · 2 枚章</p>
+          <span class="page-no">06</span>
+        </div>
+      </section>
+
+      <section class="z-page" data-page="6">
+        <div class="page-inner">
+          <div class="page-head"><span>05 / 集章</span><span>MY GARDEN ROUTE</span></div>
+          <h2 class="summary-title">八枚章，<br>一条自己的路线。</h2>
+          <p class="summary-lead">不按顺序也没关系。每一枚章，都是你走到、看见、停留过的证据。</p>
+          <div class="mini-stamps" id="miniStamps"></div>
+          <div class="final-stamp">
+            <div class="seal">00</div>
+            <p><b>回到荣誉广场，盖最后一枚总章。</b>集满八枚，再来盖 00；也可以把这一页留给下一次。</p>
+          </div>
+          <div class="write-block"><span>今天的花园，用一句话带走</span><div class="write-line"></div></div>
+          <div class="write-block"><span>下一季，我想回来验证</span><div class="write-line"></div></div>
+          <button class="reset-btn" id="resetStamps" type="button">重新开始集章</button>
+          <span class="page-no">07</span>
+        </div>
+      </section>
+
+      <section class="z-page back-page" data-page="7">
+        <div class="page-inner">
+          <p class="kicker">SEE YOU NEXT SEASON</p>
+          <h2 class="back-title">花园会变，<br>你也会。</h2>
+          <p class="back-sub">下一季再来，带一枚新章。<br>把今天的问题留在折页里。</p>
+          <div class="back-seasons"><span>春</span><span>夏</span><span>秋</span><span>冬</span></div>
+          <p class="back-sub">花香诗韵 · 四季花园<br>武汉东西湖郁金香主题公园</p>
+          <div class="back-foot"><span>GARDEN PASSPORT / 2027</span><span>8 STAMPS · 4 SEASONS</span></div>
+          <span class="page-no">08</span>
+        </div>
+      </section>
+    </div>
+    <div class="hint">← → 翻页 / 点击印章打卡</div>
+    <div class="print-hint"><a href="花园四季打卡折页.pdf" target="_blank">下载可打印折页</a></div>
+  </main>
+
+  <footer class="controls">
+    <button class="nav-btn" id="prevBtn" aria-label="上一页">←</button>
+    <div class="page-dots" id="dots"></div>
+    <span class="page-count" id="pageCount">01 / 08</span>
+    <button class="nav-btn" id="nextBtn" aria-label="下一页">→</button>
+  </footer>
+</div>
+<script>
+(function(){
+  'use strict';
+  const STORAGE = 'garden-zine-stamps-v1';
+  const pages = Array.from(document.querySelectorAll('.z-page'));
+  const book = document.getElementById('book');
+  const dots = document.getElementById('dots');
+  const pageCount = document.getElementById('pageCount');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const stampCount = document.getElementById('stampCount');
+  const progressDots = document.getElementById('progressDots');
+  const miniStamps = document.getElementById('miniStamps');
+  const resetBtn = document.getElementById('resetStamps');
+  let current = 0, busy = false;
+  function fitBook(){
+    const w = window.innerWidth, h = window.innerHeight;
+    const narrow = w < 700;
+    const availW = w - (narrow ? 24 : 80);
+    const availH = h - 150;
+    const z = Math.max(.55, Math.min(availW / 480, availH / 720, 1));
+    book.style.zoom = z;
+  }
+  fitBook();
+  window.addEventListener('resize', fitBook);
+  let stamps = {};
+  try { stamps = JSON.parse(localStorage.getItem(STORAGE) || '{}') || {}; } catch (e) { stamps = {}; }
+
+  const stationNames = ['01 郁金香花田','02 樱花溪','03 温室大棚','04 儿童林下空间','05 向日葵大田','06 花溪农场','07 温室花事','08 冬季工坊'];
+
+  function save(){ try { localStorage.setItem(STORAGE, JSON.stringify(stamps)); } catch(e){} }
+  function count(){ return Object.keys(stamps).filter(k => stamps[k]).length; }
+  function buildDots(){
+    dots.innerHTML = pages.map((_,i) => `<button class="page-dot${i===current?' on':''}" data-go="${i}" aria-label="第 ${i+1} 页"></button>`).join('');
+    progressDots.innerHTML = stationNames.map((_,i) => `<i class="${stamps[String(i+1).padStart(2,'0')]?'on':''}"></i>`).join('');
+  }
+  function buildMini(){
+    miniStamps.innerHTML = stationNames.map((name,i) => {
+      const id = String(i+1).padStart(2,'0');
+      return `<div class="mini-stamp${stamps[id]?' is-on':''}" data-mini="${id}"><b>${id}</b><span>${name.slice(3)}</span></div>`;
+    }).join('');
+  }
+  function render(){
+    pages.forEach((p,i) => {
+      p.classList.toggle('is-current', i === current);
+      p.classList.remove('is-hidden');
+    });
+    pageCount.textContent = String(current+1).padStart(2,'0') + ' / 08';
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current === pages.length-1;
+    dots.querySelectorAll('.page-dot').forEach((d,i) => d.classList.toggle('on', i===current));
+    stampCount.textContent = count() + ' / 8';
+    progressDots.querySelectorAll('i').forEach((el,i)=>el.classList.toggle('on', !!stamps[String(i+1).padStart(2,'0')]));
+    buildMini();
+    document.querySelectorAll('.stamp').forEach(btn => {
+      const id = btn.dataset.stamp;
+      btn.classList.toggle('is-stamped', !!stamps[id]);
+      btn.querySelector('small').textContent = stamps[id] ? '已盖章' : '盖章处';
+    });
+  }
+  function go(dir){
+    if (busy) return;
+    const next = current + dir;
+    if (next < 0 || next >= pages.length) return;
+    busy = true;
+    const from = pages[current];
+    const to = pages[next];
+    const clone = from.cloneNode(true);
+    clone.classList.add('turn-page');
+    if (dir > 0) {
+      clone.classList.add('turn-left');
+      book.appendChild(clone);
+      from.classList.add('is-hidden');
+      to.classList.add('is-current');
+      requestAnimationFrame(()=>requestAnimationFrame(()=>clone.classList.add('is-turning')));
+      setTimeout(()=>{
+        clone.remove(); from.classList.remove('is-current'); from.classList.remove('is-hidden');
+        current = next; busy = false; render();
+      }, 800);
+    } else {
+      clone.classList.add('turn-right');
+      book.appendChild(clone);
+      from.classList.add('is-hidden');
+      to.classList.add('is-current');
+      requestAnimationFrame(()=>requestAnimationFrame(()=>clone.classList.add('is-turning')));
+      setTimeout(()=>{
+        clone.remove(); from.classList.remove('is-current'); from.classList.remove('is-hidden');
+        current = next; busy = false; render();
+      }, 800);
+    }
+  }
+  prevBtn.addEventListener('click', () => go(-1));
+  nextBtn.addEventListener('click', () => go(1));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+  });
+  dots.addEventListener('click', e => {
+    const b = e.target.closest('[data-go]'); if (!b) return;
+    const target = Number(b.dataset.go); if (target === current) return;
+    const dir = target > current ? 1 : -1;
+    if (target === current + dir) go(dir);
+  });
+  document.addEventListener('click', e => {
+    const stamp = e.target.closest('[data-stamp]');
+    if (stamp) {
+      e.preventDefault();
+      const id = stamp.dataset.stamp;
+      if (stamps[id]) return;
+      stamps[id] = true; save(); render();
+      stamp.animate([{transform:'scale(.9) rotate(-8deg)'},{transform:'scale(1.08) rotate(-7deg)'},{transform:'scale(1) rotate(-7deg)'}], {duration:320,easing:'ease-out'});
+      return;
+    }
+    if (e.target.closest('#resetStamps')) {
+      if (confirm('清空 8 枚印章，重新开始？')) { stamps = {}; save(); render(); }
+    }
+  });
+  let startX = null, startY = null;
+  book.addEventListener('pointerdown', e => { if (e.target.closest('button,a')) return; startX = e.clientX; startY = e.clientY; });
+  window.addEventListener('pointerup', e => {
+    if (startX == null) return;
+    const dx = e.clientX - startX, dy = e.clientY - startY;
+    startX = null; startY = null;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)) go(dx < 0 ? 1 : -1);
+  });
+  buildDots(); render();
+})();
+</script>
+</body>
+</html>
