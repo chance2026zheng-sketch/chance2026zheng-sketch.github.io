@@ -1,0 +1,1969 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>花香诗韵 · 四季守护课程方案｜武汉东西湖郁金香主题公园</title>
+<meta name="description" content="花香诗韵 · 四季守护课程方案：六类客群、四季课程矩阵、六层递进、首期半日营、旅游季 2 小时体验课与学生任务卡，提交武汉东西湖郁金香主题公园。">
+<meta name="theme-color" content="#FAF5EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FAF5EA'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23DF7A33'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23FAF5EA'/%3E%3C/svg%3E">
+<style>
+/* ============ 1. 设计变量 ============ */
+:root{
+  --cream:#FCF8EF;
+  --cream-2:#F8F0E3;
+  --paper:#FFFDF8;
+  --ink:#3A302C;
+  --ink-2:#6B5C54;
+  --ink-3:#8A7B71;
+  --orange:#DF7A33;
+  --orange-deep:#B9551C;
+  --orange-soft:#F8E6D2;
+  --pink:#F2A6B8;
+  --pink-soft:#FBE9ED;
+  --pink-deep:#A9506A;
+  --blue:#A6D9EC;
+  --blue-soft:#EDF7FA;
+  --blue-deep:#3F7E96;
+  --yellow:#E9D86B;
+  --yellow-soft:#FAF5DA;
+  --yellow-deep:#86731E;
+  --purple:#B7A5DE;
+  --purple-soft:#F2EDFA;
+  --purple-deep:#6B5A9A;
+  --line:rgba(58,48,44,.12);
+  --line-2:rgba(58,48,44,.07);
+  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --shadow:0 30px 70px -46px rgba(90,60,40,.45);
+  --nav:260px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:var(--sans);font-size:15px;line-height:1.78;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(52% 34% at 88% 4%,rgba(242,166,184,.16),transparent 70%),
+    radial-gradient(46% 30% at 4% 30%,rgba(166,217,236,.14),transparent 70%),
+    radial-gradient(40% 26% at 76% 78%,rgba(233,216,107,.11),transparent 70%),
+    radial-gradient(44% 30% at 20% 96%,rgba(183,165,222,.12),transparent 70%);
+}
+h1,h2,h3,h4,p,dl,dd{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,textarea{font:inherit;color:inherit}
+ul,ol{margin:0;padding:0;list-style:none}
+::selection{background:#F5DFAF;color:#2E2622}
+:focus-visible{outline:2px solid var(--orange-deep);outline-offset:3px;border-radius:4px}
+.serif{font-family:var(--serif)}
+.nowrap{white-space:nowrap}
+.wrap{width:min(1120px,calc(100% - 80px));margin-inline:auto}
+.section{position:relative;padding:104px 0;scroll-margin-top:20px}
+.section.tight{padding:56px 0}
+.kicker{font-size:11px;letter-spacing:.18em;color:var(--ink-3);text-transform:uppercase;font-weight:600}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.1em;color:var(--orange-deep)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--orange)}
+.sec-head{max-width:820px;margin-bottom:46px}
+.sec-no{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;font-family:var(--serif);font-size:13px;color:var(--orange-deep);margin-bottom:16px}
+.sec-head .kicker{display:block}
+.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.1vw,42px);line-height:1.35;letter-spacing:.01em;margin:12px 0 16px}
+.sec-lead{font-size:15px;line-height:1.95;color:var(--ink-2);max-width:760px}
+.legend-row{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px}
+.legend-note{font-size:12px;color:var(--ink-3);display:flex;gap:8px;align-items:flex-start;line-height:1.75;max-width:520px}
+.legend-dot{width:9px;height:9px;border:1.5px solid var(--orange);border-radius:50%;display:inline-block;flex:none;margin-top:5px;background:rgba(223,122,51,.07)}
+
+/* ============ 2. 待确认标记 ============ */
+.pending{width:18px;height:18px;flex:none;display:inline-grid;place-items:center;border:1.5px solid var(--orange);border-radius:50%;margin:0 3px;vertical-align:-3px;background:rgba(223,122,51,.06);position:relative;transition:.2s}
+.pending::before{content:"";position:absolute;inset:-8px;border-radius:50%}
+.pending::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--orange);transition:background .2s}
+.pending:hover,.pending:focus-visible{background:var(--orange);box-shadow:0 0 0 4px rgba(223,122,51,.16);transform:scale(1.06)}
+.pending:hover::after,.pending:focus-visible::after{background:#fff}
+
+/* ============ 3. 按钮 / 标签 ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:11px 20px;border-radius:999px;border:1px solid transparent;font-size:13.5px;font-weight:600;letter-spacing:.02em;white-space:nowrap;transition:.2s}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 16px 34px -18px rgba(185,85,28,.7)}
+.btn-primary:hover{background:var(--orange-deep);transform:translateY(-2px)}
+.btn-primary:active{transform:translateY(0)}
+.btn-ghost{background:rgba(255,253,247,.65);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{background:#F6E9D8;border-color:rgba(223,122,51,.35);transform:translateY(-1px)}
+.btn-small{min-height:38px;padding:8px 16px;font-size:12.5px}
+.btn[disabled]{opacity:.38;cursor:default;transform:none;box-shadow:none}
+.text-btn{font-size:11.5px;color:var(--ink-3);text-decoration:underline;text-underline-offset:4px;padding:8px 0;min-height:36px}
+.text-btn:hover{color:var(--orange-deep)}
+.link-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 2px;font-size:12.5px;color:var(--orange-deep);font-weight:600;border-bottom:1px solid transparent}
+.link-btn:hover{border-bottom-color:var(--orange)}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12px;color:var(--ink-2);background:rgba(255,253,247,.7)}
+
+/* ============ 4. 进度 / 跳转 ============ */
+.scroll-progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:210;pointer-events:none}
+.scroll-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--orange) 55%,var(--yellow))}
+.skip{position:fixed;left:16px;top:-60px;z-index:500;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 10px 10px;font-size:13px;transition:top .2s}
+.skip:focus{top:0}
+
+/* ============ 5. 侧栏 ============ */
+.sidenav{position:fixed;inset:0 auto 0 0;width:var(--nav);z-index:120;display:flex;flex-direction:column;padding:34px 24px 24px;background:rgba(255,251,243,.84);backdrop-filter:blur(18px);border-right:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--orange);color:#FFF8EE;font-family:var(--serif);font-size:20px;box-shadow:0 10px 24px -14px rgba(185,85,28,.8);flex:none}
+.brand strong{display:block;font-family:var(--serif);font-size:17px;letter-spacing:.08em;font-weight:600;line-height:1.4}
+.brand small{display:block;font-size:10.5px;letter-spacing:.06em;color:var(--ink-3);margin-top:2px}
+.nav-close{display:none}
+.nav-list{margin-top:38px;display:flex;flex-direction:column;gap:3px}
+.nav-list a{display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:10px;font-size:13px;color:var(--ink-2);transition:.2s}
+.nav-list a .n{font-family:var(--serif);font-size:10.5px;color:var(--ink-3);min-width:18px;letter-spacing:.04em}
+.nav-list a:hover{background:#F7EBDD;color:var(--ink)}
+.nav-list a.active{background:#F7E8D5;color:var(--ink);font-weight:600;box-shadow:inset 2px 0 0 var(--orange)}
+.nav-list a.active .n{color:var(--orange-deep)}
+.nav-foot{margin-top:auto;padding-top:20px;border-top:1px solid var(--line);font-size:11px;line-height:1.9;color:var(--ink-3)}
+.nav-foot .dot-note{display:flex;gap:8px;align-items:flex-start;color:var(--ink-2);margin-bottom:14px;line-height:1.75}
+.nav-foot b{color:var(--ink-2);font-weight:600}
+.nav-foot p+p{margin-top:9px}
+.nav-backdrop{position:fixed;inset:0;z-index:110;background:rgba(44,33,27,.42);opacity:0;pointer-events:none;transition:opacity .25s}
+.topbar{display:none}
+main{margin-left:var(--nav)}
+
+/* ============ 6. 封面 ============ */
+.cover{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:120px 0 96px;
+  background:
+    radial-gradient(54% 48% at 82% 16%,rgba(242,166,184,.24),transparent 72%),
+    radial-gradient(46% 40% at 96% 64%,rgba(166,217,236,.24),transparent 72%),
+    radial-gradient(42% 36% at 10% 86%,rgba(233,216,107,.19),transparent 70%),
+    radial-gradient(40% 34% at 58% 104%,rgba(183,165,222,.21),transparent 72%);
+}
+.cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(58,48,44,.14),transparent)}
+.cover-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:48px;align-items:center}
+.cover-copy{position:relative;z-index:2}
+.cover h1{margin-top:24px;line-height:1}
+.t1{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(66px,8vw,116px);letter-spacing:.09em;color:var(--ink);line-height:1.08}
+.t2{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.5vw,32px);letter-spacing:.2em;color:var(--orange-deep);margin-top:20px}
+.tagline{margin-top:30px;max-width:520px;font-size:16.5px;line-height:2;color:var(--ink-2)}
+.cover-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.cover-foot{display:flex;align-items:center;gap:30px;margin-top:44px;flex-wrap:wrap}
+.cover-foot .date{font-size:12px;line-height:2;color:var(--ink-3);letter-spacing:.04em}
+.cover-foot .date strong{color:var(--ink);font-weight:600}
+.cover-art{display:grid;place-items:center;position:relative;z-index:1}
+.cover-scroll{position:absolute;left:0;right:0;bottom:26px;text-align:center;font-size:9.5px;letter-spacing:.34em;color:var(--ink-3)}
+.wheel-wrap{position:relative;width:min(438px,34vw);aspect-ratio:1}
+.wheel{position:absolute;inset:4%;border-radius:50%;background:conic-gradient(from -90deg,rgba(242,166,184,.85) 0 25%,rgba(166,217,236,.85) 25% 50%,rgba(233,216,107,.82) 50% 75%,rgba(183,165,222,.85) 75% 100%);box-shadow:0 46px 100px -56px rgba(90,60,40,.6);animation:float 10s ease-in-out infinite}
+.wheel::before{content:"";position:absolute;inset:15%;border-radius:50%;background:var(--cream);box-shadow:inset 0 0 0 1px rgba(58,48,44,.05)}
+.wheel::after{content:"";position:absolute;inset:1px;border-radius:50%;border:1px solid rgba(255,255,255,.75)}
+.wheel-center{position:absolute;inset:30%;border-radius:50%;z-index:2;background:var(--orange);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 26px 54px -30px rgba(185,85,28,.7),inset 0 0 0 1px rgba(255,255,255,.25)}
+.wheel-center span{font-family:var(--serif);font-size:64px;line-height:1;color:#FFF9F0}
+.wheel-center small{font-size:7.5px;letter-spacing:.22em;color:rgba(255,248,238,.82);margin-top:10px}
+.wlab{position:absolute;z-index:3;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:15px;background:var(--paper);border:1px solid rgba(58,48,44,.1);color:var(--ink-2);box-shadow:0 10px 24px -16px rgba(90,60,40,.5)}
+.w1{top:-1%;left:50%;transform:translateX(-50%)}
+.w2{top:50%;right:-2%;transform:translateY(-50%)}
+.w3{bottom:-1%;left:50%;transform:translateX(-50%)}
+.w4{top:50%;left:-2%;transform:translateY(-50%)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.cover .eyebrow,.cover .t1,.cover .t2,.cover .tagline,.cover .cover-meta,.cover .cover-foot,.cover .cover-art{animation:rise .85s cubic-bezier(.22,.8,.28,1) both}
+.cover .t1{animation-delay:.06s}.cover .t2{animation-delay:.12s}.cover .tagline{animation-delay:.18s}
+.cover .cover-meta{animation-delay:.24s}.cover .cover-foot{animation-delay:.3s}.cover .cover-art{animation-delay:.16s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* ============ 7. IP 命名 ============ */
+.ip-band{padding-bottom:22px}
+.ip-card{position:relative;display:grid;grid-template-columns:.94fr 1.06fr;gap:48px;background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:38px 42px;box-shadow:var(--shadow);overflow:hidden}
+.ip-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--orange),var(--pink))}
+.ip-copy h2{font-family:var(--serif);font-size:27px;margin:12px 0 12px;font-weight:600}
+.ip-copy p{font-size:13.5px;line-height:1.95;color:var(--ink-2)}
+.ip-form{display:flex;flex-direction:column;gap:14px;justify-content:center}
+.ip-options{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ip-option{position:relative;display:flex;flex-direction:column;gap:5px;padding:14px 13px 13px 34px;border:1px solid var(--line);border-radius:14px;background:#FFFDF8;cursor:pointer;font-size:14px;font-weight:600;transition:.2s}
+.ip-option small{font-weight:400;font-size:10.5px;color:var(--ink-3);line-height:1.6}
+.ip-option input{position:absolute;inset:0;opacity:0;cursor:pointer;margin:0}
+.ip-option::before{content:"";position:absolute;left:14px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--c,var(--orange))}
+.ip-option:nth-child(2){--c:var(--pink)}
+.ip-option:nth-child(3){--c:var(--purple)}
+.ip-option:hover{border-color:rgba(223,122,51,.5);transform:translateY(-1px)}
+.ip-option:has(input:checked){border-color:var(--orange);background:var(--orange-soft);box-shadow:0 0 0 1px var(--orange)}
+.ip-option:has(input:focus-visible){outline:2px solid var(--orange-deep);outline-offset:3px}
+.ip-custom{display:flex;align-items:center;gap:10px;font-size:11.5px;color:var(--ink-3)}
+.ip-custom input{flex:1;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13px;background:#fff;min-height:40px}
+.ip-custom input:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(223,122,51,.12)}
+.ip-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+
+/* ============ 8. 六层 ============ */
+.ladder{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:start;padding:4px 4px 14px}
+.rung{position:relative;margin-top:calc(var(--i) * 17px);min-height:224px;background:linear-gradient(180deg,var(--c-soft),#FFFCF5 78%);border:1px solid var(--line);border-radius:16px;padding:18px 16px 20px;transition:.25s}
+.rung::before{content:"";position:absolute;left:15px;right:15px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--c)}
+.rung:hover{transform:translateY(-4px);box-shadow:0 24px 44px -36px rgba(90,60,40,.5);border-color:rgba(58,48,44,.2)}
+.rung-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.rung-no{font-family:var(--serif);font-size:30px;line-height:1;color:var(--c-deep)}
+.rung-en{font-size:8.5px;letter-spacing:.16em;color:var(--ink-3)}
+.rung h3{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1.4;margin-bottom:9px}
+.rung p{font-size:12.5px;line-height:1.8;color:var(--ink-2)}
+
+/* ============ 9. 矩阵 ============ */
+.matrix-shell{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:22px;box-shadow:var(--shadow)}
+.matrix-head{display:grid;grid-template-columns:186px repeat(4,minmax(0,1fr));gap:10px;padding:4px 4px 14px}
+.matrix-head .mh{display:flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.12em;color:var(--ink-3);padding-left:6px}
+.matrix-head .mh i{width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
+.matrix-row{display:grid;grid-template-columns:186px repeat(4,minmax(0,1fr));gap:10px;padding:10px 0;border-top:1px dashed var(--line)}
+.matrix-row:first-child{border-top:0}
+.aud{padding:8px 6px 0}
+.aud strong{display:block;font-family:var(--serif);font-size:16px;font-weight:600}
+.aud small{display:block;margin-top:5px;font-size:11px;line-height:1.7;color:var(--ink-3)}
+.unit{position:relative;text-align:left;background:var(--tint);border:1px solid transparent;border-radius:14px;padding:14px;min-height:126px;display:flex;flex-direction:column;gap:8px;transition:.2s;color:var(--ink)}
+.unit:hover{transform:translateY(-2px);border-color:var(--c);box-shadow:0 14px 28px -24px rgba(90,60,40,.55)}
+.unit h3{font-family:var(--serif);font-size:14.5px;font-weight:600;line-height:1.55}
+.u-season{display:none}
+.u-layers{margin-top:auto;display:flex;gap:4px}
+.u-layers b{font-family:var(--serif);font-size:10px;font-weight:600;color:var(--ink-3);width:20px;height:20px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.72);border:1px solid rgba(58,48,44,.12)}
+.unit::after{content:"↗";position:absolute;top:12px;right:13px;font-size:11px;color:var(--c-deep);opacity:0;transition:opacity .2s}
+.unit:hover::after{opacity:1}
+.matrix-foot{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-start;margin-top:18px;font-size:11.5px;line-height:1.8;color:var(--ink-3)}
+.matrix-foot .layer-key{display:flex;flex-wrap:wrap;gap:6px 12px}
+.matrix-foot .layer-key span{display:inline-flex;gap:5px;align-items:center}
+.matrix-foot .layer-key b{font-family:var(--serif);color:var(--orange-deep);font-weight:600}
+.matrix-scroll-hint{display:none;font-size:11px;color:var(--ink-3);margin-top:8px}
+
+/* ============ 10. 叙事 ============ */
+.story-q{font-family:var(--serif);font-size:clamp(19px,2.3vw,27px);line-height:1.75;color:var(--ink-2);border-left:2px solid var(--orange);padding:2px 0 2px 22px;max-width:980px;margin:-8px 0 52px}
+.chapters{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-top:28px}
+.chapters::before{content:"";position:absolute;left:10px;right:10px;top:9px;height:1px;background:linear-gradient(90deg,var(--pink),var(--blue),var(--yellow),var(--purple))}
+.chapter{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px 21px 20px;display:flex;flex-direction:column;transition:.25s}
+.chapter:hover{transform:translateY(-3px);box-shadow:0 26px 50px -40px rgba(90,60,40,.55)}
+.chapter::before{content:"";position:absolute;top:-24px;left:21px;width:11px;height:11px;border-radius:50%;background:var(--c);border:2px solid var(--cream);box-shadow:0 0 0 1px rgba(58,48,44,.15)}
+.chapter .season{font-size:11px;letter-spacing:.16em;color:var(--c-deep);font-weight:600}
+.chapter h3{font-family:var(--serif);font-size:21px;line-height:1.45;margin:7px 0 16px;font-weight:600}
+.chapter dl{display:flex;flex-direction:column;gap:11px}
+.chapter dt{font-size:10px;letter-spacing:.12em;color:var(--ink-3)}
+.chapter dd{font-size:13px;line-height:1.8;color:var(--ink-2);margin-top:2px}
+.chapter .next{margin-top:auto;padding-top:15px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink-2);line-height:1.7}
+.chapter .next span{display:block;font-size:9.5px;letter-spacing:.12em;color:var(--orange-deep);margin-bottom:5px}
+.story-note{display:flex;gap:12px;align-items:flex-start;margin-top:24px;padding:16px 20px;background:rgba(255,252,245,.7);border:1px solid var(--line-2);border-radius:14px;font-size:12px;line-height:1.85;color:var(--ink-2)}
+.story-note .mark{font-family:var(--serif);font-size:11px;letter-spacing:.12em;color:var(--orange);flex:none;padding-top:3px}
+
+/* ============ 11. 半日营 ============ */
+.camp-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.camp-meta .pill{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:12px;color:var(--ink-2);display:inline-flex;align-items:center;gap:7px}
+.camp-meta .pill b{color:var(--ink);font-weight:600}
+.camp-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.camp-bar p{font-size:12px;color:var(--ink-3);line-height:1.7}
+.steps{display:flex;flex-direction:column;gap:10px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}
+.step.open{border-color:rgba(223,122,51,.45);box-shadow:0 22px 44px -38px rgba(90,60,40,.5)}
+.step-head{width:100%;display:grid;grid-template-columns:52px minmax(0,1fr) auto 104px 16px;gap:14px;align-items:center;padding:16px 20px;text-align:left}
+.step-no{font-family:var(--serif);font-size:19px;color:var(--orange-deep)}
+.step-name strong{display:block;font-family:var(--serif);font-size:16.5px;font-weight:600;line-height:1.5}
+.step-name small{display:block;font-size:11.5px;line-height:1.65;color:var(--ink-3);margin-top:3px}
+.step-layers{display:flex;gap:4px}
+.step-layers b{font-family:var(--serif);font-size:10px;font-weight:600;color:var(--ink-2);width:22px;height:22px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:#FFFDF8}
+.step-time{font-size:10.5px;color:var(--ink-3);text-align:right;display:inline-flex;align-items:center;justify-content:flex-end;gap:5px}
+.step-chev{width:16px;height:16px;position:relative;flex:none}
+.step-chev::before,.step-chev::after{content:"";position:absolute;background:var(--ink-2);transition:.25s}
+.step-chev::before{left:2px;top:7.5px;width:12px;height:1px}
+.step-chev::after{left:7.5px;top:2px;width:1px;height:12px}
+.step.open .step-chev::after{transform:rotate(90deg);opacity:0}
+.step-body{display:none;padding:0 20px 20px}
+.step.open .step-body{display:block}
+.step-cols{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:14px;border-top:1px dashed var(--line);padding-top:16px}
+.step-cols h4{font-size:10px;letter-spacing:.12em;color:var(--orange-deep);margin-bottom:6px;font-weight:600}
+.step-cols p{font-size:12.5px;line-height:1.85;color:var(--ink-2)}
+.step-cols .safe{background:#FCF3E5;border-radius:10px;padding:12px 14px;align-self:start}
+.camp-foot{margin-top:16px;font-size:11.5px;line-height:1.8;color:var(--ink-3)}
+
+/* ============ 12. 旅游季短课 ============ */
+.tour-panel{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:38px 40px;box-shadow:var(--shadow);display:grid;grid-template-columns:340px minmax(0,1fr);gap:52px;position:relative;overflow:hidden}
+.tour-panel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--blue),var(--pink),var(--yellow))}
+.tour-big{font-family:var(--serif);font-size:104px;line-height:.82;letter-spacing:-.02em;color:var(--orange)}
+.tour-big span{font-family:var(--sans);font-size:18px;letter-spacing:.06em;margin-left:10px;color:var(--ink-2)}
+.tour-kicker{margin-top:20px;font-size:9.5px;letter-spacing:.18em;color:var(--ink-3);text-transform:uppercase}
+.tour-copy{margin-top:12px;font-size:13px;line-height:1.9;color:var(--ink-2);max-width:330px}
+.tour-meta{margin-top:22px;border-top:1px solid var(--line)}
+.tour-meta div{display:grid;grid-template-columns:68px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line-2);font-size:11.5px;line-height:1.7}
+.tour-meta dt{font-size:10px;letter-spacing:.08em;color:var(--ink-3);padding-top:2px}
+.tour-meta dd{color:var(--ink-2)}
+.tour-steps li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px dashed var(--line)}
+.tour-steps li:first-child{border-top:0;padding-top:0}
+.tour-steps li span{font-family:var(--serif);font-size:12px;color:var(--orange);padding-top:4px}
+.tour-steps b{display:block;font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.4;margin-bottom:4px}
+.tour-steps p{font-size:12.5px;line-height:1.8;color:var(--ink-2);max-width:540px}
+.tour-note{margin-top:18px;font-size:11px;line-height:1.8;color:var(--ink-3)}
+
+/* ============ 13. 任务卡 ============ */
+.cards{background:linear-gradient(180deg,#FDF7ED 0%,#FBF3F4 52%,#FCF8F0 100%)}
+.cards-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.cards-head .sec-head{margin-bottom:0;max-width:720px}
+.cards-stage{margin-top:34px}
+.cards-viewport{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 4px 18px;cursor:grab;border-radius:10px}
+.cards-viewport::-webkit-scrollbar{display:none}
+.cards-track{display:flex;gap:20px;width:max-content;padding-right:4px}
+.task-card{flex:0 0 322px;scroll-snap-align:start;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px;min-height:432px;display:flex;flex-direction:column;position:relative;overflow:hidden;box-shadow:0 26px 54px -44px rgba(90,60,40,.55);transition:.25s}
+.task-card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--tc)}
+.task-card:hover{transform:translateY(-4px);box-shadow:0 34px 64px -46px rgba(90,60,40,.62);border-color:rgba(223,122,51,.3)}
+.tc-top{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.1em;color:var(--ink-3)}
+.tc-tag{background:var(--tc-soft);color:var(--tc-deep);padding:3px 10px;border-radius:999px;font-size:10px;letter-spacing:.08em;font-weight:600}
+.task-card h3{font-family:var(--serif);font-size:23px;line-height:1.42;margin:18px 0 6px;font-weight:600}
+.tc-role{font-size:10.5px;color:var(--ink-3);letter-spacing:.06em}
+.tc-lead{margin-top:14px;font-size:12.5px;line-height:1.9;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tc-fields{display:flex;flex-direction:column;margin-top:14px}
+.tc-fields span{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dotted rgba(58,48,44,.16);font-size:10.5px;color:var(--ink-3);line-height:1.6}
+.tc-fields span::after{content:"＋";font-size:10px;color:var(--tc-deep);opacity:.55;flex:none}
+.tc-foot{margin-top:auto;padding-top:14px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;align-items:center;font-size:10.5px;color:var(--ink-3);letter-spacing:.05em}
+.tc-foot .plus{font-size:14px;color:var(--orange-deep)}
+.cards-nav{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:2px}
+.car-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);display:grid;place-items:center;font-size:15px;transition:.2s}
+.car-btn:hover{background:var(--orange-soft);border-color:rgba(223,122,51,.45);transform:translateY(-1px)}
+.car-btn[disabled]{opacity:.32;cursor:default;transform:none}
+.car-count{font-family:var(--serif);font-size:12.5px;color:var(--ink-2);min-width:58px;text-align:center;letter-spacing:.06em}
+.car-dots{display:flex;gap:6px;margin-left:auto}
+.car-dots button{width:7px;height:7px;border-radius:50%;background:rgba(58,48,44,.18);padding:0;transition:.2s}
+.car-dots button.active{background:var(--orange);width:20px;border-radius:99px}
+.car-hint{width:100%;font-size:11px;color:var(--ink-3);margin-top:2px}
+
+/* ============ 14. 物料 ============ */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mat-card{border:1px solid var(--line);border-radius:20px;padding:26px 26px 24px;background:#FDF6E9}
+.mat-card.bring{background:#FBF2F4}
+.mat-head{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:16px}
+.mat-head::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--orange);flex:none}
+.mat-card.bring .mat-head::before{background:var(--pink)}
+.mat-head small{font-size:10.5px;font-family:var(--sans);font-weight:400;color:var(--ink-3);margin-left:auto;letter-spacing:.06em}
+.mat-list{display:flex;flex-direction:column;gap:11px}
+.mat-list li{position:relative;padding-left:18px;font-size:13px;line-height:1.8;color:var(--ink-2)}
+.mat-list li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;border:1px solid rgba(58,48,44,.35)}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.role{border-top:1px solid var(--line);padding-top:14px}
+.role b{display:block;font-family:var(--serif);font-size:15px;font-weight:600;margin-bottom:5px}
+.role p{font-size:12px;line-height:1.8;color:var(--ink-2)}
+.assess{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.assess h3{grid-column:1/-1;font-size:10.5px;letter-spacing:.12em;color:var(--orange-deep);font-weight:600}
+.assess b{display:block;font-family:var(--serif);font-size:14px;margin-bottom:4px}
+.assess p{font-size:11.5px;line-height:1.75;color:var(--ink-2)}
+
+/* ============ 15. 确认 ============ */
+.confirm{background:var(--cream-2)}
+.confirm-shell{background:var(--paper);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}
+.confirm-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;padding:24px 26px 18px;border-bottom:1px solid var(--line)}
+.confirm-intro{font-size:12.5px;color:var(--ink-2);line-height:1.85;max-width:560px}
+.confirm-intro strong{color:var(--orange-deep);font-family:var(--serif);font-size:15px}
+.progress-wrap{flex:0 1 270px;min-width:200px}
+.progress-label{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;color:var(--ink-3);margin-bottom:6px}
+.progress-label strong{font-family:var(--serif);font-size:15px;color:var(--ink);font-weight:600}
+.progress-track{height:6px;border-radius:99px;background:#EFE3D2;overflow:hidden}
+.progress-fill{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--orange));transition:width .3s}
+.toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:14px 26px;background:#FDF7EC;border-bottom:1px solid var(--line)}
+.toolbar .note{font-size:10.5px;color:var(--ink-3);line-height:1.6}
+.toolbar .spacer{flex:1}
+.table-scroll{overflow-x:auto}
+.confirm-table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:920px}
+.confirm-table th{text-align:left;padding:11px 12px;font-size:10px;letter-spacing:.1em;color:var(--ink-3);font-weight:600;background:#FBF3E6;border-bottom:1px solid var(--line);white-space:nowrap}
+.confirm-table th:nth-child(1){width:38px}
+.confirm-table th:nth-child(2){width:150px}
+.confirm-table th:nth-child(4){width:104px}
+.confirm-table th:nth-child(5){width:220px}
+.confirm-table th:nth-child(6){width:118px}
+.confirm-table td{padding:12px;border-bottom:1px solid var(--line-2);vertical-align:top;line-height:1.7}
+.confirm-table td strong{font-family:var(--serif);font-size:13px;font-weight:600;display:block;line-height:1.55}
+.row-num{font-family:var(--serif);font-size:11px;color:var(--ink-3)}
+.group-row td{background:#F6EADB;padding:9px 12px;font-size:11px;letter-spacing:.08em;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--line)}
+.confirm-table tr.item-row:hover td{background:#FFFCF6}
+.confirm-table tr.row-focus td{background:#FBEFDC}
+.confirm-table tr.row-flash td{animation:flashRow 2s ease}
+@keyframes flashRow{0%{background:#F9DFC2}100%{background:transparent}}
+.radio-group{display:flex;gap:6px}
+.radio-pill{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:38px;min-height:30px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:11.5px;color:var(--ink-2);cursor:pointer;transition:.2s}
+.radio-pill input{position:absolute;inset:0;opacity:0;cursor:pointer;margin:0}
+.radio-pill:hover{border-color:rgba(223,122,51,.5)}
+.radio-pill:has(input:checked){background:var(--orange-soft);border-color:var(--orange);color:var(--orange-deep);font-weight:600}
+.radio-pill:has(input:focus-visible){outline:2px solid var(--orange-deep);outline-offset:2px}
+.cell-input{width:100%;border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:11.5px;background:#fff;min-height:32px;transition:.2s}
+.cell-input::placeholder{color:#B9AAA0}
+.cell-input:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(223,122,51,.12)}
+.print-answer{display:none}
+.screen-only{display:inline}
+.print-only-text{display:none}
+.confirm-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px 26px;border-top:1px solid var(--line);font-size:10.5px;color:var(--ink-3)}
+
+/* ============ 16. 页脚 ============ */
+.site-footer{margin-left:var(--nav);background:#332A25;color:#F4E9DA;padding:72px 0 26px}
+.site-footer .kicker{color:#D8B98F}
+.site-footer h2{font-family:var(--serif);font-size:26px;color:#FFF8EC;margin:10px 0 0;font-weight:600}
+.footer-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:60px}
+.legal{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:12px}
+.legal li{position:relative;padding-left:16px;font-size:12px;line-height:1.9;color:#D9C9B9}
+.legal li::before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;border-radius:50%;background:#C98A4E}
+.contact dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin-top:18px;font-size:12.5px}
+.contact dt{font-size:11px;color:#A9968A}
+.contact dd{color:#F4E9DA;margin:0}
+.contact dd.blank{color:#CDBAA8;letter-spacing:.05em}
+.contact .small{font-size:11px;line-height:1.8;color:#A9968A;margin-top:18px}
+.footer-bottom{margin-top:54px;padding-top:18px;border-top:1px solid rgba(244,233,218,.15);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:10.5px;color:#A9968A}
+.footer-bottom a:hover{color:#fff}
+
+/* ============ 17. 浮层 ============ */
+.modal{position:fixed;inset:0;z-index:300;display:none;place-items:center;padding:24px}
+.modal.open{display:grid}
+.modal-backdrop{position:absolute;inset:0;background:rgba(46,35,29,.52);backdrop-filter:blur(6px);animation:fade .22s}
+.modal-card{position:relative;z-index:1;width:min(760px,100%);max-height:88vh;overflow:auto;background:var(--paper);border-radius:24px;padding:36px 38px;box-shadow:0 46px 110px -44px rgba(40,25,15,.65);animation:pop .24s cubic-bezier(.2,.8,.3,1)}
+.modal-close{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:20px;color:var(--ink-2);background:#F5EBDD;transition:.2s;z-index:2}
+.modal-close:hover{background:var(--orange-soft);color:var(--ink)}
+.unit-season{display:inline-flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.1em;color:var(--c-deep,var(--orange-deep));font-weight:600}
+.unit-season::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,var(--orange))}
+.unit-title{font-family:var(--serif);font-size:30px;line-height:1.45;font-weight:600;margin:10px 0 6px;padding-right:30px}
+.unit-aud{font-size:12px;color:var(--ink-3);letter-spacing:.04em}
+.layer-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.layer-chips span{font-size:10.5px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--ink-2);background:#FBF4E7}
+.layer-chips span b{font-family:var(--serif);color:var(--orange-deep);margin-right:3px}
+.unit-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.unit-grid>div{background:#FBF4E8;border:1px solid var(--line-2);border-radius:12px;padding:13px 15px}
+.unit-grid>div.full{grid-column:1/-1}
+.unit-grid>div.soft{background:#FFFDF8}
+.unit-grid span{display:block;font-size:10px;letter-spacing:.1em;color:var(--ink-3);margin-bottom:4px}
+.unit-grid p{font-size:13px;line-height:1.8}
+.modal-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;padding-top:16px;border-top:1px solid var(--line-2)}
+.modal-foot p{font-size:11px;color:var(--ink-3);line-height:1.7;max-width:420px}
+.card-modal{width:min(700px,100%)}
+.sheet-head{background:var(--tc-soft,#FBF3E6);border-radius:16px;border:1px solid var(--line-2);padding:24px;position:relative;overflow:hidden}
+.sheet-head::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--tc,var(--orange))}
+.sheet-kicker{font-size:10px;letter-spacing:.14em;color:var(--tc-deep,var(--orange-deep));font-weight:600}
+.sheet-head h3{font-family:var(--serif);font-size:30px;line-height:1.45;font-weight:600;margin:10px 0 8px}
+.sheet-head p{font-size:13px;line-height:1.9;color:var(--ink-2)}
+.sheet-block{margin-top:18px;border-top:1px dashed var(--line);padding-top:14px}
+.sheet-block h5{font-size:10.5px;letter-spacing:.1em;color:var(--orange-deep);margin-bottom:9px;font-weight:600}
+.sheet-block ul{display:flex;flex-direction:column;gap:7px}
+.sheet-block ul li{position:relative;padding-left:16px;font-size:12.5px;line-height:1.8;color:var(--ink-2)}
+.sheet-block ul li::before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;border-radius:50%;background:var(--orange)}
+.sheet-line{display:flex;gap:10px;align-items:baseline;border-bottom:1px dotted rgba(58,48,44,.25);padding:7px 0;font-size:12.5px;color:var(--ink-3)}
+.sheet-line strong{font-weight:500;color:var(--ink-2);flex:none}
+.sheet-line .blank{flex:1;height:1em}
+.sheet-extra{margin-top:14px;font-size:12.5px;line-height:1.9;color:var(--ink-2);background:#FCF6EB;border-radius:10px;padding:12px 14px}
+.sheet-note{background:#FBF3E6;border-left:2px solid var(--orange);padding:10px 14px;font-size:12px;line-height:1.8;color:var(--ink-2);border-radius:0 8px 8px 0;margin-top:18px}
+.card-modal-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line-2)}
+.card-modal-nav .car-count{flex:1}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);z-index:400;background:#332A25;color:#FFF6E8;padding:11px 20px;border-radius:999px;font-size:12.5px;opacity:0;pointer-events:none;transition:.25s;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:none}}
+
+/* ============ 18. 响应式 ============ */
+@media(max-width:1280px){
+  :root{--nav:0px}
+  html{scroll-padding-top:76px}
+  body{padding-top:62px}
+  main{margin-left:0}
+  .topbar{display:flex;position:fixed;top:0;left:0;right:0;height:62px;z-index:130;align-items:center;justify-content:space-between;padding:0 16px;background:rgba(255,251,243,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+  .t-brand{font-family:var(--serif);font-size:17px;letter-spacing:.06em;display:flex;align-items:baseline;gap:7px}
+  .t-brand small{font-size:9.5px;letter-spacing:.1em;color:var(--ink-3);font-family:var(--sans)}
+  .menu-btn{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);display:grid;place-content:center;gap:5px;background:var(--paper)}
+  .menu-btn span{display:block;width:19px;height:1.5px;background:var(--ink);transition:.25s}
+  body.nav-open .menu-btn span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  body.nav-open .menu-btn span:nth-child(2){opacity:0}
+  body.nav-open .menu-btn span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+  .sidenav{width:286px;transform:translateX(-105%);transition:transform .3s cubic-bezier(.25,.8,.3,1);box-shadow:30px 0 80px -30px rgba(50,35,25,.4);padding-top:84px}
+  body.nav-open .sidenav{transform:translateX(0)}
+  body.nav-open .nav-backdrop{opacity:1;pointer-events:auto}
+  body.nav-open{overflow:hidden}
+  .nav-close{display:none}
+  .nav-list{margin-top:30px}
+  .nav-foot{margin-top:28px}
+  .cover{min-height:calc(100vh - 62px);padding:88px 0 72px}
+  .wheel-wrap{width:min(360px,42vw)}
+  .ip-card{padding:30px;gap:30px}
+  .matrix-head,.matrix-row{grid-template-columns:158px repeat(4,minmax(0,1fr))}
+  .section{padding:82px 0}
+  .site-footer{margin-left:0}
+  .wrap{width:calc(100% - 64px)}
+}
+@media(max-width:1100px){
+  .cover-grid{grid-template-columns:1.1fr .9fr;gap:32px}
+  .wheel-wrap{width:min(320px,32vw)}
+  .t1{font-size:clamp(60px,7.4vw,88px)}
+  .ip-card{gap:34px}
+  .camp-meta .pill{font-size:11px}
+  .matrix-head,.matrix-row{grid-template-columns:150px repeat(4,minmax(0,1fr))}
+  .unit{padding:12px;min-height:118px}
+  .unit h3{font-size:13.5px}
+}
+@media(max-width:900px){
+  .cover-grid{grid-template-columns:1fr;gap:34px}
+  .cover-art{justify-items:start}
+  .wheel-wrap{width:min(300px,54vw)}
+  .cover{min-height:calc(100vh - 62px);padding:64px 0 54px}
+  .ip-card{grid-template-columns:1fr;gap:24px;padding:28px}
+  .ladder{grid-template-columns:1fr}
+  .rung{margin-top:0;margin-left:calc(var(--i) * 14px);min-height:0;padding:16px}
+  .matrix-head{display:none}
+  .matrix-row{grid-template-columns:1fr 1fr;gap:9px;padding:14px 0}
+  .aud{grid-column:1/-1;padding:4px 2px 2px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .aud small{margin-top:0}
+  .u-season{display:inline-block;font-size:9px;letter-spacing:.1em;color:var(--c-deep);font-weight:600}
+  .matrix-scroll-hint{display:block}
+  .chapters{grid-template-columns:1fr 1fr;gap:14px;padding-top:0}
+  .chapters::before{display:none}
+  .chapter::before{display:none}
+  .chapter{padding-top:22px}
+  .tour-panel{grid-template-columns:1fr;gap:30px;padding:28px}
+  .tour-big{font-size:84px}
+  .duo{grid-template-columns:1fr}
+  .roles{grid-template-columns:1fr 1fr}
+  .assess{grid-template-columns:1fr 1fr}
+  .step-cols{grid-template-columns:1fr;gap:12px}
+  .step-cols .safe{padding:10px 12px}
+  .task-card{flex-basis:min(78vw,320px)}
+  .footer-grid{grid-template-columns:1fr;gap:42px}
+  .camp-aside{display:none}
+}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 36px)}
+  .section{padding:66px 0}
+  .cover{padding:52px 0 40px}
+  .cover-art{display:none}
+  .cover-scroll{display:none}
+  .cover-foot{margin-top:32px;gap:20px}
+  .t1{font-size:clamp(56px,15vw,78px)}
+  .t2{font-size:clamp(19px,5vw,24px);letter-spacing:.14em}
+  .tagline{font-size:14.5px;line-height:1.95}
+  .rung{margin-left:calc(var(--i) * 8px)}
+  .ip-options{grid-template-columns:1fr}
+  .ip-option{flex-direction:row;align-items:center;gap:9px;padding:12px 14px 12px 34px}
+  .ip-option small{margin-left:auto;text-align:right}
+  .chapter,.chapter:nth-child(3){padding:22px 0 0;border-left:0}
+  .chapters{grid-template-columns:1fr}
+  .chapter:nth-child(n+2){margin-top:22px;border-top:1px solid var(--line-soft)}
+  .story-q{font-size:21px;margin-bottom:36px}
+  .step-head{grid-template-columns:44px minmax(0,1fr) auto 16px;padding:14px}
+  .step-layers,.step-time{display:none}
+  .step-body{padding:0 14px 16px}
+  .step-name strong{font-size:15px}
+  .step-name small{font-size:11px}
+  .camp-meta .pill{width:100%;justify-content:space-between}
+  .modal{padding:12px}
+  .modal-card{padding:28px 22px;max-height:92vh}
+  .unit-grid{grid-template-columns:1fr}
+  .unit-grid>div.full{grid-column:auto}
+  .unit-title,.sheet-head h3{font-size:23px}
+  .cards-nav{gap:10px}
+  .car-dots{margin-left:0;width:100%;justify-content:flex-start}
+  .footer-grid{gap:34px}
+  .site-footer{padding:54px 0 22px}
+  .legal li{font-size:11.5px}
+  .tour-panel{padding:24px 20px}
+  .tour-big{font-size:76px}
+}
+@media(max-width:640px){
+  .roles{grid-template-columns:1fr}
+  .assess{grid-template-columns:1fr}
+  .confirm-table{min-width:0;display:block}
+  .confirm-table thead{display:none}
+  .confirm-table tbody,.confirm-table tr,.confirm-table td{display:block;width:100%}
+  .confirm-table tr.item-row{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 12px 12px;background:#FFFDF8}
+  .confirm-table tr.item-row td{border:0;padding:5px 0;display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:start}
+  .confirm-table tr.item-row td::before{content:attr(data-label);font-size:10px;letter-spacing:.06em;color:var(--ink-3);padding-top:5px}
+  .confirm-table tr.item-row td[data-label="#"]{display:none}
+  .confirm-table tr.item-row td strong{font-size:14px}
+  .confirm-table .group-row{display:block;margin:18px 12px 8px;border:0;background:none;padding:0}
+  .confirm-table .group-row td{background:#EFE1CC;border-radius:8px;padding:8px 12px;font-size:10.5px}
+  .confirm-table tr.row-focus{outline:2px solid var(--orange);outline-offset:-2px}
+  .cell-input{font-size:16px;min-height:40px}
+  .radio-pill{min-height:36px;padding:5px 14px}
+  .confirm-table tr.item-row td .radio-group{justify-content:flex-start}
+  .task-card{flex-basis:min(84vw,320px);min-height:400px}
+  .card-modal-nav{flex-wrap:wrap}
+  .card-modal-nav .car-count{order:-1;width:100%;text-align:left}
+}
+@media(max-width:420px){
+  .wrap{width:calc(100% - 28px)}
+  #ideaTitle{font-size:26px}
+  .matrix-row{grid-template-columns:1fr}
+  .aud{padding-top:2px}
+  .chip{font-size:11px;padding:5px 10px}
+  .btn{padding:10px 16px}
+  .cover-foot .btn{width:100%}
+  .tour-big{font-size:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .wheel{animation:none}
+}
+
+/* ============ 19. 打印 ============ */
+@media print{
+  @page{size:A4 portrait;margin:13mm 12mm}
+  html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+  body{padding-top:0!important}
+  body::before{display:none!important}
+  *{box-shadow:none!important;text-shadow:none!important}
+  .scroll-progress,.sidenav,.topbar,.nav-backdrop,.skip,.cover-art,.cover-scroll,.season-index,
+  .car-btn,.car-dots,.car-hint,.cards-nav,.modal,.toast,.toolbar,.ip-actions,.btn,
+  .camp-bar .link-btn,.camp-bar,.text-btn,.ladder-hint,.matrix-scroll-hint{display:none!important}
+  main,.site-footer{margin-left:0!important}
+  .wrap{width:100%!important;max-width:none!important}
+  .section{padding:8mm 0 0!important;scroll-margin:0;border-top:1px solid #ddd!important}
+  .section.tight{padding:4mm 0 0!important}
+  .confirm{break-before:page}
+  .cover{min-height:0!important;padding:6mm 0 6mm!important;background:#fff!important;border:0;break-after:page;overflow:visible!important}
+  .cover-grid{grid-template-columns:1fr!important}
+  .cover .eyebrow,.cover .t1,.cover .t2,.cover .tagline,.cover .cover-meta,.cover .cover-foot{animation:none!important;opacity:1!important;transform:none!important}
+  .t1{font-size:44pt!important;letter-spacing:.08em}
+  .t2{font-size:15pt!important;margin-top:3mm!important}
+  .tagline{font-size:11pt!important;margin-top:3mm!important;line-height:1.8!important}
+  .cover-meta{gap:2mm!important;margin-top:4mm!important}
+  .cover-meta .chip{border:1px solid #ccc!important;padding:1.2mm 2.5mm!important;font-size:8pt}
+  .cover-foot{margin-top:4mm!important;gap:6mm!important}
+  .sec-head{margin-bottom:5mm!important;max-width:none}
+  .sec-no{border-color:#bbb;margin-bottom:2mm}
+  .sec-head h2{font-size:17pt!important;margin:1mm 0 2mm!important}
+  .sec-lead{font-size:9.5pt!important;line-height:1.7!important}
+  h3{font-size:11pt!important}
+  .ip-band{padding:0!important}
+  .ip-card{display:block!important;padding:4mm!important;border:1px solid #ccc!important;border-radius:0!important;break-inside:avoid;background:#fff!important}
+  .ip-card::before{display:none}
+  .ip-options{grid-template-columns:repeat(3,1fr)!important;gap:2mm!important;margin-top:2mm}
+  .ip-option{border:1px solid #ccc!important;padding:2mm 2mm 2mm 7mm!important;font-size:9pt;border-radius:0!important;background:#fff!important}
+  .ip-option small{font-size:7.5pt}
+  .ip-custom input,.cell-input{border:1px solid #bbb!important;background:#fff!important}
+  .ladder{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:2.5mm!important;padding:0!important}
+  .rung{margin:0!important;min-height:0!important;padding:3mm!important;border:1px solid #ccc!important;border-radius:0!important;break-inside:avoid;background:#fff!important}
+  .rung::before{display:none}
+  .rung-top{margin-bottom:2mm!important}
+  .rung-no{font-size:15pt!important}
+  .rung h3{font-size:10pt!important}
+  .rung p{font-size:8pt!important;line-height:1.55!important}
+  .matrix-shell{padding:2.5mm!important;border:1px solid #bbb!important;border-radius:0!important;background:#fff!important}
+  .matrix-head{display:grid!important;grid-template-columns:24mm repeat(4,1fr)!important;gap:1.5mm!important;padding:0 0 2mm!important;border-bottom:1px solid #999!important}
+  .matrix-head .mh{font-size:7.5pt!important}
+  .matrix-row{display:grid!important;grid-template-columns:24mm repeat(4,1fr)!important;gap:1.5mm!important;padding:1.5mm 0!important;border-top:1px solid #ddd!important;break-inside:avoid}
+  .matrix-row .aud{grid-column:auto!important;display:block!important;border:0!important;padding:0!important}
+  .aud strong{font-size:9pt}
+  .aud small{font-size:6.5pt!important}
+  .unit{min-height:0!important;background:#fff!important;border:1px solid #ddd!important;border-radius:0!important;padding:2mm!important;gap:1mm}
+  .unit h3{font-size:8pt!important;line-height:1.45!important}
+  .u-layers b{width:4mm!important;height:4mm!important;font-size:6.5pt!important}
+  .u-season{display:none!important}
+  .unit::after{display:none}
+  .matrix-foot{display:block!important;font-size:6.5pt!important;border-top:1px solid #999!important;margin-top:2mm!important;padding-top:1.5mm!important}
+  .chapters{display:grid!important;grid-template-columns:1fr 1fr!important;gap:2.5mm!important;padding:0!important;border:0!important}
+  .chapters::before,.chapter::before{display:none!important}
+  .chapter,.chapter+.chapter{padding:3mm!important;border:1px solid #ccc!important;border-left:1px solid #ccc!important;border-radius:0!important;break-inside:avoid;background:#fff!important}
+  .chapter h3{font-size:11pt!important;margin:1mm 0 2mm!important}
+  .chapter dd{font-size:8pt!important;line-height:1.55!important}
+  .chapter .next{font-size:8pt!important;border-top:1px solid #ddd!important}
+  .story-q{font-size:10pt!important;margin:0 0 4mm!important;padding-left:3mm!important;border-left:1px solid #999!important}
+  .story-note{font-size:7pt!important;border:1px solid #ddd!important;padding:2mm!important;background:#fff!important}
+  .story-note .mark{font-size:6.5pt!important}
+  .camp-meta{gap:1.5mm!important;margin-bottom:2mm!important}
+  .camp-meta .pill{font-size:8pt!important;padding:1.5mm 3mm!important;border:1px solid #ccc!important;border-radius:0!important;background:#fff!important}
+  .steps{gap:0!important}
+  .step{break-inside:avoid;page-break-inside:avoid;margin:0 0 2mm!important;border:1px solid #ccc!important;border-radius:0!important;background:#fff!important}
+  .step-head{grid-template-columns:9mm 1fr auto!important;padding:2.5mm 3mm!important;gap:2mm!important}
+  .step-body{display:block!important;padding:0 3mm 3mm!important}
+  .step-chev,.step-time,.step-layers{display:none!important}
+  .step-no{font-size:11pt!important}
+  .step-name strong{font-size:10pt!important}
+  .step-name small{font-size:7.5pt!important}
+  .step-cols{grid-template-columns:1fr 1fr 1fr!important;gap:2mm!important}
+  .step-cols h4{font-size:6.5pt!important;margin-bottom:1mm!important}
+  .step-cols p{font-size:7.5pt!important;line-height:1.55!important}
+  .step-cols .safe{background:#fff!important;padding:0!important}
+  .tour-panel{display:block!important;padding:3mm!important;border:1px solid #ccc!important;border-radius:0!important;background:#fff!important;box-shadow:none!important}
+  .tour-panel::before{display:none}
+  .tour-big{font-size:34pt!important}
+  .tour-meta div{font-size:7pt!important}
+  .tour-steps li{padding:1.5mm 0!important;border-top:1px solid #ddd!important}
+  .tour-steps b{font-size:9pt!important}
+  .tour-steps p{font-size:7.5pt!important}
+  .tour-note{font-size:7pt!important}
+  .cards{background:#fff!important}
+  .cards-stage{margin-top:3mm!important}
+  .cards-viewport{overflow:visible!important;padding:0!important}
+  .cards-track{display:grid!important;grid-template-columns:1fr 1fr!important;gap:2.5mm!important;width:auto!important;padding:0!important}
+  .task-card{flex:none!important;min-height:0!important;padding:3mm!important;break-inside:avoid;border:1px solid #ccc!important;border-radius:0!important;background:#fff!important;box-shadow:none!important}
+  .task-card::before{height:1mm!important}
+  .task-card h3{font-size:11pt!important;margin:2mm 0 1mm!important}
+  .tc-lead{font-size:7.5pt!important;display:block!important;-webkit-line-clamp:unset!important;line-height:1.6!important;margin-top:1.5mm!important}
+  .tc-top,.tc-role,.tc-foot{font-size:6.5pt!important}
+  .tc-fields{display:none!important}
+  .tc-foot span:last-child{display:none!important}
+  .duo{grid-template-columns:1fr 1fr!important;gap:3mm!important}
+  .mat-card{break-inside:avoid;background:#fff!important;border:1px solid #ccc!important;border-radius:0!important;padding:3mm!important}
+  .mat-head{font-size:10pt!important;margin-bottom:2mm!important}
+  .mat-list li{font-size:7.5pt!important;line-height:1.55!important}
+  .roles{grid-template-columns:repeat(3,1fr)!important;gap:3mm!important;margin-top:3mm!important}
+  .role p{font-size:7.5pt!important}
+  .assess{grid-template-columns:repeat(4,1fr)!important;padding:3mm!important;margin-top:3mm!important;background:#fff!important;border:1px solid #ccc!important}
+  .assess p{font-size:7pt!important;line-height:1.5!important}
+  .confirm{background:#fff!important}
+  .confirm-shell{border:1px solid #999!important;border-radius:0!important;box-shadow:none!important;background:#fff!important}
+  .confirm-top{padding:3mm!important;display:block!important;border-bottom:1px solid #999!important}
+  .confirm-intro{max-width:none!important}
+  .progress-wrap{display:none!important}
+  .table-scroll{overflow:visible!important}
+  .confirm-table{min-width:0!important;font-size:7.5pt!important;display:table!important}
+  .confirm-table thead{display:table-header-group!important}
+  .confirm-table tbody{display:table-row-group!important}
+  .confirm-table tr{display:table-row!important;break-inside:avoid;page-break-inside:avoid}
+  .confirm-table th,.confirm-table td{display:table-cell!important;padding:1.4mm 1.3mm!important;border-bottom:1px solid #ddd!important}
+  .confirm-table th{font-size:6.5pt!important;background:#f3f3f3!important;color:#333!important}
+  .confirm-table td{font-size:7.5pt!important;line-height:1.45!important}
+  .confirm-table td::before{display:none!important}
+  .confirm-table td strong{font-size:8pt!important}
+  .confirm-table .group-row td{background:#eee!important;padding:1.2mm 2mm!important;font-size:7pt!important}
+  .confirm-table .item-row{padding:0!important;border:0!important;margin:0!important;background:#fff!important}
+  .confirm-table .item-row td{background:#fff!important}
+  .radio-group,.cell-input{display:none!important}
+  .print-answer{display:block!important;font-size:7.5pt!important;min-height:0;color:#222;white-space:pre-wrap}
+  .confirm-foot{padding:2mm 3mm!important}
+  .site-footer{background:#fff!important;color:#111!important;padding:5mm 0 0!important;border-top:1px solid #999!important;break-before:page}
+  .site-footer h2{color:#111!important}
+  .site-footer .kicker{color:#666!important}
+  .legal li{color:#333!important;font-size:8pt!important}
+  .contact dt{color:#666!important}
+  .contact dd,.contact .small{color:#222!important}
+  .footer-bottom{color:#555!important;margin-top:5mm!important}
+  .footer-bottom a{display:none}
+  .screen-only{display:none!important}
+  .print-only-text{display:inline!important}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="topbar">
+  <a href="#cover" class="t-brand">花香诗韵 <small>四季守护</small></a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="sidenav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<aside class="sidenav" id="sidenav" aria-label="章节导航">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">花</span><div><strong>花香诗韵</strong><small>四季守护课程方案</small></div></div>
+  <button class="nav-close" id="navClose" type="button" aria-label="关闭导航">×</button>
+  <nav aria-label="页面章节">
+    <ul class="nav-list" id="navList">
+      <li><a href="#idea"><span class="n">01</span>课程理念</a></li>
+      <li><a href="#matrix"><span class="n">02</span>四季课程矩阵</a></li>
+      <li><a href="#story"><span class="n">03</span>四季叙事主线</a></li>
+      <li><a href="#camp"><span class="n">04</span>首期半日营</a></li>
+      <li><a href="#tour"><span class="n">05</span>旅游季 2 小时</a></li>
+      <li><a href="#cards"><span class="n">06</span>学生任务卡</a></li>
+      <li><a href="#materials"><span class="n">07</span>物料与分工</a></li>
+      <li><a href="#confirm"><span class="n">08</span>待确认事项</a></li>
+      <li><a href="#footer"><span class="n">09</span>方案说明</a></li>
+    </ul>
+  </nav>
+  <div class="nav-foot">
+    <p class="dot-note"><i class="legend-dot"></i><span>正文中的橙色圆点，点击可跳转到对应的待确认事项。</span></p>
+    <p>提交对象<br><b>武汉东西湖郁金香主题公园</b></p>
+    <p>2026 年 12 月 · 课程提案</p>
+  </div>
+</aside>
+<div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+<main id="main">
+<!-- 封面 -->
+<section class="cover" id="cover">
+  <div class="wrap cover-grid">
+    <div class="cover-copy">
+      <p class="eyebrow">武汉东西湖郁金香主题公园 · 课程提案</p>
+      <h1><span class="t1">花香诗韵</span><span class="t2">四季守护课程方案</span></h1>
+      <p class="tagline">从看见花，到理解一朵花背后的生命、土地、劳动与情绪。</p>
+      <div class="cover-meta">
+        <span class="chip">6 类客群</span>
+        <span class="chip">4 季课程</span>
+        <span class="chip">6 层递进</span>
+        <span class="chip">半日营 + 2h 短课</span>
+      </div>
+      <div class="cover-foot">
+        <p class="date">提交日期 <strong>2026 年 12 月</strong><br>版本 V1.0</p>
+        <a class="btn btn-primary" href="#idea">阅读方案 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="cover-art">
+      <div class="wheel-wrap" aria-hidden="true">
+        <div class="wheel"></div>
+        <span class="wlab w1">春</span>
+        <span class="wlab w2">夏</span>
+        <span class="wlab w3">秋</span>
+        <span class="wlab w4">冬</span>
+        <div class="wheel-center"><span>花</span><small>GARDEN KEEPER</small></div>
+      </div>
+    </div>
+  </div>
+  <p class="cover-scroll">SCROLL / 向下阅读</p>
+</section>
+
+<!-- IP 命名征集 -->
+<section class="section tight ip-band" id="ip" aria-labelledby="ipTitle">
+  <div class="wrap ip-card">
+    <div class="ip-copy">
+      <p class="kicker">IP NAMING · 角色命名</p>
+      <h2 id="ipTitle">为花园守护员取一个名字</h2>
+      <p>「花园守护员」是本方案贯穿四季的课程角色。以下三个候选名由课程方提出，邀请园区勾选或另行命名；定稿后将统一应用于任务卡、章节标识与守护记录册。角色名称、形象、标准色与品牌关系以园区定稿为准<button class="pending" type="button" data-go="ip-visual" aria-label="待园区确认：IP 与视觉规范"></button>。</p>
+    </div>
+    <form class="ip-form" id="ipForm" novalidate>
+      <div class="ip-options" role="radiogroup" aria-label="IP 候选名称">
+        <label class="ip-option">
+          <input type="radio" name="ipName" value="橙橙">
+          橙橙<small>呼应橙色主视觉，亲切好记</small>
+        </label>
+        <label class="ip-option">
+          <input type="radio" name="ipName" value="花小守">
+          花小守<small>点明守护员身份，语气温和</small>
+        </label>
+        <label class="ip-option">
+          <input type="radio" name="ipName" value="郁见">
+          郁见<small>取「郁金香」与「遇见」之意</small>
+        </label>
+      </div>
+      <label class="ip-custom">其他名字
+        <input type="text" id="ipCustom" name="ipCustom" maxlength="12" placeholder="填写自定义名称" autocomplete="off">
+      </label>
+      <div class="ip-actions">
+        <button class="btn btn-small btn-primary" type="submit">保存选择</button>
+        <span id="ipSaved" aria-live="polite">当前全文使用「花园守护员」</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- 01 课程理念 -->
+<section class="section" id="idea" aria-labelledby="ideaTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-no">01</span>
+      <p class="kicker">COURSE PHILOSOPHY</p>
+      <h2 id="ideaTitle">六层递进，让一次看花<span class="nowrap">成为一条完整的学习路径</span></h2>
+      <p class="sec-lead">课程从一朵花出发，沿着观察、探究、关系、劳动、表达与觉察逐层展开。每个单元至少覆盖三层；学员在真实园区里完成观察、判断、动手与讲述，而不只是听讲和打卡。</p>
+    </header>
+    <div class="ladder" id="ladder" aria-label="六层递进"></div>
+    <div class="legend-row">
+      <p class="legend-note"><i class="legend-dot" aria-hidden="true"></i>橙色圆点表示该项条件需由园区确认，点击可跳转到页面末尾的对应表单。</p>
+      <p class="legend-note">情绪觉察环节以自主感官观察、觉察与表达为主，尊重每位学员不同的感受与节奏。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 四季矩阵 -->
+<section class="section" id="matrix" aria-labelledby="matrixTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-no">02</span>
+      <p class="kicker">SIX AUDIENCES / FOUR SEASONS</p>
+      <h2 id="matrixTitle">六类客群，四季各有一组可执行的单元</h2>
+      <p class="sec-lead">同一座花园，在不同季节、对不同年龄与出行方式的访客呈现不同的入口。矩阵中的每个单元标注了它覆盖的学习层级；点击单元名称，可以查看目标、场地与活动概要。具体时长、点位与人数，将在园区确认后统一排期。</p>
+    </header>
+    <div class="matrix-shell">
+      <div class="matrix-head" id="matrixHead" aria-hidden="true"></div>
+      <div id="matrixBody"></div>
+    </div>
+    <p class="matrix-scroll-hint" aria-hidden="true">按客群分组展示，点击任一单元查看详情。</p>
+    <div class="matrix-foot">
+      <div class="layer-key" id="layerKey" aria-label="层级标记说明"></div>
+      <p>单元时长与场地按园区开放条件统一排期<button class="pending" type="button" data-go="budget" aria-label="待园区确认：预算、容量与时间"></button>。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 四季叙事 -->
+<section class="section" id="story" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-no">03</span>
+      <p class="kicker">SEASONAL NARRATIVE</p>
+      <h2 id="storyTitle">四季相续，守护是<span class="nowrap">一条连续的线</span></h2>
+      <p class="sec-lead">每一季都留下一个能被下一季接住的问题。学员在同一座花园里积累证据、更新理解，从观察员逐步成为照顾者、土地合作者与生命记录员。</p>
+    </header>
+    <p class="story-q">当花开着、花谢以后、花还没有开时，我们怎样理解并照顾生命、土地与自己？</p>
+    <div class="chapters" id="chapters"></div>
+    <div class="story-note">
+      <span class="mark">注 / NOTE</span>
+      <p>课程以「花园守护员」为贯穿角色，橙色用于任务夹、章节标识与守护记录册。复游依靠同一地点、同一问题的新证据：学员在不同季节回到同一观察点，比较花态、记录与理解的变化。角色名称与视觉规范以园区定稿为准<button class="pending" type="button" data-go="ip-visual" aria-label="待园区确认：IP 与视觉规范"></button>；夏季温室可停留条件<button class="pending" type="button" data-go="summer-plants" aria-label="待园区确认：夏季植物与环境"></button>、秋季可参加的具体农事<button class="pending" type="button" data-go="autumn-work" aria-label="待园区确认：秋季具体农事"></button>与冬季年宵花安排<button class="pending" type="button" data-go="winter-flowers" aria-label="待园区确认：冬季年宵花与种球"></button>，统一写入季度排期。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 首期半日营 -->
+<section class="section" id="camp" aria-labelledby="campTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-no">04</span>
+      <p class="kicker">FIRST HALF-DAY CAMP</p>
+      <h2 id="campTitle">首期半日营：<span class="nowrap">一朵花背后的半日</span></h2>
+      <p class="sec-lead">面向小学高段的首期课程，以赏花区安全步道、荣誉广场外围与温室获准教学区为课堂，把观察、探究、劳动、创作与情绪觉察串成一条完整的半日动线。</p>
+    </header>
+    <div class="camp-meta">
+      <span class="pill">客群 <b>小学高段（具体年级<button class="pending" type="button" data-go="cohort" aria-label="待园区确认：学校客群与年级"></button>）</b></span>
+      <span class="pill">时长 <b>半日（起止时间<button class="pending" type="button" data-go="budget" aria-label="待园区确认：预算、容量与时间"></button>）</b></span>
+      <span class="pill">场地 <b>赏花区 / 荣誉广场 / 温室（路线与容量<button class="pending" type="button" data-go="venue-open" aria-label="待园区确认：教学点位开放"></button>）</b></span>
+      <span class="pill">流程 <b>9 个环节</b></span>
+    </div>
+    <div class="camp-bar">
+      <p>点击每个环节，展开学员任务、资源与安全提示。</p>
+      <button class="link-btn" id="toggleSteps" type="button" aria-expanded="false">展开全部环节 <span aria-hidden="true">+</span></button>
+    </div>
+    <ol class="steps" id="steps"></ol>
+    <p class="camp-foot">所有起止时间、分钟数与转场安排以园区最终排期为准<button class="pending" type="button" data-go="budget" aria-label="待园区确认：预算、容量与时间"></button>；遇高温、雷电或雨天，课程按园区预案调整或延期。园艺操作由园区人员示范与复核，学员使用课程方自带的获准工具。</p>
+  </div>
+</section>
+
+<!-- 05 旅游季 2 小时体验课程 -->
+<section class="section" id="tour" aria-labelledby="tourTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-no">05</span>
+      <p class="kicker">TOURIST SEASON / SHORT COURSE</p>
+      <h2 id="tourTitle">旅游季：两小时体验课程</h2>
+      <p class="sec-lead">为旅游季到访的打卡人群设计一段轻量短课：看花、听讲解、做一页记录，把一次停留变成<span class="nowrap">有内容的体验</span>。单次 2 小时，随当季花期排班。</p>
+    </header>
+    <div class="tour-panel">
+      <div class="tour-statement">
+        <p class="tour-big">2<span>小时</span></p>
+        <p class="tour-kicker">ONE VISIT / ONE RECORD</p>
+        <p class="tour-copy">零基础可参与，轻装加入。由当季导览、定点观察、一页记录与自愿分享组成，适合散客、亲子与结伴游客在花期到访时加入。</p>
+        <dl class="tour-meta">
+          <div><dt>适合谁</dt><dd>旅游季到访的散客、亲子与结伴游客</dd></div>
+          <div><dt>课程形态</dt><dd>单次 2 小时体验课，随当季花期排班</dd></div>
+          <div><dt>带走什么</dt><dd>一张属于自己的花田记录、自然手记或冬日花事卡</dd></div>
+        </dl>
+      </div>
+      <ol class="tour-steps">
+        <li><span>01</span><div><b>花田导览</b><p>导览员带看当季花田与品种色块，说明花期、花态与园区正在进行的照料。</p></div></li>
+        <li><span>02</span><div><b>定点观察</b><p>在获准点位停留，用观察卡记录花、叶与环境；看见、猜想与想问的分开写。</p></div></li>
+        <li><span>03</span><div><b>一页记录</b><p>用速写、词语或图形完成一页属于自己的记录，以真实发现为先，画面程度不限。</p></div></li>
+        <li><span>04</span><div><b>分享与离场</b><p>愿意分享的学员说一句今天的发现，带走记录页；也可以把感受留给自己。</p></div></li>
+      </ol>
+    </div>
+    <p class="tour-note">旅游季高峰时段的集合点、分流路线与可停留点位，按园区现场安排执行<button class="pending" type="button" data-go="venue-open" aria-label="待园区确认：教学点位开放"></button>。本短课为独立产品，路线限于游客开放区域。</p>
+  </div>
+</section>
+
+<!-- 06 学生任务卡 -->
+<section class="section cards" id="cards" aria-labelledby="cardsTitle">
+  <div class="wrap">
+    <div class="cards-head">
+      <header class="sec-head">
+        <span class="sec-no">06</span>
+        <p class="kicker">STUDENT TASK CARDS</p>
+        <h2 id="cardsTitle">八张任务卡，把半日营<span class="nowrap">变成学员自己的记录</span></h2>
+        <p class="sec-lead">任务卡随课程进度逐张发放，文字、简图、箭头与符号都可以成为记录方式。学员可以按自己的节奏填写，留白也是一种记录，感受可以留给自己。</p>
+      </header>
+    </div>
+    <div class="cards-stage">
+      <div class="cards-viewport" id="cardsViewport" tabindex="0" role="region" aria-label="学生任务卡，可左右翻页">
+        <div class="cards-track" id="cardsTrack"></div>
+      </div>
+      <div class="cards-nav">
+        <button class="car-btn" id="cardPrev" type="button" aria-label="上一张任务卡">←</button>
+        <span class="car-count" id="cardCount">01 / 08</span>
+        <button class="car-btn" id="cardNext" type="button" aria-label="下一张任务卡">→</button>
+        <div class="car-dots" id="cardDots" aria-label="任务卡翻页导航"></div>
+        <p class="car-hint">点击卡片放大查看；← → 方向键翻页，Esc 关闭浮层。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 物料与分工 -->
+<section class="section" id="materials" aria-labelledby="materialsTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-no">07</span>
+      <p class="kicker">MATERIALS / DIVISION</p>
+      <h2 id="materialsTitle">园区与课程方，各自把擅长的事做好</h2>
+      <p class="sec-lead">园区提供真实的生产场景、植物与园艺指导；课程方带来课程设计、任务卡与教学执行。双方校准边界后，共同完成一次可复盘的课程。</p>
+    </header>
+    <div class="duo">
+      <article class="mat-card provide">
+        <h3 class="mat-head">园区提供<small>拟合作内容</small></h3>
+        <ul class="mat-list">
+          <li>获准教学点位与开放边界：赏花区、荣誉广场外围、温室教学区、林下空间与花溪农场。</li>
+          <li>郁金香品种与生产资料、带日期照片、可公开的管理记录。</li>
+          <li>可教学盆栽与真实劳动任务、用水、生产指导与后续养护。</li>
+          <li>园艺人员讲解、操作示范与劳动复核，以及旅游季的现场导览支持。</li>
+          <li>获准场地、休息清洁设施、饮水点与应急通道。</li>
+          <li>品牌与视觉规范文件，用于任务卡与记录册的统一呈现。</li>
+        </ul>
+      </article>
+      <article class="mat-card bring">
+        <h3 class="mat-head">课程方自带<small>课程执行包</small></h3>
+        <ul class="mat-list">
+          <li>任务夹、夹板、放大镜、画笔与八类任务卡。</li>
+          <li>生命周期图卡、时间排序卡、关系卡、大纸与彩笔。</li>
+          <li>获准手工具、量具、接水盘、适用手套与清洁用品，园区审核适用性。</li>
+          <li>主教、助教与课程执行团队，负责教学节奏与学员观察。</li>
+          <li>学生组织、学校对接、行前说明与活动记录；短课提供 2 小时用的单页记录卡。</li>
+          <li>保险与接待资料，按园区与学校要求提供。</li>
+        </ul>
+      </article>
+    </div>
+    <div class="roles">
+      <div class="role"><b>园区</b><p>把关生产操作与场地安全，提供植物、资料与园艺指导，确认可开放的点位及时段。</p></div>
+      <div class="role"><b>课程方</b><p>负责课程设计、任务卡与材料、教学执行与复盘，按园区规范使用场地与工具。</p></div>
+      <div class="role"><b>学校</b><p>承担学生组织、家长沟通与到离园衔接，配合完成行前说明与健康信息收集。</p></div>
+    </div>
+    <div class="assess">
+      <h3>评估方式 / 记录真实发生的学习</h3>
+      <div><b>知识</b><p>时间卡与过程图能否区分已知与未知，能否解释花开之前的过程。</p></div>
+      <div><b>技能</b><p>观察是否有依据，照料是否有判断，操作是否符合园艺人员指导。</p></div>
+      <div><b>情感</b><p>看见劳动与生命需要，尊重不同体验，感受的表达由学员自主选择。</p></div>
+      <div><b>运营</b><p>依据实际耗时、拥堵、物料损耗、生产影响与安全记录调整。</p></div>
+    </div>
+    <p class="camp-foot">物料数量、工具型号、人员配置、可提供范围与采购责任，在下方《待园区确认事项》中逐项确定<button class="pending" type="button" data-go="tools" aria-label="待园区确认：工具与耗材供应"></button>。</p>
+  </div>
+</section>
+
+<!-- 08 待确认事项 -->
+<section class="section confirm confirm-section" id="confirm" aria-labelledby="confirmTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-no">08</span>
+      <p class="kicker">CONFIRMATION</p>
+      <h2 id="confirmTitle">待园区确认事项</h2>
+      <p class="sec-lead">以下事项是课程落地前需要与园区共同确认的条件。请选择「有 / 无」，补充开放条件与对接人；填写内容保存在本机浏览器，可导出文本或打印。</p>
+    </header>
+    <div class="confirm-shell">
+      <div class="confirm-top">
+        <p class="confirm-intro">共 <strong id="rowCount">27</strong> 项确认内容，覆盖场地、植物农事、人员安全与品牌授权。<span class="screen-only">未填写的项目不影响方案阅读，<span class="nowrap">填写内容</span>会自动保存。</span><span class="print-only-text">请逐项勾选「有 / 无」，并在开放条件与对接人栏补充说明。</span></p>
+        <div class="progress-wrap">
+          <div class="progress-label"><span>填写进度</span><span><strong id="filledCount">0</strong> / <span id="totalCount">27</span> 项</span></div>
+          <div class="progress-track"><span class="progress-fill" id="progressFill"></span></div>
+        </div>
+      </div>
+      <div class="toolbar">
+        <button class="btn btn-small btn-primary" id="exportBtn" type="button">导出为文本</button>
+        <button class="btn btn-small btn-ghost" id="printBtn" type="button">打印本页</button>
+        <span class="note" id="saveState" aria-live="polite">填写内容自动保存在本机浏览器</span>
+        <span class="spacer"></span>
+        <button class="text-btn" id="clearBtn" type="button">清除本机记录</button>
+      </div>
+      <div class="table-scroll">
+        <table class="confirm-table" id="confirmTable">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">确认事项</th>
+              <th scope="col">需要确认的内容</th>
+              <th scope="col">有 / 无</th>
+              <th scope="col">开放条件</th>
+              <th scope="col">对接人</th>
+            </tr>
+          </thead>
+          <tbody id="confirmBody"></tbody>
+        </table>
+      </div>
+      <div class="confirm-foot">
+        <span>填写人 / 园区：＿＿＿＿＿＿</span>
+        <span>填写日期：＿＿＿＿＿＿</span>
+        <span>本页可导出文本，随方案一并提交</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 页脚 -->
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="kicker">09 / ABOUT THIS PROPOSAL</p>
+      <h2>方案说明</h2>
+      <ul class="legal">
+        <li>方案中的场地、植物与农事信息来自园区公开介绍与前期沟通。课程使用点位、时段与操作边界，以园区书面确认及本页《待园区确认事项》填写结果为准。</li>
+        <li>安全提示：郁金香不可食用，种球接触可能引发皮肤过敏。试点阶段以隔盘观察为主，不进行种球解剖或裸手触球；种球由教师用托盘展示。园艺操作由园区人员示范与复核，药剂与生产设备由园区专人操作，学员保持安全距离。</li>
+        <li>课程对应综合实践活动、劳动教育与研学旅行的课程方向，安全资料参考英国皇家园艺学会（RHS）植物安全资料。</li>
+        <li>本页人数、起止时间、分钟数、容量、场地与人员配置等执行数值，均以园区确认结果为准；页面表单用于收集园区意见，执行以双方书面确认件为准。</li>
+      </ul>
+    </div>
+    <div class="contact">
+      <p class="kicker">CONTACT</p>
+      <h2>联系课程方</h2>
+      <dl>
+        <dt>提交对象</dt><dd>武汉东西湖郁金香主题公园</dd>
+        <dt>课程方</dt><dd>花香诗韵课程组</dd>
+        <dt>对接人</dt><dd class="blank">＿＿＿＿＿＿</dd>
+        <dt>电话 / 微信</dt><dd class="blank">＿＿＿＿＿＿</dd>
+      </dl>
+      <p class="small">提交前补填对接信息。本页可直接打印或另存为 PDF，随方案一并提交。</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>花香诗韵 · 四季守护课程方案</span>
+    <span>2026.12 · 武汉东西湖</span>
+    <a href="#cover">回到顶部 ↑</a>
+  </div>
+</footer>
+</main>
+
+
+<!-- 单元详情浮层 -->
+<div class="modal" id="unitModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="unitTitle">
+    <button class="modal-close" type="button" data-close aria-label="关闭单元详情">×</button>
+    <p class="unit-season" id="unitSeason"></p>
+    <h3 class="unit-title" id="unitTitle"></h3>
+    <p class="unit-aud" id="unitAud"></p>
+    <div class="layer-chips" id="unitLayers"></div>
+    <div class="unit-grid">
+      <div><span>所属层级</span><p id="unitLayerText"></p></div>
+      <div><span>建议时长</span><p id="unitTime"></p></div>
+      <div class="full"><span>单元目标</span><p id="unitGoal"></p></div>
+      <div class="full"><span>场地</span><p id="unitVenue"></p></div>
+      <div class="full soft"><span>活动概要</span><p id="unitActivity"></p></div>
+    </div>
+    <div class="modal-foot">
+      <p>具体时长、点位与人数将在园区确认后统一排期。可在页面末尾的确认表中补充开放条件。</p>
+      <a class="btn btn-small btn-ghost" href="#confirm" data-close>查看待确认事项</a>
+    </div>
+  </div>
+</div>
+
+<!-- 任务卡放大浮层 -->
+<div class="modal" id="cardModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card card-modal" role="dialog" aria-modal="true" aria-labelledby="cardModalTitle">
+    <button class="modal-close" type="button" data-close aria-label="关闭任务卡">×</button>
+    <div class="card-sheet" id="cardSheet"></div>
+    <div class="card-modal-nav">
+      <button class="btn btn-small btn-ghost" id="cardModalPrev" type="button">← 上一张</button>
+      <span class="car-count" id="cardModalCount"></span>
+      <button class="btn btn-small btn-ghost" id="cardModalNext" type="button">下一张 →</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (sel, ctx) { return (ctx || document).querySelector(sel); };
+  var $$ = function (sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); };
+  var pad = function (n) { return String(n).padStart(2, '0'); };
+
+  /* ========== 数据 ========== */
+  var SEASONS = [
+    { key: 'spring', label: '春', sub: '花开', color: '#F2A6B8', soft: '#FBE9ED', deep: '#A9506A', tint: '#FDF3F5' },
+    { key: 'summer', label: '夏', sub: '照料', color: '#A6D9EC', soft: '#EDF7FA', deep: '#3F7E96', tint: '#F0F8FB' },
+    { key: 'autumn', label: '秋', sub: '接力', color: '#E9D86B', soft: '#FAF5DA', deep: '#86731E', tint: '#FBF7E4' },
+    { key: 'winter', label: '冬', sub: '等待', color: '#B7A5DE', soft: '#F2EDFA', deep: '#6B5A9A', tint: '#F5F1FA' }
+  ];
+  var SEASON_BY = {};
+  SEASONS.forEach(function (s) { SEASON_BY[s.key] = s; });
+
+  var LAYERS = [
+    { no: '①', en: 'LOOK', name: '观察认知', d: '用证据描述看见的花、叶与环境，分清看见与猜想。', color: '#F2A6B8', soft: '#FBE9ED', deep: '#A9506A' },
+    { no: '②', en: 'TRACE', name: '过程探究', d: '把花开之前的过程排成时间线，理解花期接续。', color: '#A6D9EC', soft: '#EDF7FA', deep: '#3F7E96' },
+    { no: '③', en: 'CONNECT', name: '生态关系', d: '连接水、土壤、光照与人的照料，画出关系。', color: '#B7A5DE', soft: '#F2EDFA', deep: '#6B5A9A' },
+    { no: '④', en: 'TEND', name: '劳动价值', d: '在真实园艺任务中判断、操作、复核与交接。', color: '#DF7A33', soft: '#FAEBDD', deep: '#B9551C' },
+    { no: '⑤', en: 'MAKE', name: '创造表达', d: '把发现转译为关系图、故事地图与讲述。', color: '#E9D86B', soft: '#FAF5DA', deep: '#86731E' },
+    { no: '⑥', en: 'FEEL', name: '情绪觉察', d: '在自主观察中觉察身体与情绪，允许不同感受。', color: '#D9A0AE', soft: '#F8EAED', deep: '#9A5566' }
+  ];
+
+  var AUDIENCES = [
+    { name: '小学低段', note: '具体观察 · 图像排序 · 单步骤操作，成人协助' },
+    { name: '小学高段', note: '比较证据 · 解释原因 · 区分所见与推测，分工完成判断、操作和复核' },
+    { name: '初中', note: '识别变量与证据局限 · 讨论生态与生产取舍' },
+    { name: '亲子家庭', note: '共同观察 · 协商决定，儿童主做、成人辅助' },
+    { name: '银发群体', note: '联系生活经验 · 自主表达，坐姿轻量，可休息退出' },
+    { name: '旅游季打卡人群', note: '到访即参与 · 单次 2 小时 · 轻量体验' }
+  ];
+
+  var UNITS = [
+    { id: 'sp-low', aud: '小学低段', s: 'spring', name: '花园守护员找花的变化', layers: [1, 2, 5], goal: '用简图与排序记录花、叶、花苞的变化，学会把看见与猜想分开。', activity: '在赏花区选一个观察点，完成一张“观察照”：画下花与叶的位置，写下确实看见的细节、想再确认的问题，并在小队里交换发现。', venue: '赏花区安全步道 · 荣誉广场外围' },
+    { id: 'sp-high', aud: '小学高段', s: 'spring', name: '一朵花背后的半日', layers: [1, 2, 3, 4, 5, 6], goal: '用证据串起花开之前的生命过程、环境需要与园艺劳动，完成幕后关系图。', activity: '赏花观察、过程排序、生态关系、真实园艺劳动、关系图创作与慢看表达，组成一条完整的半日动线。', venue: '赏花区安全步道 · 温室获准教学区' },
+    { id: 'sp-junior', aud: '初中', s: 'spring', name: '一场花期如何被安排？', layers: [1, 2, 3, 4, 5], goal: '理解花期由品种、温度与栽培安排共同决定，识别变量与证据的局限。', activity: '对比早中晚花点位与生产资料，访谈园艺人员，用时间线解释“花期如何被安排”，并列出还不能确定的因素。', venue: '赏花区 · 温室获准教学区' },
+    { id: 'sp-family', aud: '亲子家庭', s: 'spring', name: '一起照顾一朵花', layers: [1, 2, 4, 5, 6], goal: '亲子共同完成一次照顾，协商分工，留下家庭守护记录。', activity: '一起观察花与叶、判断植物当下的需要、完成一段获准照料，最后共写一张家庭守护卡。', venue: '赏花区 · 荣誉广场外围' },
+    { id: 'sp-senior', aud: '银发群体', s: 'spring', name: '花开有时，慢看有情', layers: [1, 4, 5, 6], goal: '慢看花色与形态，连接个人生活经验，自主表达感受。', activity: '坐姿轻量观察当季花卉，自主选择看、闻或只是坐着，用词语或图形记录，随时可以休息或退出。', venue: '赏花区 · 荣誉广场外围' },
+
+    { id: 'su-low', aud: '小学低段', s: 'summer', name: '叶子下面有什么？', layers: [1, 3, 4], goal: '观察叶片背面与土壤表层的小生命，建立“叶子下面也有世界”的认知。', activity: '在林下与花溪农场翻看落叶层，寻找昆虫痕迹与土壤小动物，用放大镜画下发现，并由园艺人员介绍夏季照料。', venue: '林下空间 · 花溪农场' },
+    { id: 'su-high', aud: '小学高段', s: 'summer', name: '谁在照顾夏天的花园？', layers: [1, 2, 3, 4], goal: '理解夏季花园的照料工作与植物需要，完成一份夏日照料记录。', activity: '观察温室与林下植物的状态，判断补水、遮阴与清洁任务，在园艺人员指导下完成照料并记录判断依据。', venue: '温室获准教学区 · 林下空间' },
+    { id: 'su-junior', aud: '初中', s: 'summer', name: '植物与人的夏日舒适边界', layers: [1, 2, 3, 5, 6], goal: '分析植物与人的夏日舒适边界，讨论温室微气候与游客体验的取舍。', activity: '在获准条件下记录温室与林下的温湿感受，比较通风、遮阴与停留位置，提出一条可执行的舒适边界建议。', venue: '温室获准教学区 · 林下空间' },
+    { id: 'su-family', aud: '亲子家庭', s: 'summer', name: '花园守护员的林下慢时光', layers: [1, 3, 4, 6], goal: '在树荫下放慢节奏，亲子共同完成一次五感观察。', activity: '林下听风、看叶脉、找光影，用画笔与词语记录，完成一张家庭慢时光卡。', venue: '林下空间 · 樱花溪' },
+    { id: 'su-senior', aud: '银发群体', s: 'summer', name: '林下听风，随心看叶', layers: [1, 3, 4, 6], goal: '在清凉时段进行感官唤醒，尊重个体节奏与退出权。', activity: '林下静坐，听风声与鸟鸣，看叶影移动，用一句话或一个图形记录此刻。', venue: '林下空间' },
+
+    { id: 'au-low', aud: '小学低段', s: 'autumn', name: '向日葵低头以后', layers: [1, 2, 4], goal: '观察向日葵低头后的种子与土地变化，理解收获也是新开始。', activity: '看花盘、观察种子（由园区人员取用），画“低头以后”的变化图，听农事人员讲收获的去向。', venue: '大田景观区' },
+    { id: 'au-high', aud: '小学高段', s: 'autumn', name: '一块田的接力计划', layers: [2, 3, 4, 5], goal: '把收获、整地、播种串成土地接力，完成一块田的接力计划。', activity: '参与获准的采收或播种工序，记录工序顺序与劳动者分工，绘制土地接力图并说明下一棒。', venue: '花溪农场 · 大田景观区' },
+    { id: 'au-junior', aud: '初中', s: 'autumn', name: '轮作是一道怎样的选择题？', layers: [2, 3, 4, 5], goal: '把轮作理解为一道有条件的生态选择题，讨论产量、土壤与市场。', activity: '对比向日葵、油菜、芝麻的轮作安排，访谈园艺人员，列出选择依据、代价与仍未知的信息。', venue: '大田景观区 · 花溪农场' },
+    { id: 'au-family', aud: '亲子家庭', s: 'autumn', name: '一家人的土地接力', layers: [1, 3, 4, 5], goal: '一家人共同完成一段土地劳动，理解食物与土地的关系。', activity: '家庭分工完成获准农事，记录劳动前后土地的变化，共写一张“土地接力”承诺。', venue: '花溪农场' },
+    { id: 'au-senior', aud: '银发群体', s: 'autumn', name: '种过的田，记得的秋', layers: [1, 4, 5, 6], goal: '借收获与土地回忆连接人生经验，在劳动中保持舒适与自主。', activity: '坐姿参与种子整理或轻量收获，讲述“种过的田”，完成一张秋日记忆卡。', venue: '花溪农场' },
+
+    { id: 'wi-low', aud: '小学低段', s: 'winter', name: '种球里面藏着什么？', layers: [1, 2, 5], goal: '认识种球的外形与储藏状态，用观察与绘画建立“等待”的概念。', activity: '观察托盘中的种球与标签，画一张种球档案，把“里面藏着什么”的猜想写下来，留到春天验证。', venue: '温室获准教学区' },
+    { id: 'wi-high', aud: '小学高段', s: 'winter', name: '种球的冬日档案', layers: [1, 2, 4, 5, 6], goal: '用记录理解种球状态与冬季照料，完成种球冬日档案。', activity: '建立种球观察档案，记录外观与标签变化，在温室完成获准的冬季照料，并约定春天回访。', venue: '温室获准教学区 · 室内备用空间' },
+    { id: 'wi-junior', aud: '初中', s: 'winter', name: '让花如期开放的条件', layers: [1, 2, 4, 5], goal: '分析温度、低温处理与栽培安排如何影响“如期开花”，区分可控与不可控条件。', activity: '读取生产资料与记录，画“开花条件”关系图，讨论生产计划中的取舍与风险。', venue: '温室获准教学区' },
+    { id: 'wi-family', aud: '亲子家庭', s: 'winter', name: '把等待种进日历', layers: [1, 2, 4, 5, 6], goal: '把等待变成家庭日历，共同约定下一次回访。', activity: '亲子制作“等待日历”，记录种球变化与家庭照料分工，写下春天想验证的问题。', venue: '温室获准教学区 · 荣誉广场外围' },
+    { id: 'wi-senior', aud: '银发群体', s: 'winter', name: '冬日花事与一封春信', layers: [1, 4, 5, 6], goal: '在年宵花与冬日花事中感受季节更替，留下给春天的信。', activity: '观赏获准的年宵花，自主选择闻香或远看，写一封“春信”或画一张冬日花事卡。', venue: '温室获准教学区 · 室内备用空间' },
+
+    { id: 'to-spring', aud: '旅游季打卡人群', s: 'spring', name: '两小时花期速写', layers: [1, 5, 6], goal: '在两小时内完成一次有导览的花田观察与速写，带走一张自己的花田记录。', activity: '跟随导览看春季花田与品种色块，选一个点位完成观察与速写，用一句话写下此刻的感受。', venue: '赏花区安全步道 · 荣誉广场外围', duration: '2 小时' },
+    { id: 'to-summer', aud: '旅游季打卡人群', s: 'summer', name: '林下两小时自然手记', layers: [1, 3, 6], goal: '在林下完成一段慢观察，记录声音、光影与植物状态。', activity: '沿林下步道慢行，听风声、看叶影，完成一页自然手记；可随时休息或退出。', venue: '林下空间 · 樱花溪', duration: '2 小时' },
+    { id: 'to-autumn', aud: '旅游季打卡人群', s: 'autumn', name: '花田两小时采收体验', layers: [1, 2, 4], goal: '理解一季作物从盛开到收获的过程，参与一段获准的轻量农事。', activity: '看花盘与种子，听农事人员讲收获去向，参与获准的轻量采收或种子整理，完成一张土地记录。', venue: '大田景观区 · 花溪农场', duration: '2 小时' },
+    { id: 'to-winter', aud: '旅游季打卡人群', s: 'winter', name: '温室两小时冬日花事', layers: [1, 5, 6], goal: '在温室里认识冬季花卉与种球，完成一张冬日花事卡。', activity: '观察获准的年宵花与种球，写一封给春天的短笺或画一张花事卡，带走自己的冬日记录。', venue: '温室获准教学区', duration: '2 小时' }
+  ];
+
+  var CHAPTERS = [
+    { s: 'spring', no: '春章', title: '花开的幕后', story: '从满园花色出发，寻找花开之前的生命过程与园艺劳动。', role: '观察员', result: '花的幕后档案', next: '花谢之后怎么办？' },
+    { s: 'summer', no: '夏章', title: '没有主角，仍需照顾', story: '郁金香离开视线，花园仍在生长，照料不能停。', role: '照顾者', result: '夏日照料记录', next: '土地如何继续生产？' },
+    { s: 'autumn', no: '秋章', title: '土地交出接力棒', story: '理解作物接续、收获播种与土地劳动的关系。', role: '土地合作者', result: '土地接力图', next: '收获后有哪些看不见的生命过程？' },
+    { s: 'winter', no: '冬章', title: '把等待写进生命里', story: '以记录理解种球状态，照顾眼前的植物。', role: '生命记录员', result: '四季守护册', next: '下一次春访，比较新的证据。' }
+  ];
+
+  var STEPS = [
+    { name: '入营集合', layers: [1], summary: '提出“花园里的花是怎么开出来的？” · 说明边界与分工', task: '从小队集合开始，认领今天的守护任务；用一句话提出自己最想弄清的问题，并写下出发卡上的好奇。', res: '任务卡、任务夹；集合点由园区指定。', safe: '清点人数，说明活动边界、求助手势与集合信号；确认每位学员知道走散后的等候位置。' },
+    { name: '赏花观察', layers: [1], summary: '比较获准点位的花态与叶片 · 分开记录看见与猜想', task: '在安全步道选择观察点，比较不同位置的花态与叶片；用发现卡分开记录“确实看见”“我的猜想”“还想问”。', res: '记录板、放大镜；观察点位由园区指定。', safe: '沿安全步道行走，绕开花坛，花朵留在枝头；观察时留意脚下与身边游客。' },
+    { name: '过程探究', layers: [2], summary: '用生产记录与图卡排序 · 标记资料与未知', task: '把老师提供的图片、图卡与园区资料排成时间线，标出“有线索”和“待查”，理解早中晚花的接续。', res: '园区生产资料、课程方生命周期图卡与时间排序卡。', safe: '示意资料与现场观察分开标注；图卡标注为示意资料，与现场记录分开整理。' },
+    { name: '生态关系', layers: [3], summary: '连接水、土壤、光照与管理劳动 · 画出关系', task: '把郁金香画在中央，连接水、土壤、光照与照料它的人；在箭头旁写清“发生了什么”，并留下未弄清的联系。', res: '关系卡、纸笔；观察区由园区指定。', safe: '以当天能看到的证据为准，未知之处保留问号；物种与检测结果以现场记录为准。' },
+    { name: '休息转场', layers: [6], summary: '饮水、如厕、舒适度自查 · 说明下一段任务', task: '补充饮水、如厕，做一次身体舒适度自查；听老师说明下一段劳动任务与安全要求。', res: '洗手间、饮水点与转场路线由园区安排。', safe: '留意疲劳、走失与滑倒风险；转场由带队人员前后照应，清点人数后出发。' },
+    { name: '园艺劳动', layers: [4], summary: '园艺人员说明真实需要 · 学员判断、操作、复核、整理', task: '听园艺人员说明今天真正需要完成的工作；先判断植物需要什么，再分工操作，完成后复核、整理工具、洗手并交接后续养护。', res: '真实劳动任务、可教学盆栽、水源与园艺指导由园区落实；课程方自带获准工具。', safe: '授权、示范、复核、清洁缺一不可；药剂与生产设备由园区专人操作，学员保持安全距离；工具使用前检查完好。' },
+    { name: '创造表达', layers: [5], summary: '汇集证据，制作幕后关系图 · 交流与修订', task: '把生命过程、环境与劳动证据汇集成《一朵花背后的世界》，用关系图、故事地图或连环画表达，并向小队讲述。', res: '大纸、彩笔、图卡；作品展示点由园区安排。', safe: '花朵留在枝头，创作以画笔与图卡完成；使用工具后归位，保持通道畅通。' },
+    { name: '慢观察', layers: [6], summary: '自主看花看叶或听环境声音 · 词语或图形表达', task: '找一个老师允许、安全又舒服的位置，自主看花、看叶或听环境声音；用词语或图形留下此刻，也可以把感受留给自己。', res: '安全安静点及休息条件由园区安排。', safe: '眼睛自然睁着，缓步慢行；触摸与闻花由学员自主选择，累了可以随时休息或退出。' },
+    { name: '结营交接', layers: [2, 5], summary: '整理改变的理解与夏季问题 · 清点人员物料', task: '翻看今天的记录，写下改变的理解与夏天想验证的问题；清点人员与物料，完成学校与园区的交接。', res: '带走卡、离营卡；集合点由园区指定。', safe: '按名单清点人数，确认每位学员与带队老师同行离场；物料与工具核对后交回。' }
+  ];
+
+  var ACCENTS = {
+    orange: { c: '#DF7A33', soft: '#FAEBDD', deep: '#B9551C' },
+    pink: { c: '#F2A6B8', soft: '#FBE9ED', deep: '#A9506A' },
+    blue: { c: '#A6D9EC', soft: '#EDF7FA', deep: '#3F7E96' },
+    purple: { c: '#B7A5DE', soft: '#F2EDFA', deep: '#6B5A9A' },
+    yellow: { c: '#E9D86B', soft: '#FAF5DA', deep: '#86731E' },
+    sand: { c: '#C9A87C', soft: '#F4ECE0', deep: '#8A6A3F' }
+  };
+
+  var CARDS = [
+    { type: '出发卡', layer: '安全约定', accent: 'orange', title: '和花园约个定', intro: '今天，你将成为“花香诗韵”的春日守护员。一起寻找：一朵花开放之前，经历了什么？谁在默默照顾它？', blockTitle: '今天的守护约定', bullets: ['观察留在安全区域，花朵留在枝头。', '植物留在花园里，种球由老师取用。', '动工具前，先听说明；照料之前，先问植物需要什么。', '不舒服、累了或需要帮助，及时告诉老师。', '听到集合提醒，和小队一起回到约定的位置。'], line: '今天，我想带着这个好奇出发', note: '文字、简图、箭头和符号都能帮你记录。不必填满每个空格，值得留下的发现，由你决定。' },
+    { type: '发现卡', layer: '观察认知', accent: 'pink', title: '先别急着给花取名字', intro: '选一朵你愿意多看一会儿的郁金香。看看花、叶和周围，换个角度，也许会有新发现。', blockTitle: '我的观察记录', lines: ['给它画一张“观察照”', '我给这个观察点起的名字', '我确实看见了', '这让我猜想', '我还想再看看，或者找人问问'], note: '花园守护员悄悄话：“我还不知道”也是有用的发现。' },
+    { type: '时间卡', layer: '过程探究', accent: 'blue', title: '把花开之前的故事补回来', intro: '眼前的花已经开放，故事却早就开始了。和队友看看老师提供的图片、图卡与园区资料，把找到的过程排成时间线。拿不准的位置，先留下问号。', blockTitle: '我们的生命时间线', lines: ['我们找到的生命片段（按先后排序）', '有线索的地方', '还想查清的地方（用“？”标记）', '这份线索来自：园区记录 / 带日期的照片 / 园艺人员介绍 / 其他'], extra: '有的花已经开了，有的还在等待。为什么来到同一个园子，不同时间会看到不同的花？把想法写在时间线旁，也可以讲给队友听。', note: '证据与猜想分开写，时间线会更有力量。' },
+    { type: '关系卡', layer: '生态关系', accent: 'purple', title: '花不能独自长大', intro: '把“郁金香”画在中央，替它找找身边的伙伴。可以从水、土壤、光照和照料它的人开始，也可以加入今天发现的其他联系。', blockTitle: '花的伙伴地图', lines: ['它身边的伙伴（水、土壤、光照、照料它的人）', '箭头旁：它们之间发生了什么？', '我们今天还没弄清楚的联系'], extra: '画一张“花的伙伴地图”，用箭头连起来；在箭头旁写写：它们之间发生了什么？', note: '有些关系要靠记录或继续观察才能了解，问号可以留着。' },
+    { type: '行动卡', layer: '劳动价值', accent: 'orange', title: '先判断，再照料', intro: '先听园艺人员介绍今天真正需要完成的工作。照顾植物，也包括知道什么时候先不动手。', blockTitle: '今天的真实劳动', lines: ['今天接到的工作', '它现在的样子', '我们为什么要这样做', '准备怎样分工', '实际做了什么，完成后注意到什么', '还需要交给谁继续照顾'], extra: '收工前：请老师或园艺人员复核；工具归位，整理场地；按指引洗手；把后续照顾的事交代清楚。', note: '判断在前，动作在后；真实的任务比重复的动作更有价值。' },
+    { type: '创作卡', layer: '创造表达', accent: 'yellow', title: '让大家看见花的幕后', intro: '如果有人只看到了漂亮的花，你想带他看见什么？和小队一起，把发现变成《一朵花背后的世界》。', blockTitle: '我们的作品', lines: ['作品标题', '我们想带他看见：花的经历 / 花的需要 / 人的劳动 / 我们的问号'], extra: '可以画故事地图、连环画，也可以用箭头连接。分享时，可以这样开口：“我们原来只注意到……后来发现……”“这个地方有证据，它来自……”“我们还想继续追问……”', note: '关系讲清楚，比画面漂亮更重要。' },
+    { type: '慢看卡', layer: '情绪觉察', accent: 'pink', title: '再和花待一会儿', intro: '找一个老师允许、安全又舒服的位置。可以看花、看叶，也可以听周围的声音。眼睛自然睁着，缓步慢行。', blockTitle: '此刻的感受', lines: ['刚到花园时，我', '现在，我'], extra: '这一次，先在花旁安静待一会儿。准备好了，再任选一种方式留下此刻：写一个词，画一条线或一个图形，写一句话，或者暂时留白。', note: '兴奋、平静、疲倦、没什么变化，都可以。你也可以把感受留给自己。' },
+    { type: '带走卡', layer: '发现与延续', accent: 'sand', title: '把好奇留给下一季', intro: '离开前，翻翻今天的记录。选出你愿意带走的发现，也给下一次相遇留下一个问题。', blockTitle: '带走与留下', lines: ['我想带走的发现', '下次看见一片花，我还会想到', '等到夏天，我想回来看看'], extra: '回到花园入口时，把今天的问题交给小队：哪一件事，是你想在下一次亲自验证的？', note: '春日守护员，今天的任务先到这里。花园还会变化，把你的问号收好，下次带着它再来。' }
+  ];
+
+  var CARD_PREVIEWS = [
+    ['花朵留在枝头', '工具先听说明', '感受可以留给自己'],
+    ['我确实看见了', '这让我猜想', '我还想问'],
+    ['生命片段排序', '标出有线索', '留下问号'],
+    ['花的伙伴', '箭头写关系', '未弄清的联系'],
+    ['今天的工作', '判断与分工', '复核与交接'],
+    ['故事地图', '证据来源', '我们的问号'],
+    ['刚到花园', '现在的我', '可以留白'],
+    ['带走的发现', '夏天想验证的', '下一季的问题']
+  ];
+
+  var GROUPS = [
+    { key: 'place', name: '场地与公共配套' },
+    { key: 'plants', name: '植物、农事与真实教学材料' },
+    { key: 'people', name: '人员、工具与安全保障' },
+    { key: 'brand', name: '品牌、经营与使用授权' }
+  ];
+
+  var ROWS = [
+    { id: 'venue-open', g: 'place', t: '教学点位开放', d: '温室、荣誉广场、林下、花溪农场、大田与生产区的课程使用范围、时段、禁区、核定容量与审批人。' },
+    { id: 'venue-route', g: 'place', t: '左右区教学通行', d: '连接路线、团队通行许可、实际距离与转场耗时；总平面图，以及生产动线与游客动线的冲突。' },
+    { id: 'venue-collect', g: 'place', t: '集合、讲解与展示空间', d: '集合点、讲解区、桌面操作区与作品展示区的具体位置、遮阴避雨条件、桌椅与展示设施。' },
+    { id: 'venue-indoor', g: 'place', t: '合格室内备用空间', d: '闲置铁皮房等室内空间的权属、消防用电、通风、改造许可与容量。' },
+    { id: 'venue-rest', g: 'place', t: '休息与无障碍条件', d: '座椅、平整通道、休息点，以及行动不便人员的可达性。' },
+    { id: 'venue-facility', g: 'place', t: '饮水、洗手、厕所与存储', d: '位置、可用性、洁净条件、饮水方式与材料存放处。' },
+
+    { id: 'labor-pot', g: 'plants', t: '真实劳动盆栽与任务', d: '可教学盆栽、真实劳动需要、授权操作、损耗处理与后续养护交接。' },
+    { id: 'tulip-data', g: 'plants', t: '郁金香品种与物候资料', d: '品种清单、色块图、早中晚花安排与当天可比较的点位。' },
+    { id: 'production-process', g: 'plants', t: '生产过程与种球处理', d: '到货、消毒、种植、起球、储藏、低温处理的实际流程，可公开记录的环节与操作禁限。' },
+    { id: 'production-records', g: 'plants', t: '生产记录、照片与访谈', d: '资料是否存在、可提供范围、来源日期与使用授权。' },
+    { id: 'summer-plants', g: 'plants', t: '夏季可用植物与环境', d: '花态、可移动盆栽、适宜观察时段、温室温热与通风条件、刺枝隔离。' },
+    { id: 'autumn-work', g: 'plants', t: '秋季具体农事', d: '实际农历、作物状态、可参加工序、种苗种子来源与去向。' },
+    { id: 'winter-flowers', g: 'plants', t: '冬季年宵花与种球', d: '年宵花品种、现货、可用数量、教学对象与种球实际状态。' },
+    { id: 'ecology', g: 'plants', t: '生态观察与土壤材料', d: '已有物种记录、可观察点与采样许可；无记录时以现场观察为准。' },
+
+    { id: 'cohort', g: 'people', t: '学校客群与年级', d: '首期半日营的具体年级、班级规模、学校组织方式与到离园安排。' },
+    { id: 'garden-guide', g: 'people', t: '园艺指导与生产配合', d: '可投入人员、时段、职责与后续养护交接人。' },
+    { id: 'staffing', g: 'people', t: '课程与学校人员配置', d: '接待人数、人员配比、岗位安排、支持与交接责任。' },
+    { id: 'tools', g: 'people', t: '工具与耗材供应', d: '园区可提供的项目；课程方自带项目、型号、数量与安全认可。' },
+    { id: 'chemical', g: 'people', t: '药剂、设备与生产隔离', d: '药剂使用记录、准入要求、安全进入条件、隔离设施与作业避让。' },
+    { id: 'weather', g: 'people', t: '天气停课与备用预案', d: '高温、雷电、雨天等停课调整标准、预警责任、通知机制与实际可用场地。' },
+    { id: 'firstaid', g: 'people', t: '急救与紧急联络', d: '现有急救保障、响应流程、集合疏散与联系人。' },
+    { id: 'insurance', g: 'people', t: '保险与学校接待要求', d: '团队接待资质、保险、属地执行要求与所需资料。' },
+
+    { id: 'ip-visual', g: 'brand', t: 'IP 与视觉规范', d: '角色名称与形态、橙色色值、标志文件与使用授权。' },
+    { id: 'brand', g: 'brand', t: '品牌关系与素材', d: '花香诗韵与七彩香芋的关系、联合署名与素材授权范围。' },
+    { id: 'revisit', g: 'brand', t: '连续记录与复游支持', d: '可长期观察点、记录保存方式、后续责任人与资源。' },
+    { id: 'budget', g: 'brand', t: '预算、容量与时间', d: '半日起止时间、含餐与否、人数上限、预算、采购与人员分工。' },
+    { id: 'data', g: 'brand', t: '数据与既有运营资料', d: '客流、客群比例、活动档案、成本等可提供的数据范围与口径。' }
+  ];
+
+  var KEY = 'hxsy_review_v1';
+  var state = { ip: { choice: '', custom: false }, answers: {} };
+  var storageOK = true;
+  try {
+    localStorage.setItem(KEY + '_test', '1');
+    localStorage.removeItem(KEY + '_test');
+  } catch (err) {
+    storageOK = false;
+  }
+  try {
+    var raw = storageOK ? JSON.parse(localStorage.getItem(KEY) || 'null') : null;
+    if (raw && typeof raw === 'object') {
+      if (raw.ip && typeof raw.ip === 'object') {
+        state.ip.choice = typeof raw.ip.choice === 'string' ? raw.ip.choice : '';
+        state.ip.custom = !!raw.ip.custom;
+      }
+      if (raw.answers && typeof raw.answers === 'object') {
+        state.answers = raw.answers;
+      }
+    }
+  } catch (err2) { /* 忽略损坏的本地数据 */ }
+
+  function toast(msg) {
+    var el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { el.classList.remove('show'); }, 2600);
+  }
+
+  function stamp() {
+    var d = new Date();
+    return d.getFullYear() + '/' + pad(d.getMonth() + 1) + '/' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+
+  function persist(immediate) {
+    clearTimeout(persist._t);
+    var write = function () {
+      if (!storageOK) { return; }
+      try {
+        localStorage.setItem(KEY, JSON.stringify(state));
+        $('#saveState').textContent = '已保存至本机 · ' + stamp();
+      } catch (err) {
+        storageOK = false;
+        $('#saveState').textContent = '本浏览器未启用本地保存，请使用「导出为文本」';
+      }
+    };
+    if (immediate) { write(); } else { persist._t = setTimeout(write, 260); }
+  }
+
+  /* ========== 渲染：六层阶梯 ========== */
+  function renderLadder() {
+    $('#ladder').innerHTML = LAYERS.map(function (l, i) {
+      return '<article class="rung" style="--i:' + i + ';--c:' + l.color + ';--c-soft:' + l.soft + ';--c-deep:' + l.deep + '">' +
+        '<div class="rung-top"><span class="rung-no">' + l.no + '</span><span class="rung-en">' + l.en + '</span></div>' +
+        '<h3>' + l.name + '</h3><p>' + l.d + '</p></article>';
+    }).join('');
+  }
+
+  /* ========== 渲染：四季矩阵 ========== */
+  function renderMatrix() {
+    $('#matrixHead').innerHTML = '<div class="mh">客群 / 季节</div>' + SEASONS.map(function (s) {
+      return '<div class="mh" style="--c:' + s.color + '"><i></i>' + s.label + ' · ' + s.sub + '</div>';
+    }).join('');
+
+    $('#matrixBody').innerHTML = AUDIENCES.map(function (a) {
+      var cells = SEASONS.map(function (s) {
+        var u = UNITS.filter(function (x) { return x.aud === a.name && x.s === s.key; })[0];
+        if (!u) { return ''; }
+        return '<button class="unit" type="button" data-unit="' + u.id + '" style="--c:' + s.color + ';--c-deep:' + s.deep + ';--tint:' + s.tint + '" aria-label="查看' + a.name + s.label + '季单元：' + u.name + '">' +
+          '<span class="u-season">' + s.label + '季</span>' +
+          '<h3>' + u.name + '</h3>' +
+          '<div class="u-layers">' + u.layers.map(function (n) { return '<b>' + LAYERS[n - 1].no + '</b>'; }).join('') + '</div>' +
+          '</button>';
+      }).join('');
+      return '<div class="matrix-row"><div class="aud"><strong>' + a.name + '</strong><small>' + a.note + '</small></div>' + cells + '</div>';
+    }).join('');
+
+    $('#layerKey').innerHTML = LAYERS.map(function (l) {
+      return '<span><b>' + l.no + '</b>' + l.name + '</span>';
+    }).join('');
+  }
+
+  /* ========== 渲染：四季叙事 ========== */
+  function renderChapters() {
+    $('#chapters').innerHTML = CHAPTERS.map(function (c) {
+      var s = SEASON_BY[c.s];
+      return '<article class="chapter" style="--c:' + s.color + ';--c-deep:' + s.deep + '">' +
+        '<span class="season">' + c.no + '</span>' +
+        '<h3>' + c.title + '</h3>' +
+        '<dl>' +
+        '<div><dt>故事</dt><dd>' + c.story + '</dd></div>' +
+        '<div><dt>学员角色</dt><dd>' + c.role + '</dd></div>' +
+        '<div><dt>成果</dt><dd>' + c.result + '</dd></div>' +
+        '</dl>' +
+        '<p class="next"><span>下一季的问题</span>' + c.next + '</p>' +
+        '</article>';
+    }).join('');
+  }
+
+  /* ========== 渲染：半日营环节 ========== */
+  function renderSteps() {
+    $('#steps').innerHTML = STEPS.map(function (st, i) {
+      return '<li class="step">' +
+        '<button class="step-head" type="button" aria-expanded="false" aria-controls="step-body-' + i + '">' +
+        '<span class="step-no">' + pad(i + 1) + '</span>' +
+        '<span class="step-name"><strong>' + st.name + '</strong><small>' + st.summary + '</small></span>' +
+        '<span class="step-layers">' + st.layers.map(function (n) { return '<b>' + LAYERS[n - 1].no + '</b>'; }).join('') + '</span>' +
+        '<span class="step-time">按园排期</span>' +
+        '<span class="step-chev" aria-hidden="true"></span>' +
+        '</button>' +
+        '<div class="step-body" id="step-body-' + i + '">' +
+        '<div class="step-cols">' +
+        '<div><h4>学员任务</h4><p>' + st.task + '</p></div>' +
+        '<div><h4>资源</h4><p>' + st.res + '</p></div>' +
+        '<div class="safe"><h4>安全提示</h4><p>' + st.safe + '</p></div>' +
+        '</div></div></li>';
+    }).join('');
+  }
+
+  /* ========== 渲染：学生任务卡 ========== */
+  function renderCards() {
+    $('#cardsTrack').innerHTML = CARDS.map(function (c, i) {
+      var a = ACCENTS[c.accent];
+      return '<article class="task-card" role="button" tabindex="0" data-card="' + i + '" style="--tc:' + a.c + ';--tc-soft:' + a.soft + ';--tc-deep:' + a.deep + '" aria-label="放大查看' + c.type + '：' + c.title + '">' +
+        '<div class="tc-top"><span class="tc-tag">' + c.type + '</span><span>' + pad(i + 1) + ' / ' + pad(CARDS.length) + '</span></div>' +
+        '<h3>' + c.title + '</h3>' +
+        '<p class="tc-role">' + c.layer + ' · 春日守护任务</p>' +
+        '<p class="tc-lead">' + c.intro + '</p>' +
+        '<div class="tc-fields">' + CARD_PREVIEWS[i].map(function (p) { return '<span>' + p + '</span>'; }).join('') + '</div>' +
+        '<div class="tc-foot"><span>花园守护员</span><span>点击放大 <span class="plus" aria-hidden="true">+</span></span></div>' +
+        '</article>';
+    }).join('');
+
+    $('#cardDots').innerHTML = CARDS.map(function (c, i) {
+      return '<button type="button" data-dot="' + i + '" aria-label="第 ' + (i + 1) + ' 张：' + c.title + '"></button>';
+    }).join('');
+  }
+
+  /* ========== 渲染：确认事项 ========== */
+  function renderConfirm() {
+    var html = '';
+    var n = 0;
+    GROUPS.forEach(function (g, gi) {
+      html += '<tr class="group-row"><td colspan="6">' + pad(gi + 1) + ' · ' + g.name + '</td></tr>';
+      ROWS.filter(function (r) { return r.g === g.key; }).forEach(function (r) {
+        n += 1;
+        var num = pad(n);
+        html += '<tr class="item-row" id="row-' + r.id + '" data-row="' + r.id + '">' +
+          '<td data-label="#" class="row-num">' + num + '</td>' +
+          '<td data-label="确认事项"><strong>' + r.t + '</strong></td>' +
+          '<td data-label="需要确认的内容">' + r.d + '</td>' +
+          '<td data-label="有 / 无">' +
+            '<div class="radio-group" role="radiogroup" aria-label="' + r.t + '：有或无">' +
+              '<label class="radio-pill"><input type="radio" name="have-' + r.id + '" value="yes" data-radio="' + r.id + '">有</label>' +
+              '<label class="radio-pill"><input type="radio" name="have-' + r.id + '" value="no" data-radio="' + r.id + '">无</label>' +
+            '</div>' +
+            '<span class="print-answer" data-print="have"></span>' +
+          '</td>' +
+          '<td data-label="开放条件"><input class="cell-input" type="text" data-field="condition" data-id="' + r.id + '" placeholder="填写开放条件或补充说明" aria-label="' + r.t + '：开放条件"><span class="print-answer" data-print="condition"></span></td>' +
+          '<td data-label="对接人"><input class="cell-input" type="text" data-field="contact" data-id="' + r.id + '" placeholder="姓名 / 部门" aria-label="' + r.t + '：对接人"><span class="print-answer" data-print="contact"></span></td>' +
+          '</tr>';
+      });
+    });
+    $('#confirmBody').innerHTML = html;
+    $('#rowCount').textContent = ROWS.length;
+    $('#totalCount').textContent = ROWS.length;
+
+    ROWS.forEach(function (r) {
+      var row = $('#row-' + r.id);
+      var a = state.answers[r.id] || {};
+      if (a.have === 'yes' || a.have === 'no') {
+        var radio = row.querySelector('input[value="' + a.have + '"]');
+        if (radio) { radio.checked = true; }
+      }
+      if (a.condition) { row.querySelector('[data-field="condition"]').value = a.condition; }
+      if (a.contact) { row.querySelector('[data-field="contact"]').value = a.contact; }
+      syncPrint(r.id);
+    });
+    updateProgress();
+  }
+
+  function syncPrint(id) {
+    var row = $('#row-' + id);
+    if (!row) { return; }
+    var a = state.answers[id] || {};
+    var have = a.have === 'yes' ? '有' : (a.have === 'no' ? '无' : '');
+    var get = function (key) { return row.querySelector('[data-print="' + key + '"]'); };
+    if (get('have')) { get('have').textContent = have; }
+    if (get('condition')) { get('condition').textContent = a.condition && a.condition.trim() ? a.condition : ''; }
+    if (get('contact')) { get('contact').textContent = a.contact && a.contact.trim() ? a.contact : ''; }
+  }
+
+  function updateProgress() {
+    var filled = ROWS.filter(function (r) {
+      var a = state.answers[r.id];
+      return a && (a.have === 'yes' || a.have === 'no');
+    }).length;
+    $('#filledCount').textContent = filled;
+    $('#progressFill').style.width = (filled / ROWS.length * 100) + '%';
+  }
+
+  /* ========== 浮层通用 ========== */
+  var activeModal = null;
+  var lastFocus = null;
+
+  function openModal(modal) {
+    if (activeModal && activeModal !== modal) { closeModal(activeModal); }
+    lastFocus = document.activeElement;
+    activeModal = modal;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    var btn = modal.querySelector('.modal-close');
+    if (btn) { setTimeout(function () { btn.focus(); }, 30); }
+  }
+
+  function closeModal(modal) {
+    var m = modal || activeModal;
+    if (!m) { return; }
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden', 'true');
+    if (activeModal === m) { activeModal = null; }
+    document.body.style.overflow = '';
+    if (lastFocus && document.contains(lastFocus) && !lastFocus.closest('.modal')) {
+      try { lastFocus.focus({ preventScroll: true }); } catch (err) { /* 忽略 */ }
+    }
+    if (m.id === 'cardModal') { goCard(modalCardIndex); }
+  }
+
+  /* ========== 单元详情 ========== */
+  var unitModal = $('#unitModal');
+  function openUnit(id) {
+    var u = UNITS.filter(function (x) { return x.id === id; })[0];
+    if (!u) { return; }
+    var s = SEASON_BY[u.s];
+    var card = unitModal.querySelector('.modal-card');
+    card.style.setProperty('--c', s.color);
+    card.style.setProperty('--c-deep', s.deep);
+    $('#unitSeason').textContent = s.label + '季单元 · ' + s.sub;
+    $('#unitTitle').textContent = u.name;
+    $('#unitAud').textContent = u.aud + ' · 覆盖 ' + u.layers.length + ' 层学习';
+    $('#unitLayers').innerHTML = u.layers.map(function (n) {
+      return '<span><b>' + LAYERS[n - 1].no + '</b>' + LAYERS[n - 1].name + '</span>';
+    }).join('');
+    $('#unitLayerText').textContent = u.layers.map(function (n) { return LAYERS[n - 1].no + ' ' + LAYERS[n - 1].name; }).join(' · ');
+    var timeText = u.duration ? (u.duration + ' · 单次体验') : '单次课程，时长与档期按园区排期';
+    $('#unitTime').innerHTML = timeText + ' <button class="pending" type="button" data-go="budget" aria-label="待园区确认：预算、容量与时间"></button>';
+    $('#unitGoal').textContent = u.goal;
+    $('#unitVenue').innerHTML = u.venue + ' <button class="pending" type="button" data-go="venue-open" aria-label="待园区确认：教学点位开放"></button>';
+    $('#unitActivity').textContent = u.activity;
+    openModal(unitModal);
+  }
+
+  $('#matrixBody').addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-unit]');
+    if (btn) { openUnit(btn.dataset.unit); }
+  });
+
+  /* ========== 任务卡翻页与放大 ========== */
+  var vp = $('#cardsViewport');
+  var track = $('#cardsTrack');
+  var cardIndex = 0;
+  var modalCardIndex = 0;
+  var cardsVisible = false;
+  var cardModal = $('#cardModal');
+  var sheet = $('#cardSheet');
+
+  function cardStep() {
+    var first = track.firstElementChild;
+    if (!first) { return 0; }
+    var gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 20;
+    return first.getBoundingClientRect().width + gap;
+  }
+
+  function goCard(i) {
+    i = Math.max(0, Math.min(CARDS.length - 1, i));
+    var left = i * cardStep();
+    vp.scrollTo({ left: left, behavior: 'smooth' });
+    cardIndex = i;
+    updateCarUI();
+  }
+
+  function updateCarUI() {
+    $('#cardCount').textContent = pad(cardIndex + 1) + ' / ' + pad(CARDS.length);
+    $('#cardPrev').disabled = cardIndex === 0;
+    $('#cardNext').disabled = cardIndex === CARDS.length - 1;
+    $$('#cardDots button').forEach(function (b, i) {
+      b.classList.toggle('active', i === cardIndex);
+      if (i === cardIndex) { b.setAttribute('aria-current', 'true'); } else { b.removeAttribute('aria-current'); }
+    });
+  }
+
+  function onCardScroll() {
+    var step = cardStep();
+    if (!step) { return; }
+    var idx = Math.round(vp.scrollLeft / step);
+    idx = Math.max(0, Math.min(CARDS.length - 1, idx));
+    if (idx !== cardIndex) {
+      cardIndex = idx;
+      updateCarUI();
+    }
+  }
+
+  function renderSheet(i) {
+    var c = CARDS[i];
+    var a = ACCENTS[c.accent];
+    var html = '<div class="sheet-head" style="--tc:' + a.c + ';--tc-soft:' + a.soft + ';--tc-deep:' + a.deep + '">' +
+      '<p class="sheet-kicker">第 ' + pad(i + 1) + ' 张 · ' + c.type + ' · ' + c.layer + '</p>' +
+      '<h3 id="cardModalTitle">' + c.title + '</h3>' +
+      '<p>' + c.intro + '</p></div>';
+    if (c.bullets) {
+      html += '<div class="sheet-block"><h5>' + c.blockTitle + '</h5><ul>' + c.bullets.map(function (b) { return '<li>' + b + '</li>'; }).join('') + '</ul></div>';
+    }
+    if (c.lines) {
+      html += '<div class="sheet-block"><h5>' + c.blockTitle + '</h5>' + c.lines.map(function (l) {
+        return '<div class="sheet-line"><strong>' + l + '</strong><span class="blank"></span></div>';
+      }).join('') + '</div>';
+    }
+    if (c.extra) { html += '<p class="sheet-extra">' + c.extra + '</p>'; }
+    if (c.note) { html += '<div class="sheet-note">花园守护员悄悄话：' + c.note.replace(/^花园守护员悄悄话：/, '') + '</div>'; }
+    sheet.innerHTML = html;
+    $('#cardModalCount').textContent = pad(i + 1) + ' / ' + pad(CARDS.length);
+    $('#cardModalPrev').disabled = i === 0;
+    $('#cardModalNext').disabled = i === CARDS.length - 1;
+  }
+
+  function openCard(i) {
+    modalCardIndex = i;
+    renderSheet(i);
+    openModal(cardModal);
+  }
+
+  function stepModal(dir) {
+    var next = modalCardIndex + dir;
+    if (next < 0 || next >= CARDS.length) { return; }
+    modalCardIndex = next;
+    renderSheet(next);
+    var btn = dir > 0 ? $('#cardModalNext') : $('#cardModalPrev');
+    if (btn) { btn.focus({ preventScroll: true }); }
+  }
+
+  /* ========== 移动端导航 ========== */
+  var menuBtn = $('#menuBtn');
+  function setMenu(open) {
+    document.body.classList.toggle('nav-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+    if (open) {
+      var c = $('#navClose');
+      if (c) { setTimeout(function () { c.focus(); }, 60); }
+    }
+  }
+  function closeMenu() { if (document.body.classList.contains('nav-open')) { setMenu(false); menuBtn.focus(); } }
+
+  menuBtn.addEventListener('click', function () {
+    setMenu(!document.body.classList.contains('nav-open'));
+  });
+  $('#navClose').addEventListener('click', closeMenu);
+  $('#navBackdrop').addEventListener('click', closeMenu);
+  $$('#navList a').forEach(function (a) {
+    a.addEventListener('click', function () { closeMenu(); });
+  });
+
+  /* ========== 锚点定位待确认行 ========== */
+  function focusRow(id) {
+    var row = document.getElementById('row-' + id);
+    if (!row) { return; }
+    if (activeModal) { closeModal(); }
+    row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    row.classList.add('row-focus', 'row-flash');
+    setTimeout(function () { row.classList.remove('row-flash'); }, 2200);
+    setTimeout(function () { row.classList.remove('row-focus'); }, 3000);
+    var title = row.querySelector('td strong');
+    toast('已定位待确认事项：' + (title ? title.textContent : ''));
+    setTimeout(function () {
+      var input = row.querySelector('[data-field="condition"]');
+      if (input && window.innerWidth > 760) {
+        try { input.focus({ preventScroll: true }); } catch (err) { /* 忽略 */ }
+      }
+    }, 700);
+  }
+
+  document.addEventListener('click', function (e) {
+    var closer = e.target.closest('[data-close]');
+    if (closer) {
+      var m = closer.closest('.modal');
+      if (m) { closeModal(m); }
+    }
+    var p = e.target.closest('.pending');
+    if (p && p.dataset.go) {
+      e.preventDefault();
+      var id = p.dataset.go;
+      if (activeModal) { closeModal(); }
+      closeMenu();
+      setTimeout(function () { focusRow(id); }, 140);
+    }
+  });
+
+  /* ========== 半日营折叠 ========== */
+  function syncToggleLabel() {
+    var steps = $$('#steps .step');
+    var all = steps.length > 0 && steps.every(function (s) { return s.classList.contains('open'); });
+    var btn = $('#toggleSteps');
+    btn.innerHTML = all ? '收起全部环节 <span aria-hidden="true">−</span>' : '展开全部环节 <span aria-hidden="true">+</span>';
+    btn.setAttribute('aria-expanded', String(all));
+  }
+
+  $('#steps').addEventListener('click', function (e) {
+    var head = e.target.closest('.step-head');
+    if (!head) { return; }
+    var step = head.parentElement;
+    var open = step.classList.toggle('open');
+    head.setAttribute('aria-expanded', String(open));
+    syncToggleLabel();
+  });
+
+  $('#toggleSteps').addEventListener('click', function () {
+    var steps = $$('#steps .step');
+    var anyClosed = steps.some(function (s) { return !s.classList.contains('open'); });
+    steps.forEach(function (s) {
+      s.classList.toggle('open', anyClosed);
+      var head = s.querySelector('.step-head');
+      if (head) { head.setAttribute('aria-expanded', String(anyClosed)); }
+    });
+    syncToggleLabel();
+  });
+
+  /* ========== 任务卡事件 ========== */
+  track.addEventListener('click', function (e) {
+    var card = e.target.closest('.task-card');
+    if (card) { openCard(Number(card.dataset.card)); }
+  });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+      var card = e.target.closest('.task-card');
+      if (card) {
+        e.preventDefault();
+        openCard(Number(card.dataset.card));
+      }
+    }
+  });
+  $('#cardPrev').addEventListener('click', function () { goCard(cardIndex - 1); });
+  $('#cardNext').addEventListener('click', function () { goCard(cardIndex + 1); });
+  $('#cardDots').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-dot]');
+    if (b) { goCard(Number(b.dataset.dot)); }
+  });
+  $('#cardModalPrev').addEventListener('click', function () { stepModal(-1); });
+  $('#cardModalNext').addEventListener('click', function () { stepModal(1); });
+
+  var rafId = 0;
+  vp.addEventListener('scroll', function () {
+    if (rafId) { return; }
+    rafId = requestAnimationFrame(function () {
+      rafId = 0;
+      onCardScroll();
+    });
+  }, { passive: true });
+
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.target.id === 'cards') { cardsVisible = en.isIntersecting; } });
+  }, { threshold: 0.15 }).observe($('#cards'));
+
+  /* ========== 键盘 ========== */
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      if (activeModal) { closeModal(); return; }
+      closeMenu();
+      return;
+    }
+    if (activeModal && activeModal.id === 'cardModal') {
+      if (e.key === 'ArrowRight') { e.preventDefault(); stepModal(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); stepModal(-1); }
+      return;
+    }
+    var tag = (e.target.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select') { return; }
+    if (cardsVisible && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
+      e.preventDefault();
+      goCard(cardIndex + (e.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+
+  /* ========== IP 命名 ========== */
+  function savedIpLabel() {
+    var el = $('#ipSaved');
+    if (state.ip.choice) {
+      el.textContent = '已保存：' + state.ip.choice + '（以园区定稿为准）';
+    } else {
+      el.textContent = '当前全文使用「花园守护员」';
+    }
+  }
+
+  function initIp() {
+    if (!state.ip.choice) { savedIpLabel(); return; }
+    if (state.ip.custom) {
+      $('#ipCustom').value = state.ip.choice;
+    } else {
+      $$('input[name="ipName"]').forEach(function (r) {
+        r.checked = r.value === state.ip.choice;
+      });
+    }
+    savedIpLabel();
+  }
+
+  $('#ipCustom').addEventListener('input', function () {
+    if (this.value.trim()) {
+      $$('input[name="ipName"]').forEach(function (r) { r.checked = false; });
+    }
+  });
+  $$('input[name="ipName"]').forEach(function (r) {
+    r.addEventListener('change', function () {
+      if (this.checked) { $('#ipCustom').value = ''; }
+    });
+  });
+  $('#ipForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var custom = $('#ipCustom').value.trim();
+    var checked = document.querySelector('input[name="ipName"]:checked');
+    var choice = custom || (checked ? checked.value : '');
+    if (!choice) {
+      toast('请选择一个候选名，或填写自定义名称');
+      $('#ipCustom').focus();
+      return;
+    }
+    state.ip = { choice: choice, custom: !!custom };
+    persist(true);
+    savedIpLabel();
+    toast('IP 命名选择已保存：' + choice);
+  });
+
+  /* ========== 确认表填写 ========== */
+  var body = $('#confirmBody');
+
+  body.addEventListener('change', function (e) {
+    var radio = e.target.closest('[data-radio]');
+    if (!radio) { return; }
+    var id = radio.dataset.radio;
+    if (!state.answers[id]) { state.answers[id] = { have: '', condition: '', contact: '' }; }
+    state.answers[id].have = radio.value;
+    syncPrint(id);
+    updateProgress();
+    persist();
+  });
+
+  body.addEventListener('input', function (e) {
+    var input = e.target.closest('.cell-input');
+    if (!input) { return; }
+    var id = input.dataset.id;
+    if (!state.answers[id]) { state.answers[id] = { have: '', condition: '', contact: '' }; }
+    state.answers[id][input.dataset.field] = input.value;
+    syncPrint(id);
+    updateProgress();
+    persist();
+  });
+
+  /* ========== 导出 / 打印 / 清除 ========== */
+  function buildExport() {
+    var lines = [];
+    var filled = ROWS.filter(function (r) {
+      var a = state.answers[r.id];
+      return a && (a.have === 'yes' || a.have === 'no');
+    }).length;
+    lines.push('花香诗韵 · 四季守护课程方案');
+    lines.push('待园区确认事项 · 导出时间 ' + stamp());
+    lines.push('提交对象：武汉东西湖郁金香主题公园');
+    lines.push('填写进度：' + filled + ' / ' + ROWS.length + ' 项');
+    lines.push('说明：以下为课程落地前需与园区共同确认的条件，答复以园区书面意见为准。');
+    lines.push('');
+    var seq = 0;
+    GROUPS.forEach(function (g, gi) {
+      lines.push('【' + pad(gi + 1) + ' ' + g.name + '】');
+      ROWS.filter(function (r) { return r.g === g.key; }).forEach(function (r) {
+        seq += 1;
+        var a = state.answers[r.id] || {};
+        lines.push(seq + '. ' + r.t);
+        lines.push('   园区答复：' + (a.have === 'yes' ? '有' : a.have === 'no' ? '无' : '未填写'));
+        lines.push('   开放条件：' + (a.condition && a.condition.trim() ? a.condition : '未填写'));
+        lines.push('   对接人：' + (a.contact && a.contact.trim() ? a.contact : '未填写'));
+      });
+      lines.push('');
+    });
+    lines.push('填写人 / 园区：＿＿＿＿＿＿　　填写日期：＿＿＿＿＿＿');
+    lines.push('本文件由「花香诗韵 · 四季守护课程方案」页面导出。');
+    return lines.join('\r\n');
+  }
+
+  $('#exportBtn').addEventListener('click', function () {
+    var text = '\ufeff' + buildExport();
+    var blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    var d = new Date();
+    a.href = url;
+    a.download = '花香诗韵-待确认事项-' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '.txt';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+    toast('已生成文本文件，可随方案提交');
+  });
+
+  function syncAllPrint() {
+    ROWS.forEach(function (r) { syncPrint(r.id); });
+  }
+
+  $('#printBtn').addEventListener('click', function () {
+    syncAllPrint();
+    window.print();
+  });
+  window.addEventListener('beforeprint', syncAllPrint);
+
+  $('#clearBtn').addEventListener('click', function () {
+    if (!window.confirm('确定清除本机保存的全部填写内容吗？此操作不可撤销。')) { return; }
+    state.answers = {};
+    persist(true);
+    renderConfirm();
+    $('#saveState').textContent = '本机记录已清除';
+    toast('已清除本机填写记录');
+  });
+
+  /* ========== 导航高亮 / 阅读进度 ========== */
+  function initNav() {
+    var links = $$('#navList a');
+    var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) { return; }
+          links.forEach(function (a) {
+            var on = a.getAttribute('href') === '#' + en.target.id;
+            a.classList.toggle('active', on);
+            if (on) { a.setAttribute('aria-current', 'location'); } else { a.removeAttribute('aria-current'); }
+          });
+        });
+      }, { rootMargin: '-38% 0px -55% 0px', threshold: 0 });
+      targets.forEach(function (t) { io.observe(t); });
+    }
+  }
+
+  function initProgress() {
+    var bar = $('#progressBar');
+    var ticking = false;
+    function update() {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      var top = window.pageYOffset || h.scrollTop || 0;
+      bar.style.width = (max > 0 ? Math.min(100, top / max * 100) : 0) + '%';
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
+  }
+
+  /* ========== 启动 ========== */
+  renderLadder();
+  renderMatrix();
+  renderChapters();
+  renderSteps();
+  renderCards();
+  renderConfirm();
+  initIp();
+  initNav();
+  initProgress();
+  updateCarUI();
+  syncToggleLabel();
+
+  if (!storageOK) {
+    $('#saveState').textContent = '本浏览器未启用本地保存，请使用「导出为文本」';
+  }
+})();
+</script>
+</body>
+</html>
