@@ -28,6 +28,9 @@ html,body{margin:0;padding:0;background:#ddd5c9;color:var(--ink);font-family:var
 h1,h2,h3,p{margin:0}
 .k{font-size:5.2pt;letter-spacing:.18em;color:var(--orange);font-weight:700;text-transform:uppercase}
 .small{font-size:5.3pt;line-height:1.65;color:var(--muted)}
+.how-foot{display:flex;gap:7mm;align-items:baseline;margin-top:5mm;border-top:1px solid var(--line);padding-top:3mm}
+.how-foot span{font-size:4.8pt;color:var(--muted)}
+.how-foot b{font-family:var(--serif);font-size:15pt;font-weight:400;color:var(--orange);margin-right:1mm}
 .head{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:2.5mm;margin-bottom:3mm;font-size:4.7pt;letter-spacing:.1em;color:var(--muted)}
 .head span:last-child{color:var(--orange)}
 .serif{font-family:var(--serif)}
@@ -44,7 +47,7 @@ h1,h2,h3,p{margin:0}
 .cover .stamp{position:absolute;right:5mm;top:74mm;width:20mm;height:20mm;border:1px dashed var(--orange);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--deep);transform:rotate(8deg)}
 .cover .stamp b{display:block;font-family:var(--serif);font-size:11pt;font-weight:400;line-height:1}
 .cover .stamp small{font-size:3.4pt;letter-spacing:.1em}
-.cover .strips{position:absolute;left:0;right:0;bottom:18mm;height:58mm;display:grid;grid-template-columns:repeat(4,1fr)}
+.cover .strips{position:absolute;left:0;right:0;bottom:18mm;height:76mm;display:grid;grid-template-columns:repeat(4,1fr)}
 .cover .strip{position:relative;overflow:hidden}
 .cover .strip img{width:100%;height:100%;object-fit:cover;display:block}
 .cover .strip span{position:absolute;left:0;right:0;bottom:0;padding:2.2mm 1mm;background:rgba(251,246,236,.92);text-align:center;font-family:var(--serif);font-size:8pt}
@@ -58,7 +61,7 @@ h1,h2,h3,p{margin:0}
 .step b{font-family:var(--serif);font-size:10pt;font-weight:400;color:var(--orange)}
 .step span{font-size:5.5pt;line-height:1.55}
 .points{border-top:1px solid var(--line);margin-top:2mm}
-.prow{display:grid;grid-template-columns:6mm 1fr 7mm;gap:1mm;align-items:baseline;padding:1.4mm 0;border-bottom:1px solid var(--line2)}
+.prow{display:grid;grid-template-columns:6mm 1fr 7mm;gap:1mm;align-items:baseline;padding:1.9mm 0;border-bottom:1px solid var(--line2)}
 .prow b{font-family:var(--serif);font-size:5.5pt;font-weight:400;color:var(--orange)}
 .prow span{font-size:5.4pt}
 .prow em{font-style:normal;font-size:4.2pt;color:var(--muted);text-align:right}
@@ -67,9 +70,9 @@ h1,h2,h3,p{margin:0}
 .season h2{display:flex;align-items:flex-end;gap:2mm;font-family:var(--serif);font-size:15pt;font-weight:600;line-height:1.2;margin:1mm 0 2.5mm}
 .season h2 b{font-size:32pt;font-weight:400;line-height:.8;color:var(--sd)}
 .season h2 small{display:block;font-family:var(--sans);font-size:4.5pt;letter-spacing:.08em;color:var(--sd);font-weight:400;margin-bottom:1mm}
-.season img{width:100%;height:40mm;object-fit:cover;display:block;margin-bottom:2.5mm}
+.season img{width:100%;height:52mm;object-fit:cover;display:block;margin-bottom:2.5mm}
 .season .lead{font-size:5.6pt;line-height:1.6;color:#5C4D45;margin-bottom:2mm}
-.station{display:grid;grid-template-columns:6mm 1fr 22mm;gap:2mm;align-items:center;border-top:1px solid var(--line);padding:2.8mm 0}
+.station{display:grid;grid-template-columns:6mm 1fr 22mm;gap:2mm;align-items:center;border-top:1px solid var(--line);padding:3.4mm 0}
 .station .no{font-family:var(--serif);font-size:10pt;color:var(--sd);line-height:1}
 .station h3{font-family:var(--serif);font-size:8pt;font-weight:600;line-height:1.3}
 .station p{font-size:5.3pt;line-height:1.55;color:#5C4D45;margin-top:.8mm}
@@ -78,6 +81,9 @@ h1,h2,h3,p{margin:0}
 .stampbox b{font-family:var(--serif);font-size:8pt;font-weight:400;line-height:1}
 .stampbox small{font-size:3.8pt;letter-spacing:.06em}
 .meta{font-size:4.8pt;color:var(--muted);margin-top:2mm}
+.season-write{margin-top:3mm;border-top:1px solid var(--line);padding-top:2.5mm}
+.season-write span{display:block;font-size:4.4pt;letter-spacing:.04em;color:var(--muted);margin-bottom:1mm}
+.season-write i{display:block;border-bottom:1px dashed rgba(46,38,34,.22);height:7mm}
 .safety{font-size:4.6pt;line-height:1.55;color:var(--muted);border-top:1px solid var(--line);padding-top:2mm;margin-top:auto}
 
 /* summary */
@@ -157,25 +163,28 @@ h1,h2,h3,p{margin:0}
       <div class="prow"><b>08</b><span>冬季工坊</span><em>冬</em></div>
     </div>
     <p class="small" style="margin-top:2mm">印章在点位现场；找不到就问穿工作服的人。折页可以折起来带走，也可以铺平看整座花园。</p>
+    <div class="how-foot"><span><b>4</b>个季节</span><span><b>8</b>枚章</span><span><b>1</b>枚总章</span></div>
   </div>
 
   <div class="panel season" style="--sd:var(--spring-d)">
     <div class="head"><span>01 / 春</span><span>SPRING</span></div>
-    <h2><b>春</b><span><small>SPRING / 花开的幕后</small>先别急着给花取名字。</span></h2>
+    <h2><b>春</b><span><small>SPRING / 花开的幕后</small>先别急着<br>给花取名字。</span></h2>
     <img src="assets/spring.jpg" alt="">
     <p class="lead">看花苞，也看叶子、土和照料的人。花开之前，故事早就开始了。</p>
     <div class="station"><div class="no">01</div><div><span class="tag">郁金香花田</span><h3>找一朵还没开的花苞</h3><p>画下它旁边的叶子；它离地面多高？</p></div><div class="stampbox"><b>01</b><small>盖章处</small></div></div>
     <div class="station"><div class="no">02</div><div><span class="tag">樱花溪</span><h3>听 30 秒水声</h3><p>写下你听见的三种声音；哪一种最远？</p></div><div class="stampbox"><b>02</b><small>盖章处</small></div></div>
+    <div class="season-write"><span>今天看见的证据</span><i></i><span>下一次回来想验证</span><i></i></div>
     <p class="safety">春 · 2 枚章。花朵留在枝头，沿安全步道观察。</p>
   </div>
 
   <div class="panel season" style="--sd:var(--summer-d)">
     <div class="head"><span>02 / 夏</span><span>SUMMER</span></div>
-    <h2><b>夏</b><span><small>SUMMER / 没有主角，仍需照顾</small>花园交给树荫和温室。</span></h2>
+    <h2><b>夏</b><span><small>SUMMER / 没有主角，仍需照顾</small>花园交给<br>树荫和温室。</span></h2>
     <img src="assets/summer.jpg" alt="">
     <p class="lead">郁金香离开视线，叶子、风和浇水的人还在工作。找一找阴和晒的差别。</p>
     <div class="station"><div class="no">03</div><div><span class="tag">温室大棚</span><h3>比一片阴叶和一片晒叶</h3><p>摸一摸温度，看叶面有没有水；哪一片更凉？</p></div><div class="stampbox"><b>03</b><small>盖章处</small></div></div>
     <div class="station"><div class="no">04</div><div><span class="tag">儿童林下空间</span><h3>在树荫下坐 1 分钟</h3><p>风从哪边来？记下你听见的一个声音。</p></div><div class="stampbox"><b>04</b><small>盖章处</small></div></div>
+    <div class="season-write"><span>今天看见的证据</span><i></i><span>下一次回来想验证</span><i></i></div>
     <p class="safety">夏 · 2 枚章。温室地面湿滑，沿参观线行走。</p>
   </div>
 </section>
@@ -184,21 +193,23 @@ h1,h2,h3,p{margin:0}
 <section class="sheet">
   <div class="panel season" style="--sd:var(--autumn-d)">
     <div class="head"><span>03 / 秋</span><span>AUTUMN</span></div>
-    <h2><b>秋</b><span><small>AUTUMN / 土地交出接力棒</small>花盘低头，种子开始旅行。</span></h2>
+    <h2><b>秋</b><span><small>AUTUMN / 土地交出接力棒</small>花盘低头，<br>种子开始旅行。</span></h2>
     <img src="assets/autumn.jpg" alt="">
     <p class="lead">收获不是结束，是把下一季藏进土里。看种子，也看一块正在休息的田。</p>
     <div class="station"><div class="no">05</div><div><span class="tag">向日葵大田</span><h3>数一数花盘的圈</h3><p>不用数完；看种子从中心到边缘怎么排。</p></div><div class="stampbox"><b>05</b><small>盖章处</small></div></div>
     <div class="station"><div class="no">06</div><div><span class="tag">花溪农场</span><h3>找一块正在休息的土</h3><p>上面有什么？叶子、石子、还是刚冒头的芽？</p></div><div class="stampbox"><b>06</b><small>盖章处</small></div></div>
+    <div class="season-write"><span>今天看见的证据</span><i></i><span>下一次回来想验证</span><i></i></div>
     <p class="safety">秋 · 2 枚章。工具由园艺人员统一取用，不进入作业面。</p>
   </div>
 
   <div class="panel season" style="--sd:var(--winter-d)">
     <div class="head"><span>04 / 冬</span><span>WINTER</span></div>
-    <h2><b>冬</b><span><small>WINTER / 把等待写进生命里</small>颜色收进温室，手上还有活。</span></h2>
+    <h2><b>冬</b><span><small>WINTER / 把等待写进生命里</small>颜色收进温室，<br>手上还有活。</span></h2>
     <img src="assets/winter.jpg" alt="">
     <p class="lead">看一盆正在催花的三角梅，也看一根枝条怎么被剪下、换盆、写标签。</p>
     <div class="station"><div class="no">07</div><div><span class="tag">温室花事</span><h3>找到红与粉两色三角梅</h3><p>看苞片和真正的花在哪里；摸一摸盆土干不干。</p></div><div class="stampbox"><b>07</b><small>盖章处</small></div></div>
     <div class="station"><div class="no">08</div><div><span class="tag">冬季工坊</span><h3>看一根枝条被剪下</h3><p>画下剪口的位置；想一想，它接下来会去哪里？</p></div><div class="stampbox"><b>08</b><small>盖章处</small></div></div>
+    <div class="season-write"><span>今天看见的证据</span><i></i><span>下一次回来想验证</span><i></i></div>
     <p class="safety">冬 · 2 枚章。三角梅有刺，工具由带队老师统一取用。</p>
   </div>
 
